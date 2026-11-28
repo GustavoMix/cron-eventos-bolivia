@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:37:42-04:00",
+  "generated_at": "2026-11-28T19:45:39-04:00",
   "coverage": {
     "fuentes_totales": 70,
     "con_datos_alguna_vez": 68,
@@ -9,21 +9,21 @@
     ],
     "bloqueadas_en_la_ultima_corrida": [
       "fb_casa_libertad",
-      "fb_eventos_bolivia",
       "fb_gam_cbba",
+      "fb_gob_chuquisaca",
+      "fb_gob_oruro",
       "fb_gobernacion_lapaz",
       "fb_lostiempos",
       "fb_ministerio_culturas",
       "fb_municipio_lapaz",
       "fb_reduno",
       "fb_teatro_aire_libre",
-      "fb_uagrm",
       "fb_ucb_lapaz",
       "fb_upsa"
     ],
     "con_fallos_persistentes": [],
-    "horas_promedio_sin_datos": 310.2,
-    "horas_maximo_sin_datos": 2410.5
+    "horas_promedio_sin_datos": 284.1,
+    "horas_maximo_sin_datos": 2416.6
   },
   "sources": [
     {
@@ -69,13 +69,22 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/326302764_1301891790661238_494645145659689936_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1946&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=TvzsMlYG4BIQ7kNvwGX4OwI&_nc_oc=AdoKoPBHDtKAaNygFwidpw3WP6sZErFbBWmAlwNJb7rKzSF2H0y7KVLegkCAnNsVpTY&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=WHvvAUDZ11cV7fByGxHzxA&_nc_ss=7f389&oh=00_AQUr-nrdy6zzjxZccsKWcY1CwTMnvGAFEdOO5njHZcMVxw&oe=6B113E76",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Eventos Bolivia 425 mil seguidores • 10 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un error '"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/1573529954800458/?__cft__[0]=AZidItKkFkjNOIEOZlB_BvCF1SvScjyF6jPznXDjIWbe3bKw1CqwfQnsaukU7kkiNmaazZOqrfpTX6fe8z2xSUIXjMItLvbTKYYdwC8vL0lMJmYErfXF9aVdIpq8AzNxNZ9AROwCsHELpkck9kR4_QsqTefU87oIMtuyWtOFJUzNo8fWBrYGQX97QcATRXkNvUxK&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "Steve Aoki ya está en #Bolivia!!! M… Ver más Steve Aoki ya está en #Bolivia!!! M… Ver más Tenemos problemas para reproducir este video. Más información"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_festivales_eventos",
@@ -194,7 +203,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. JLT-ZGH-VRDB Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
     },
     {
       "id": "fb_gam_cbba",
@@ -256,22 +265,13 @@
       "tier": 2,
       "region": "Santa Cruz",
       "city": null,
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/251165941_250619730439123_5998897293322859333_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=bGKQKrmRCxIQ7kNvwEmHjDh&_nc_oc=Ado1C8IVSMUIJyD8bL18mcMzqTrTbEZcoJPI8sn4gwsXORt1bq1FAe1_nwAzSsPdZxU&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=53icp7ZaR2sawzHZzLUV5A&_nc_ss=7f389&oh=00_AQXHH9MXcN3cCvGIJ_-p3cKBIiasmjE8jCxaiAlBUdTwOg&oe=6B10E6BE",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 6,
-          "category": "otro",
-          "url": "https://www.facebook.com/GobSantaCruz/posts/pfbid0D3WiNQZMsiZHpPFsjmfLokmWYaa3bB3ZT2ZxCAHWZKQGSGnpczCaSR3hgeh7hBUZl?__cft__[0]=AZgce-euYo9hc-lRoa0C6RmJhpuunvepml-NfgByq1oTKY75TOy5aG3r7gOM7fHMrVHn6sICUDa4tyP5QtrgvA5pOu7NaL3FmEL__C-CiHc1mzwvkLFaLyvgUBmhh8LTWiLfzl3xYiuTj6HWUfBct2GAf-RjePt8dxWMIEO8qtNoRcIDA0h6EVaEJMQ&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "¡Santa Cruz apuesta por el futuro y la innovación!… Ver más"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_lostiempos",
@@ -299,22 +299,13 @@
       "tier": 3,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/684866589_1381114427380048_3328968822147263420_n.avif?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=GrNjYQiuT6MQ7kNvwFl_cr8&_nc_oc=AdoXb-QVMGhFvyhNstn6-RZM_z74NSA_WJOb3WGC6VhhXE2Fi8v0LADI9taZqKAi6mw&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=sZ24_QNUAwsKsjI50EGhxg&_nc_ss=7f389&oh=00_AQWlTNsXiGnRy-cSZubxRoLNNzOpQfWENzEYkEEchOzx2w&oe=6B10EAA6",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 6,
-          "category": "otro",
-          "url": "https://www.facebook.com/DiarioOpinion/posts/pfbid037D4x7tqTzjmKgZMs7X4u5hW6pdPdP5AdCcEx4JvqzcLNVipiRvWrvR57mJrHRehUl?__cft__[0]=AZhSkjMYJVRxwXZ3x9eVQD2-vdrj-fez_XZ0zkYopfIsMRmpKtcRG6ZKU4UBMYloYHVIDfKwCJzJuvNJraazO6DMAwQudn6dj_TWACLYjORahx3iwflfV0P0X33FbJcFWDiykKTTtgvDVScb32HrDG4KxK7YxEjLFAjx9OwYgvBnVVnk0Hr7rVKHWXI&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "La explicación fue realizada en el marco del Encuentro Presidencial y VII Gabinete #Binacional Bolivia–Perú. OPINION.COM.BO Bolivia y Perú acuerdan reforzar la cooperación en seguridad y fijan cuatro prioridades"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_eldeber",
@@ -348,7 +339,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Red Uno de Bolivia 6 mill. seguidores • 33 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un err'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_unitel",
@@ -444,22 +435,13 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/462177243_947080740783807_138883739190192321_n.jpg?stp=dst-jpg_tt6&cstp=mx851x851&ctp=s720x720&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=j9GCUy4_LqYQ7kNvwHMqfYC&_nc_oc=AdphB8fBBHdwEIVf2IuCnpx7m6vc8gBv2hd8tA26q5gAVeWFlMJiekDOpNpZ8NclyxM&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=iP2JaUYlTYh1x00HUIwsTQ&_nc_ss=7f389&oh=00_AQVgASDVNC8ihIFmU4GtQRMomQ3y6aewsqWZWdFKKzm0Ow&oe=6B10F188",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 6,
-          "category": "otro",
-          "url": "https://www.facebook.com/RadioFidesBolivia/posts/pfbid02pTKMvZCqN4ThvykrRsrP6MWceYmxk2SBQU2PEYQ4mqYYvEPnBBGgrCaqSDuK3sRKl?__cft__[0]=AZj6fufSCi9WP0Q1qx0jkF28TkBE_bFaFoJiTaLi_nOSVjLUritIqdF_oL5Ehwc1pEYDAHCg1ouD7zTFwWOz6NU36tZEYIS6eWiBpHSBHo3JRrFU0rlMLDERCxuDLfruB4VQRKjdSPaZC4iMoXJqGohPTBsSkL6r2i0KYzK0RnZfXOClPGh1VzY0q9s&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "#GrupoFides | #RadioFidesSantaCruz A este escenario se suma la preocupación por los incendios forestales en tierras bajas, con afectaciones en áreas naturales protegi… Ver más"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_anf",
@@ -561,7 +543,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. VKE-MIA-GRQI Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
     },
     {
       "id": "fb_fundacion_cultural_bcb",
@@ -776,13 +758,22 @@
       "tier": 2,
       "region": "Pando",
       "city": "Cobija",
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/688765140_1447781674049029_7571046060111378604_n.jpg?stp=dst-jpg_tt6&cstp=mx1772x1772&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=LR-uiaSPw_oQ7kNvwFyXnR0&_nc_oc=AdqZws7Mjz28_sZQS91MqmWX8bCKKA4LWlrbXCRU0qFu9NEvfMyhZ5wZGadPyDSPll8&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=8BeiX4UtgqUMSn46_EDQtA&_nc_ss=7f389&oh=00_AQVsbAVwjNlFt7rlmCESN4gktzsWNH3Um90Rgx7ELjPBVQ&oe=6B114E2A",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 6,
+          "category": "otro",
+          "url": "https://www.facebook.com/cobija.gob/posts/pfbid0BxiZFsax4csHa7Ncuejc61Rv9gkVDAWPDUDCLKjcapqiW3pZWoWcsBzyjMNiXsEUl?__cft__[0]=AZjSagB0IVFyxPoC8Jv3lKy-AK5kCqpgYJX-qVheLChcT2jgwP-jVCCAh1icWcJquoApZcfwQgFDlwqCJ8vMMBVk_JFhy9OvuonSqWJ0J74onW0GiA5tHNoPnZsuZZ6vpIgSEf_dV3A3rzW26ZIQGJJDXEnAhmDLahAfdVyKIK6eA77rPgL7J9bdM_M&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "𝗢𝗣𝗘𝗥𝗔𝗧𝗜𝗩𝗢 𝗗𝗘 𝗥𝗘𝗢𝗥𝗗𝗘𝗡𝗔𝗠𝗜𝗘𝗡𝗧𝗢 𝗘𝗡 𝗟𝗔 𝗔𝗩. 𝗜𝗡𝗧𝗘𝗥𝗡𝗔𝗖𝗜𝗢𝗡𝗔𝗟 Con el objetivo de recuperar los espacios p… Ver más 𝗢𝗣𝗘𝗥𝗔𝗧𝗜𝗩𝗢 𝗗𝗘 𝗥𝗘𝗢𝗥𝗗𝗘𝗡𝗔𝗠𝗜𝗘𝗡𝗧𝗢 𝗘𝗡 𝗟𝗔 𝗔𝗩. 𝗜𝗡𝗧𝗘𝗥𝗡𝗔𝗖𝗜𝗢𝗡𝗔𝗟 Con el objetivo de recuperar los espacios p… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_gob_chuquisaca",
@@ -794,12 +785,12 @@
       "region": "Chuquisaca",
       "city": null,
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_gob_oruro",
@@ -811,12 +802,12 @@
       "region": "Oruro",
       "city": null,
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_gob_tarija",
@@ -844,13 +835,30 @@
       "tier": 2,
       "region": "Pando",
       "city": null,
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/913277662_1630278689141928_8803562088006325355_n.avif?stp=dst-jpg_tt6&cstp=mx1181x1181&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=PhugSg6NWaAQ7kNvwHnOa26&_nc_oc=AdpD1cMtUcNeRg_9SYGIau0ane3_ggzOHIPwoBl-RJGpqL1MPw0uMNLGpkVy1TCyDmM&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=C56hIiWKAhH_srCUVrHQ0A&_nc_ss=7f389&oh=00_AQUqQWn4y1BINUiDfprv8liD8n2SmxA8B8Whjwb03-pQrA&oe=6B112822",
+      "status": "ok",
+      "raw_items": 2,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 0,
+          "category": "otro",
+          "url": "https://www.facebook.com/gobiernodepartamentaldepando/posts/pfbid02M8MLiUNmmt3Wy5RCXEvt4w53MNBnL9qbhmantiBTBcfNpsRDoXb5pby2eSc1C9Bvl?__cft__[0]=AZi-YE65GdT5B1Bcj4rtIIsslIytQQA1s53OfI03jEMFH82HcjEdjt_HG-e3JcSO2rQ3GaAAIcfoZ8KfUKJOYMTaZMLTSykF9Hw7BNtaVPVreRwmJRL6aBAoS6DdP-BNHsRC_7In2ohImA4RS-pVtLKJxG__wYlxbtdgYeyS5H3f4R6iqWq2XvsPrToTNA1gef0l0q9h9g&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "La AGETIC busca infraestructura para centros de innovación tecnológica El contenido no está disponible en este momento Por lo general, esto sucede porque el propietario solo compartió el contenido con un grupo reducido de personas, cambió quién puede verlo o este se eliminó. Mari Choque"
+        },
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 0,
+          "category": "otro",
+          "url": "https://www.facebook.com/gobiernodepartamentaldepando/posts/pfbid02M8MLiUNmmt3Wy5RCXEvt4w53MNBnL9qbhmantiBTBcfNpsRDoXb5pby2eSc1C9Bvl?comment_id=584098196711804&__cft__[0]=AZi-YE65GdT5B1Bcj4rtIIsslIytQQA1s53OfI03jEMFH82HcjEdjt_HG-e3JcSO2rQ3GaAAIcfoZ8KfUKJOYMTaZMLTSykF9Hw7BNtaVPVreRwmJRL6aBAoS6DdP-BNHsRC_7In2ohImA4RS-pVtLKJxG__wYlxbtdgYeyS5H3f4R6iqWq2XvsPrToTNA1gef0l0q9h9g&__tn__=R-R",
+          "has_image": false,
+          "text_preview": "La AGETIC busca infraestructura para centros de innovación tecnológica Mari Choque"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_gob_beni",
@@ -861,30 +869,13 @@
       "tier": 2,
       "region": "Beni",
       "city": null,
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/701636457_1015000024522833_2512050596104306509_n.jpg?stp=dst-jpg_tt6&cstp=mx516x509&ctp=s516x509&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=lKOewSNBTIsQ7kNvwGxVFq0&_nc_oc=AdpU1nGDnXZJPV3KAPcRx6eCq234tPg9hcNlZh4zH7yfEXl0FBvDKuXibvl-H0TsG8k&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=6rjfBunMVoAqiYbqhI-Siw&_nc_ss=7f389&oh=00_AQUgeVPy1WR9x9bQG6W4V5oE-HnxPiH2xiQfGqxUls8JjQ&oe=6B10CAE9",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/4573438102927735/?__cft__[0]=AZisstH3W_Bs4a9EFl6nW0IF8vv34GzjMWeqjXmk7a7FEv9bDyI9efC9qZ41oAxgagzdnvEwibudeUOUv6APQrIGZ7G9N3suphAcTdcqXbT8hnLVZ39Tp1RkJL7RdfsiO5jC8AFMyS9FK8OPJLh6DJF-97mwn6UuVZNeuyzdC-9H-DFwKrxJQb054c4EduSpDG-t&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "Feliz cumpleaños a su princesa y Dios la cuide mucho! Tenemos problemas para reproducir este video. Más información Ver más comentarios Fabiola Franco Soria"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/4573438102927735/?comment_id=1696931752442171&__cft__[0]=AZisstH3W_Bs4a9EFl6nW0IF8vv34GzjMWeqjXmk7a7FEv9bDyI9efC9qZ41oAxgagzdnvEwibudeUOUv6APQrIGZ7G9N3suphAcTdcqXbT8hnLVZ39Tp1RkJL7RdfsiO5jC8AFMyS9FK8OPJLh6DJF-97mwn6UuVZNeuyzdC-9H-DFwKrxJQb054c4EduSpDG-t&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Feliz cumpleaños a su princesa y Dios la cuide mucho! Fabiola Franco Soria"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_fipaz",
@@ -1201,13 +1192,13 @@
       "tier": 2,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
-      "events": 0,
+      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/611611123_892086103405617_7679383414559238851_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s720x720&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=vMuL083Ub5QQ7kNvwFuchFi&_nc_oc=AdqjmrH_ehi-KE8FAsBQdU-NAk6BJK0Tkk-Dfrj0wilewKG9TnoskJMRNC9WjhqIYk8&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=z3HNzhA-sO0pWyzjKRc68w&_nc_ss=7f389&oh=00_AQVF8Squm3ZozurNAxsZPDUX2ynQF9lXakhcFIwe0ScYXA&oe=6B114088",
+      "status": "ok",
+      "raw_items": 1,
+      "events": 1,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Indicador de estado activo Universidad Autónoma Gabriel René Moreno UAGRM 31 mil seguidores • 65 seguidos Más Publicaciones Información Reels Fotos Esta página no '"
+      "error": null
     },
     {
       "id": "fb_umss",
@@ -1241,7 +1232,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Indicador de estado activo UCB - Sede La Paz 151 mil seguidores • 105 seguidos Más Publicaciones Información Reels Fotos Seguidos Esta página no está disponible en'"
     },
     {
       "id": "fb_upsa",
@@ -1271,23 +1262,15 @@
       "city": null,
       "icon_url": "https://superticket.bo/media/configuracion/favicon.ico",
       "status": "ok",
-      "raw_items": 6,
+      "raw_items": 5,
       "events": 4,
-      "rejected": 2,
+      "rejected": 1,
       "rejected_samples": [
         {
           "reason": "sin_fecha_ni_enlace_de_evento",
           "score": 0,
           "category": "otro",
           "url": "https://superticket.bo/",
-          "has_image": true,
-          "text_preview": "sobre Nosotros × Cerrar Preguntas Frecuentes × No encuentro mis entradas ¿Cómo puedo recuperarlas? Haz click en el menú Atención al Cliente y sigue las instrucciones. ¡Gracias por visitar Superticket.bo! Aquí te presentamos algunas preguntas y respuestas frecuentes relacionadas con la compra de entradas en nuestro sitio web: 1. ¿Cómo puedo comprar entradas en Superticket.bo? Para comprar entradas "
-        },
-        {
-          "reason": "tema_ajeno_a_eventos",
-          "score": 30,
-          "category": "concierto",
-          "url": "https://superticket.bo/Chilajatun-en-Concierto/",
           "has_image": true,
           "text_preview": "sobre Nosotros × Cerrar Preguntas Frecuentes × No encuentro mis entradas ¿Cómo puedo recuperarlas? Haz click en el menú Atención al Cliente y sigue las instrucciones. ¡Gracias por visitar Superticket.bo! Aquí te presentamos algunas preguntas y respuestas frecuentes relacionadas con la compra de entradas en nuestro sitio web: 1. ¿Cómo puedo comprar entradas en Superticket.bo? Para comprar entradas "
         }
@@ -1602,8 +1585,8 @@
       "city": "Santa Cruz de la Sierra",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 38,
-      "events": 38,
+      "raw_items": 37,
+      "events": 37,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
