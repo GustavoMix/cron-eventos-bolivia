@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T04:24:47-04:00",
+  "generated_at": "2026-11-30T18:38:33-04:00",
   "coverage": {
     "fuentes_totales": 70,
     "con_datos_alguna_vez": 68,
@@ -10,6 +10,9 @@
     "bloqueadas_en_la_ultima_corrida": [
       "fb_abya_yala",
       "fb_alcaldia_el_alto",
+      "fb_atb",
+      "fb_bolivision",
+      "fb_el_diario",
       "fb_gam_cbba",
       "fb_gob_tarija",
       "fb_lostiempos",
@@ -19,11 +22,12 @@
       "fb_municipio_tarija",
       "fb_municipio_trinidad",
       "fb_reduno",
+      "fb_superticket",
       "fb_teatro_aire_libre"
     ],
     "con_fallos_persistentes": [],
-    "horas_promedio_sin_datos": 213.1,
-    "horas_maximo_sin_datos": 2449.2
+    "horas_promedio_sin_datos": 227.3,
+    "horas_maximo_sin_datos": 2463.5
   },
   "sources": [
     {
@@ -36,12 +40,12 @@
       "region": "Bolivia",
       "city": null,
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_conciertos_bolivia",
@@ -188,22 +192,13 @@
       "tier": 2,
       "region": "La Paz",
       "city": null,
-      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/768347805_1502232895265442_2186557397682008895_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=kwETwhRXOSsQ7kNvwF1SSb9&_nc_oc=AdrbX9nYrYHyxjyoXNrdNnAopwBhexgTMO-O1GTWcvrBIoOTbvGzWCWJ0sHy_ZrMmGg&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=07dzzab6xoivFb_Ju7NFLQ&_nc_ss=7f389&oh=00_AQVsu2lIZRGn7mJleNXBRDihgD2-C9CcGlc8f4ioxe2How&oe=6B1311F8",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 6,
-          "category": "otro",
-          "url": "https://www.facebook.com/gobernaciondelapaz/posts/pfbid035ph3FCdYPpi7h9dbAVRf5b5g2sHhz6BbQPBiq2DWQS3SRANrG2ET16giuxAnFWkQl?__cft__[0]=AZiEQkJpzZ275LgmUbMK2JUCVaj-n7V9DFpT60itmpmCokD1TsAuK5SpyhvX9W5p05NXesPlllxDrUKGMbljNBaAJlA4xi3zrP3N80FjsmuNb2UqfiDiQOjUKszXTeKC-IQ6SwJqFxCpcPPSpax9EHW2rNsgTL977lgiIXkfZ8bp4ra3KZHLftB9Y7Y&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "¡Respuesta Inmediata ante las emergencias! L… Ver más ¡Respuesta Inmediata ante las emergencias! L… Ver más"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_gam_cbba",
@@ -339,7 +334,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Red Uno de Bolivia 6,1 mill. seguidores • 33 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un e'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_unitel",
@@ -368,12 +363,12 @@
       "region": "Bolivia",
       "city": null,
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_bolivision",
@@ -385,12 +380,12 @@
       "region": "Bolivia",
       "city": null,
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_erbol",
@@ -419,12 +414,12 @@
       "region": "La Paz",
       "city": "La Paz",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_radio_fides",
@@ -452,30 +447,13 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/382593160_702270788601842_957792633703830521_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=BvhlLkE9A-kQ7kNvwFyWNR5&_nc_oc=Adr2Pbii-MqBsJeN3hw4--dVGq8-Pr5Vug1QIx4hIIxg_CLxGfK1EXmycj0JOl9ySn8&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=JqVk12HwCf7PIUOTKZt4ww&_nc_ss=7f389&oh=00_AQXFNsx9w3R-kib4YgJAmYFas776TnNXdzNi10ooqvve8g&oe=6B12FA3A",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 12,
-          "category": "otro",
-          "url": "https://www.facebook.com/ANFidesBolivia/posts/pfbid027DWPzQ2vpPVy2dXPssLfcpepLL5sswenmBrf9oZqMSciJ6QS3C9iR9B1L5cCSdTtl?__cft__[0]=AZieTidq5BTT1GEF3qgHheKCrGAJiVr7L5_S4AwNvm3Gm8AC_w-j7k91kCa4TILNaBGTY2a0UlLeOOQa_Drr8fmz7XE4etXVhnapRw5LqBjGUrPCVbIoTwHmZ2agsMfKDNHV4hlMd0nrrdDDNC_hXKh2eT9AwBDGLdOJcK1s19tCT47YoBJedSxDUhk&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "#GrupoFides | #ANF #Economía A través de comunicado, la Agencia Nacional de Hidrocarburos (ANH) informó sobre la actualización del precio final del diésel oil, se red… Ver más Es una Jugarreta Improvisada, del Sube y Baja y Luego vuelve a Subir, Cómo El Dólar Flexible, Nada Serio, Todo Improvisado, Que manera de Burlarse de la Gente Ver más comentarios Matias González Es una Jugarreta Improvisada,"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 6,
-          "category": "otro",
-          "url": "https://www.facebook.com/ANFidesBolivia/posts/pfbid027DWPzQ2vpPVy2dXPssLfcpepLL5sswenmBrf9oZqMSciJ6QS3C9iR9B1L5cCSdTtl?comment_id=1198992552687974&__cft__[0]=AZieTidq5BTT1GEF3qgHheKCrGAJiVr7L5_S4AwNvm3Gm8AC_w-j7k91kCa4TILNaBGTY2a0UlLeOOQa_Drr8fmz7XE4etXVhnapRw5LqBjGUrPCVbIoTwHmZ2agsMfKDNHV4hlMd0nrrdDDNC_hXKh2eT9AwBDGLdOJcK1s19tCT47YoBJedSxDUhk&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Es una Jugarreta Improvisada, del Sube y Baja y Luego vuelve a Subir, Cómo El Dólar Flexible, Nada Serio, Todo Improvisado, Que manera de Burlarse de la Gente Matias González Es una Jugarreta Improvisada, del Sube y Baja y Luego vuelve a Subir, Cómo El Dólar Flexible, Nada Serio, Todo Improvisado, Que manera de Burlarse de la Gente"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_rtp",
@@ -560,7 +538,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. PUQ-ZCM-AGOW Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
     },
     {
       "id": "fb_fundacion_cultural_bcb",
@@ -696,7 +674,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Gobierno Autónomo Municipal de Sucre 159 mil seguidores • 27 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Pued'"
     },
     {
       "id": "fb_municipio_oruro",
@@ -730,7 +708,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Gobierno Autónomo Municipal de Tarija 85 mil seguidores • 28 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Pued'"
     },
     {
       "id": "fb_municipio_potosi",
@@ -764,7 +742,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Gobierno Autónomo Municipal de Trinidad 57 mil seguidores • 13 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Pu'"
     },
     {
       "id": "fb_municipio_cobija",
@@ -809,30 +787,13 @@
       "tier": 2,
       "region": "Oruro",
       "city": null,
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/778591269_1072985949000809_2565901179950577949_n.jpg?stp=dst-jpg_tt6&cstp=mx1772x1772&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=0siwVdnlPAIQ7kNvwE4UHxd&_nc_oc=Adq0MCYJF-kJP3Peb4ZZihII2MwzaeYrK4_719sqbsuCEGboL-YuHHHsaVbVwqIrlCg&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=h8F6uQbWnVeCBSlo7pCb1Q&_nc_ss=7f389&oh=00_AQWO5Q-aDjNz9onrrliDIKObiy9G9E4jo2S96TOGuFpVyg&oe=6B12EBFA",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "parece_cronica_de_algo_que_ya_paso",
-          "score": 28,
-          "category": "turismo",
-          "url": "https://www.facebook.com/GobernacionDeOruro/posts/rumbo-al-carnaval-de-oruro-2027-turismo-y-folklore-se-fusionan-en-el-museo-ferro/1172886075677462/",
-          "has_image": true,
-          "text_preview": "Rumbo al Carnaval de Oruro 2027: Turismo y folklore se fusionan en el Museo Ferroviario de Machacamarca. Conjuncionar el turismo y el folklore es posible, de hecho su unión genera el denominado... Rumbo al Carnaval de Oruro 2027: Turismo y folklore se fusionan en el Museo Ferroviario de Machacamarca. Conjuncionar el turismo y el folklore es... Rumbo al Carnaval de Oruro 2027: Turismo y folklore se"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/GobernacionDeOruro/posts/pfbid02TJZUKDuYq1GSAkxvi4yaoAGyAdn5HL5bCk6kxnZ3JC6BTvBHViAEQo82zd4MAAGvl?comment_id=1693267029106624&__cft__[0]=AZiLJfIr286L10UJ1kXVhSezZp7hw516ZXNNvsOZkr_N27bhV8jfLoQFnU5O9_sH1Q1ytxyzP4f_w6GDG8exeoEeN3ONnUEgYjpbfTPKoqUW0b4NBolFOcsEtypkNsj2UvvePUOISSEzMfbQpIv5CCu5o8nJslCuWGDsD3CsLjMUr7iE5rWD_gCXLiY&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Estás preciosa Gelwa Naghat Abugoch Ismael Silvia Ximena Miralles Iporre"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_gob_tarija",
@@ -1251,22 +1212,13 @@
       "tier": 2,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-1/472795644_624819906605345_617801337581690068_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=EeDsZZ99q6QQ7kNvwGBuQG3&_nc_oc=AdoclovZrmF6kOou0Kdctn9W1e6Dk-r3AhtIwseU043s0xb8jvIj5fKktRluz9smmcs&_nc_zt=24&_nc_ht=scontent-lga3-3.xx&_nc_gid=RIfaMiROELfPWJKt7TiNLA&_nc_ss=7f389&oh=00_AQWc1cwTq90WR2lThs6aHvsILVXauzXkIf_q1qM2BxNJkg&oe=6B130C78",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 20,
-          "category": "otro",
-          "url": "https://www.facebook.com/boliviaupsa/posts/agendasemanalupsa-te-invitamos-a-revisar-la-agenda-semanal-de-nuestra-universida/1177221641365166/",
-          "has_image": true,
-          "text_preview": "#AgendaSemanalUPSA | Te invitamos a revisar la agenda semanal de nuestra Universidad para que podás programar tu participación en las actividades que te interesen:... #AgendaSemanalUPSA | Te invitamos a revisar la agenda semanal de nuestra Universidad para que podás programar tu participación en las actividades que te... #AgendaSemanalUPSA | Te invitamos a revisar la agenda semanal de nuestra Univ"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "web_superticket",
@@ -1279,8 +1231,8 @@
       "city": null,
       "icon_url": "https://superticket.bo/media/configuracion/favicon.ico",
       "status": "ok",
-      "raw_items": 5,
-      "events": 4,
+      "raw_items": 6,
+      "events": 5,
       "rejected": 1,
       "rejected_samples": [
         {
