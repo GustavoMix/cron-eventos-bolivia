@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:55:15-04:00",
+  "generated_at": "2026-11-29T20:18:06-04:00",
   "coverage": {
     "fuentes_totales": 70,
     "con_datos_alguna_vez": 68,
@@ -8,6 +8,7 @@
       "fb_ministerio_culturas"
     ],
     "bloqueadas_en_la_ultima_corrida": [
+      "fb_abya_yala",
       "fb_alcaldia_el_alto",
       "fb_gam_cbba",
       "fb_gob_oruro",
@@ -24,8 +25,8 @@
       "fb_upsa"
     ],
     "con_fallos_persistentes": [],
-    "horas_promedio_sin_datos": 242.1,
-    "horas_maximo_sin_datos": 2434.7
+    "horas_promedio_sin_datos": 240.6,
+    "horas_maximo_sin_datos": 2441.1
   },
   "sources": [
     {
@@ -179,7 +180,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. NGX-DBO-UPIN Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_gobernacion_lapaz",
@@ -196,7 +197,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Gobierno Autónomo Departamental de La Paz 103 mil seguidores • 26 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_gam_cbba",
@@ -281,7 +282,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Can'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_opinion",
@@ -332,7 +333,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Red Uno de Bolivia 6,1 mill. seguidores • 33 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un e'"
     },
     {
       "id": "fb_unitel",
@@ -343,13 +344,22 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/723118216_1489874823173298_1844608982376631622_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=t1GzlwnGQzcQ7kNvwGmfDK2&_nc_oc=AdoEqV1hvaREu4yyJIM3CmxY-OK3vdYsVlbqRNg3X9GeoLJrTMSfVJY99XEyE9-p_Zw&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=rhlDjfGBB-3-wI7rHJDe-w&_nc_ss=7f389&oh=00_AQUCtyONzNh9xnZY9LMwsIV7UykUaXemFe801hDSGmIdcA&oe=6B12A70D",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_de_evento_en_el_texto",
+          "score": 54,
+          "category": "otro",
+          "url": "https://www.facebook.com/unitelbolivia/posts/pfbid023VVNoXAiWD7YkuSBiaLg6HABefiSkaiJ51BJWLFN5usf7D7RQ3TxJf57VbB8S8aJl?__cft__[0]=AZgUKbIRYXHX9_to8Piphwlubchh1Q8iOlNR-dtOgjPxa72y6wAheMflHGYgxnPmC3kA-zJaWgDQrkpphQbHoieRI8cnvYzmys7Fg1sQOT3YhDPaUOPMfzdlDDyAN43kEc1V3f3xJmH80GgLc_tCsjEBzNay9e1qUOwEQ8VYLtWqOOhF8MhUH0iGpc0&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "UNITEL Las cuentas que tienen una insignia de verificación se autenticaron y pueden pertenecer a suscriptores de Meta Verified o a personas o marcas destacadas. hace 7 minutos domingo, 29 de noviembre de 2026 a las 8:09 pm 7 min Info completa en los comentarios Todas las reacciones:"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_atb",
@@ -462,22 +472,13 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/449981739_785364213791880_8203762920756596729_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=u4U3YtfrL5sQ7kNvwFsGX7-&_nc_oc=AdqLOIg2W1DO_RYHl9BbBmQpkE76fKTkHHrksWlQlM8GZ7NkTbo94oyMVeTgphZNEIQ&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=Z0XGwuu4-byohi_bWIHWhg&_nc_ss=7f389&oh=00_AQUM1wZATkc0ckLkuCMmzpBfflQVbl85GFfopj5qMuzfzg&oe=6B122AC5",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/rtpbolivia/videos/28969822729358962/?__cft__[0]=AZg1GY1iu7OdDWL6NTWzfVj5UI18qAK45ADaU2ciHvqmnZi7q9MAagz-ht2jC1gv-qSyPguQ5VV7YlAtZnxBWQuMNEBBm79Qw7vo2nEQBxQSTHoieRNFq2nzmplHow3TaDfuc5BU4-OcERUMBxnmurtzERQrDOfL6OUzpX-J2tocfTwbIsxWDM4yqfHSQT45-4Qp&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "En RTPMundo analizamos el rumbo político de España, en un escenario marcado por las tensiones entre las fuerzas políticas, los desafíos del Gobierno y las disputas qu… Ver más Tenemos problemas para reproducir este video. Más información"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_abya_yala",
@@ -489,12 +490,12 @@
       "region": "La Paz",
       "city": "La Paz",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Abya Yala Tv - Bolivia 151 mil seguidores • 242 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a u'"
     },
     {
       "id": "fb_eldeber_radio",
@@ -545,7 +546,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. QAM-HVN-DCSC Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_fundacion_cultural_bcb",
@@ -715,7 +716,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Gobierno Autónomo Municipal de Tarija 85 mil seguidores • 28 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Pued'"
     },
     {
       "id": "fb_municipio_potosi",
@@ -726,30 +727,13 @@
       "tier": 2,
       "region": "Potosí",
       "city": "Potosí",
-      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/886725976_1588388863327509_6348012705909866111_n.jpg?stp=dst-jpg_tt6&cstp=mx591x591&ctp=s591x591&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=UtF6hILMyuUQ7kNvwHFSg8j&_nc_oc=AdpJTLoq1zvNfolZyNdVXTm50nYQPhApqOBHfqEy-3gyUr3bhZdLkyU2_JVHHI-DVuI&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=a8EbFFUPY-mCXNEMlatHWw&_nc_ss=7f389&oh=00_AQUieDbIUBGr6o7o_Y4-BgmIC5prUkmMBsah9pJ-r8O5xw&oe=6B12429B",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/1660166775803462/?__cft__[0]=AZgJuIHHF-5CctJjVgadQNwmEIk030_Ggn4Pukcpo1huBExkhAXRTnoPfe0f223j593mpivkUouzNAQ3oxD8umwXAa4lM5BOWaUZ-y9Rz1XMwbPgfSk7ksmbfS6m5gXC1XWrE3vm51vlYC4rnMlzdlJtJdhOornN4mnD4uRR1xOXtIOql1FYUOaPYQuQHESCV0us&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "Lack'achaca, en imágenes, una majestuosidad de la Naturaleza en Potosí. #gobiernomunicipaldepotosi … Ver más Lack'achaca, en imágenes, una majestuosidad de la Naturaleza en Potosí. #gobiernomunicipaldepotosi … Ver más Gracias al gobernador Tenemos problemas para reproducir este video. Más información Ver más comentarios Santos Cruz Vedia Ver las 2 respuestas"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/1660166775803462/?comment_id=1158360100493310&__cft__[0]=AZgJuIHHF-5CctJjVgadQNwmEIk030_Ggn4Pukcpo1huBExkhAXRTnoPfe0f223j593mpivkUouzNAQ3oxD8umwXAa4lM5BOWaUZ-y9Rz1XMwbPgfSk7ksmbfS6m5gXC1XWrE3vm51vlYC4rnMlzdlJtJdhOornN4mnD4uRR1xOXtIOql1FYUOaPYQuQHESCV0us&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Santos Cruz Vedia Gracias al gobernador 13 h"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_municipio_trinidad",
@@ -817,7 +801,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Gobierno Autónomo Departamental de Oruro - Bolivia 34 mil seguidores • 2 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este '"
     },
     {
       "id": "fb_gob_tarija",
@@ -1510,8 +1494,8 @@
       "city": "La Paz",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 39,
-      "events": 39,
+      "raw_items": 31,
+      "events": 31,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
@@ -1544,8 +1528,8 @@
       "city": "Cochabamba",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 11,
-      "events": 11,
+      "raw_items": 9,
+      "events": 9,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
@@ -1561,8 +1545,8 @@
       "city": "Quillacollo",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 8,
-      "events": 8,
+      "raw_items": 1,
+      "events": 1,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
@@ -1578,8 +1562,8 @@
       "city": "Santa Cruz de la Sierra",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 39,
-      "events": 39,
+      "raw_items": 36,
+      "events": 36,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
@@ -1612,8 +1596,8 @@
       "city": "Tarija",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 11,
-      "events": 11,
+      "raw_items": 10,
+      "events": 10,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
