@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:38:33-04:00",
+  "generated_at": "2026-12-01T12:11:18-04:00",
   "coverage": {
     "fuentes_totales": 70,
     "con_datos_alguna_vez": 68,
@@ -9,7 +9,6 @@
     ],
     "bloqueadas_en_la_ultima_corrida": [
       "fb_abya_yala",
-      "fb_alcaldia_el_alto",
       "fb_atb",
       "fb_bolivision",
       "fb_el_diario",
@@ -21,13 +20,12 @@
       "fb_municipio_sucre",
       "fb_municipio_tarija",
       "fb_municipio_trinidad",
-      "fb_reduno",
       "fb_superticket",
       "fb_teatro_aire_libre"
     ],
     "con_fallos_persistentes": [],
-    "horas_promedio_sin_datos": 227.3,
-    "horas_maximo_sin_datos": 2463.5
+    "horas_promedio_sin_datos": 224.6,
+    "horas_maximo_sin_datos": 2481.0
   },
   "sources": [
     {
@@ -175,13 +173,22 @@
       "tier": 2,
       "region": "La Paz",
       "city": "El Alto",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-1/690650532_1286492256998748_2223459163960067785_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=KlYe5s1LoDoQ7kNvwE0JXUg&_nc_oc=Adp_NI31xpNpXL3OxGE8dkyhLP_m4vwgYr5oOAlSLs23XNW2pbYhiRZ3n772KL7NkyA&_nc_zt=24&_nc_ht=scontent-atl3-2.xx&_nc_gid=lz0Dosd57VJTetbmvysL4w&_nc_ss=7f389&oh=00_AQV0aK_VcBxekhIhAMlVI_3vziSy3DmY4OJqcmFEDIEAvw&oe=6B14AF40",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_de_evento_en_el_texto",
+          "score": 40,
+          "category": "otro",
+          "url": "https://www.facebook.com/ElAltoAlcaldia/videos/no-m%C3%A1s-lodo-y-charcos-de-agua-hoy-iniciamos-el-vaciado-de-la-cancha-polifunciona/1102058782878105/",
+          "has_image": true,
+          "text_preview": "No más lodo y charcos de agua, hoy iniciamos el vaciado de la cancha polifuncional en la unidad educativa Ana María Romero de la zona San Miguel del Distrito 7 #GAM… Ver más No más lodo y charcos de agua, hoy iniciamos el vaciado de la cancha polifuncional en la unidad educativa Ana María Romero de la zona San Miguel del Distrito 7 #GAM… Ver más Tenemos problemas para reproducir este video. Más in"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_gobernacion_lapaz",
@@ -328,13 +335,22 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t1.30497-1/453178253_471506465671661_2781666950760530985_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=d00ff1&_nc_ohc=ylG0pIZx8XIQ7kNvwGmMYPP&_nc_oc=AdoIDlzsM_KasIeRam1MHIK68_DXmgVB9kU0uhcYBS0-M2PH3f4RpJDq3A373us_PPA&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_ss=7f389&oh=00_AQW848QD6mu5QWPv1dsTIpjkV-pgZRkOV80bQTnzSUy6aA&oe=6B36507A",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 6,
+          "category": "otro",
+          "url": "https://www.facebook.com/RedUnotv/posts/pfbid02Sr8eYeYHqd2DftxgMSFsvVrFBJ6MLNcNXLxwoichivdwdkAuA1b8LgZK7emyaGJ4l?__cft__[0]=AZjCqC3pAZLIZY2PJjuTzunYNYk5RLgzV7g0VjCjC7zVzZpvDqNOQAwtRGhmKWSu9y8wIUTVtJ1voMIZP9VDqVXqf68n_m-E8DZlSLkp8l4dNPiCPaib6yBgaP19dhewjlxDZSAVnas4JpAby8OrTQKKVoYlGs5G51RASTeRFuJ4uIZYHlxPvjsu4_M&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "https://r-1.tv/3722b5 | El exministro de Hidrocarburos considera que mantener precios subvencionados favorece el desvío de carburantes hacia otros mercados. Sin embar… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_unitel",
@@ -487,7 +503,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Abya Yala Tv - Bolivia 151 mil seguidores • 242 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a u'"
     },
     {
       "id": "fb_eldeber_radio",
@@ -538,7 +554,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. PUQ-ZCM-AGOW Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_fundacion_cultural_bcb",
@@ -708,7 +724,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Gobierno Autónomo Municipal de Tarija 85 mil seguidores • 28 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Pued'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_municipio_potosi",
