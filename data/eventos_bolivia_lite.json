@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-04T16:55:01-04:00",
+  "generated_at": "2026-12-04T23:00:24-04:00",
   "timezone": "America/La_Paz",
   "summary": {
-    "events_total": 74,
-    "events_today": 16
+    "events_total": 76,
+    "events_today": 17
   },
   "filters": {
     "ui_groups": [
@@ -90,7 +90,7 @@
       {
         "key": "otro",
         "label": "Otros",
-        "count": 2
+        "count": 3
       },
       {
         "key": "nightlife",
@@ -98,14 +98,14 @@
         "count": 2
       },
       {
-        "key": "teatro",
-        "label": "Teatro",
+        "key": "danza",
+        "label": "Danza",
         "count": 2
       },
       {
-        "key": "danza",
-        "label": "Danza",
-        "count": 1
+        "key": "teatro",
+        "label": "Teatro",
+        "count": 2
       },
       {
         "key": "taller",
@@ -127,7 +127,7 @@
       {
         "key": "Cochabamba",
         "label": "Cochabamba",
-        "count": 18
+        "count": 19
       },
       {
         "key": "La Paz",
@@ -155,13 +155,13 @@
         "count": 5
       },
       {
-        "key": "Tarija",
-        "label": "Tarija",
-        "count": 3
-      },
-      {
         "key": "Potosí",
         "label": "Potosí",
+        "count": 4
+      },
+      {
+        "key": "Tarija",
+        "label": "Tarija",
         "count": 3
       },
       {
@@ -174,7 +174,7 @@
       {
         "key": "Cochabamba",
         "label": "Cochabamba",
-        "count": 24
+        "count": 25
       },
       {
         "key": "La Paz",
@@ -197,6 +197,11 @@
         "count": 7
       },
       {
+        "key": "Potosí",
+        "label": "Potosí",
+        "count": 4
+      },
+      {
         "key": "Oruro",
         "label": "Oruro",
         "count": 4
@@ -205,33 +210,28 @@
         "key": "Tarija",
         "label": "Tarija",
         "count": 3
-      },
-      {
-        "key": "Potosí",
-        "label": "Potosí",
-        "count": 3
       }
     ],
     "when": [
       {
         "key": "hoy",
         "label": "Hoy",
-        "count": 17
+        "count": 18
       },
       {
         "key": "esta_semana",
         "label": "Esta semana",
-        "count": 19
+        "count": 20
       },
       {
         "key": "este_mes",
         "label": "Este mes",
-        "count": 27
+        "count": 28
       },
       {
         "key": "todos",
         "label": "Todos",
-        "count": 74
+        "count": 76
       }
     ],
     "price": [
@@ -243,19 +243,19 @@
       {
         "key": "pagado",
         "label": "Con entrada",
-        "count": 20
+        "count": 21
       },
       {
         "key": "por_confirmar",
         "label": "Precio por confirmar",
-        "count": 49
+        "count": 50
       }
     ],
     "media": [
       {
         "key": "con_foto",
         "label": "Con foto",
-        "count": 66
+        "count": 68
       },
       {
         "key": "con_video",
@@ -292,6 +292,36 @@
       {
         "key": "1495",
         "label": "1495",
+        "count": 1
+      },
+      {
+        "key": "CNM",
+        "label": "CNM",
+        "count": 1
+      },
+      {
+        "key": "alianzafrancesa",
+        "label": "alianzafrancesa",
+        "count": 1
+      },
+      {
+        "key": "cochabamba_bolivia",
+        "label": "cochabamba_bolivia",
+        "count": 1
+      },
+      {
+        "key": "aprenderfrancés",
+        "label": "aprenderfrancés",
+        "count": 1
+      },
+      {
+        "key": "idiomas",
+        "label": "idiomas",
+        "count": 1
+      },
+      {
+        "key": "bonjour",
+        "label": "bonjour",
         "count": 1
       },
       {
@@ -353,36 +383,6 @@
         "key": "OrientaciónVocacional",
         "label": "OrientaciónVocacional",
         "count": 1
-      },
-      {
-        "key": "Cochabamba",
-        "label": "Cochabamba",
-        "count": 1
-      },
-      {
-        "key": "ATar",
-        "label": "ATar",
-        "count": 1
-      },
-      {
-        "key": "KellyLedezma",
-        "label": "KellyLedezma",
-        "count": 1
-      },
-      {
-        "key": "Exposición",
-        "label": "Exposición",
-        "count": 1
-      },
-      {
-        "key": "Arte",
-        "label": "Arte",
-        "count": 1
-      },
-      {
-        "key": "ArteContemporáneo",
-        "label": "ArteContemporáneo",
-        "count": 1
       }
     ],
     "source_classes": [
@@ -394,7 +394,7 @@
       {
         "key": "venue",
         "label": "venue",
-        "count": 13
+        "count": 15
       },
       {
         "key": "cartelera_cine",
@@ -433,15 +433,16 @@
       "evt_ec99435d29a2e8",
       "evt_90c6618516de3a",
       "evt_8ebc23dee99152",
-      "evt_06ecc7004d434b",
       "evt_ca849d5a7ef1ef",
       "evt_20306755d2cb8c",
       "evt_52c1039df3c980",
       "evt_a5f8bad99467e3",
+      "evt_38e3ffddd95f21",
       "evt_9a61c4131df941",
       "evt_ed9712b138eb59",
       "evt_87be3ea0369300",
-      "evt_b470206d5b6e85"
+      "evt_b470206d5b6e85",
+      "evt_06ecc7004d434b"
     ],
     "tomorrow": [
       "evt_c2a3680d4cc3ad",
@@ -466,15 +467,16 @@
       "evt_ec99435d29a2e8",
       "evt_90c6618516de3a",
       "evt_8ebc23dee99152",
-      "evt_06ecc7004d434b",
       "evt_ca849d5a7ef1ef",
       "evt_20306755d2cb8c",
       "evt_52c1039df3c980",
       "evt_a5f8bad99467e3",
+      "evt_38e3ffddd95f21",
       "evt_9a61c4131df941",
       "evt_ed9712b138eb59",
       "evt_87be3ea0369300",
       "evt_b470206d5b6e85",
+      "evt_06ecc7004d434b",
       "evt_2c84e78b84b6ca",
       "evt_77460cd52f99b6",
       "evt_463d66a9230abb",
@@ -493,17 +495,17 @@
   },
   "coverage_by_department": {
     "La Paz": {
-      "events_total": 32,
+      "events_total": 30,
       "events_upcoming": 14,
       "events_with_image": 13,
       "events_with_video": 0,
       "sources_total": 26,
-      "sources_ok": 5
+      "sources_ok": 3
     },
     "Cochabamba": {
-      "events_total": 30,
-      "events_upcoming": 24,
-      "events_with_image": 24,
+      "events_total": 31,
+      "events_upcoming": 25,
+      "events_with_image": 25,
       "events_with_video": 0,
       "sources_total": 13,
       "sources_ok": 4
@@ -514,7 +516,7 @@
       "events_with_image": 6,
       "events_with_video": 0,
       "sources_total": 13,
-      "sources_ok": 4
+      "sources_ok": 3
     },
     "Chuquisaca": {
       "events_total": 11,
@@ -522,7 +524,7 @@
       "events_with_image": 7,
       "events_with_video": 0,
       "sources_total": 8,
-      "sources_ok": 2
+      "sources_ok": 3
     },
     "Oruro": {
       "events_total": 4,
@@ -533,12 +535,12 @@
       "sources_ok": 1
     },
     "Potosí": {
-      "events_total": 3,
-      "events_upcoming": 3,
-      "events_with_image": 3,
+      "events_total": 4,
+      "events_upcoming": 4,
+      "events_with_image": 4,
       "events_with_video": 0,
       "sources_total": 3,
-      "sources_ok": 0
+      "sources_ok": 1
     },
     "Tarija": {
       "events_total": 6,
@@ -546,7 +548,7 @@
       "events_with_image": 1,
       "events_with_video": 0,
       "sources_total": 5,
-      "sources_ok": 2
+      "sources_ok": 3
     },
     "Beni": {
       "events_total": 0,
@@ -568,7 +570,7 @@
   "coverage_by_category": {
     "cine": {
       "label": "Cine",
-      "events_total": 57,
+      "events_total": 54,
       "events_upcoming": 15,
       "events_with_image": 15,
       "events_with_video": 0
@@ -589,9 +591,9 @@
     },
     "danza": {
       "label": "Danza",
-      "events_total": 1,
-      "events_upcoming": 1,
-      "events_with_image": 1,
+      "events_total": 2,
+      "events_upcoming": 2,
+      "events_with_image": 2,
       "events_with_video": 0
     },
     "deporte": {
@@ -603,7 +605,7 @@
     },
     "exposicion": {
       "label": "Exposiciones",
-      "events_total": 5,
+      "events_total": 6,
       "events_upcoming": 5,
       "events_with_image": 5,
       "events_with_video": 0
@@ -638,9 +640,9 @@
     },
     "otro": {
       "label": "Otros",
-      "events_total": 2,
-      "events_upcoming": 2,
-      "events_with_image": 2,
+      "events_total": 3,
+      "events_upcoming": 3,
+      "events_with_image": 3,
       "events_with_video": 0
     },
     "taller": {
@@ -1290,108 +1292,6 @@
       "source_count": 1
     },
     {
-      "event_id": "evt_06ecc7004d434b",
-      "title": "Película en cartelera de cine",
-      "category": "cine",
-      "category_label": "Cine",
-      "starts_at": "2026-12-04T16:50:00-04:00",
-      "starts_at_ms": 1796417400000,
-      "ends_at_ms": null,
-      "multi_day": false,
-      "display_date": "Viernes 4 de diciembre · 16:50",
-      "lifecycle": "hoy",
-      "lifecycle_label": "Hoy",
-      "days_until": 0,
-      "is_upcoming": true,
-      "city": "Santa Cruz de la Sierra",
-      "department": "Santa Cruz",
-      "venue": "Cinemark - Ventura - Cinemark",
-      "image_url": "https://cdn.bolivia.com/cine/2026/9/los-juegos-del-hambre-amanecer-en-la-cosecha-47834.jpg",
-      "has_video": false,
-      "video_thumbnail_url": null,
-      "is_free": false,
-      "price_from": null,
-      "currency": null,
-      "price_label": null,
-      "organizer": null,
-      "showtimes": [
-        "16:50",
-        "20:00",
-        "15:50",
-        "18:00",
-        "19:00",
-        "16:30",
-        "19:40",
-        "14:20",
-        "17:30",
-        "20:40",
-        "15:40",
-        "20:20",
-        "21:50",
-        "15:20",
-        "17:40",
-        "18:20",
-        "21:00",
-        "17:10",
-        "18:30",
-        "14:30",
-        "15:10",
-        "16:00",
-        "19:30",
-        "18:40",
-        "21:30",
-        "16:10",
-        "20:10",
-        "17:00"
-      ],
-      "formats": [
-        "2D - DBOX - XD - Doblada",
-        "2D - Doblada",
-        "2D - PRE - Doblada",
-        "2D - PRE - Subtitulada",
-        "2D - DBOX - Doblada"
-      ],
-      "occurrences": [
-        "2026-12-04T16:50:00-04:00",
-        "2026-12-04T20:00:00-04:00",
-        "2026-12-04T15:50:00-04:00",
-        "2026-12-04T18:00:00-04:00",
-        "2026-12-04T19:00:00-04:00",
-        "2026-12-04T16:30:00-04:00",
-        "2026-12-04T19:40:00-04:00",
-        "2026-12-04T14:20:00-04:00",
-        "2026-12-04T17:30:00-04:00",
-        "2026-12-04T20:40:00-04:00",
-        "2026-12-04T15:40:00-04:00",
-        "2026-12-04T20:20:00-04:00",
-        "2026-12-04T21:50:00-04:00",
-        "2026-12-04T15:20:00-04:00",
-        "2026-12-04T17:40:00-04:00",
-        "2026-12-04T18:20:00-04:00",
-        "2026-12-04T21:00:00-04:00",
-        "2026-12-04T17:10:00-04:00",
-        "2026-12-04T18:30:00-04:00",
-        "2026-12-04T14:30:00-04:00",
-        "2026-12-04T15:10:00-04:00",
-        "2026-12-04T16:00:00-04:00",
-        "2026-12-04T19:30:00-04:00",
-        "2026-12-04T18:40:00-04:00",
-        "2026-12-04T21:30:00-04:00",
-        "2026-12-04T16:10:00-04:00",
-        "2026-12-04T20:10:00-04:00",
-        "2026-12-04T17:00:00-04:00"
-      ],
-      "content_genre": null,
-      "duration_minutes": null,
-      "age_restriction": null,
-      "director": null,
-      "cast": [],
-      "quality_score": 68,
-      "is_featured": true,
-      "status": "programado",
-      "source_count": 1
-    },
-    {
       "event_id": "evt_ca849d5a7ef1ef",
       "title": "Película en cartelera de cine",
       "category": "cine",
@@ -1681,6 +1581,44 @@
       "source_count": 1
     },
     {
+      "event_id": "evt_38e3ffddd95f21",
+      "title": "Casa Nacional de Moneda - Fundación Cultural del Banco Central de Bolivia",
+      "category": "otro",
+      "category_label": "Otros",
+      "starts_at": "2026-12-04T17:25:00-04:00",
+      "starts_at_ms": 1796419500000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Viernes 4 de diciembre · 17:25",
+      "lifecycle": "hoy",
+      "lifecycle_label": "Hoy",
+      "days_until": 0,
+      "is_upcoming": true,
+      "city": "Potosí",
+      "department": "Potosí",
+      "venue": "Casa Nacional de Moneda",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/935194870_1517964776861207_4437666253840983565_n.png?stp=dst-jpg_tt6&cstp=mx1440x1800&ctp=s640x640&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Hg_B2WdXxBIQ7kNvwGVpdMh&_nc_oc=AdrbckBgYYs_9GADPc55z1yTUo-254uZ6GEpfaH2Vs1khabFNw2QDM0bUqNgRfBkR9Q&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=lZ0dwIaSzQaSCE8Fvm68Fg&_nc_ss=7f389&oh=00_AQUEpiB0FF2XBFzNOizc2bsKNc3_5wXgA11PHA0M8voqLA&oe=6B1950FD",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 65,
+      "is_featured": true,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
       "event_id": "evt_9a61c4131df941",
       "title": "Película en cartelera de cine",
       "category": "cine",
@@ -1873,6 +1811,78 @@
       "director": null,
       "cast": [],
       "quality_score": 72,
+      "is_featured": true,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
+      "event_id": "evt_06ecc7004d434b",
+      "title": "Película en cartelera de cine",
+      "category": "cine",
+      "category_label": "Cine",
+      "starts_at": "2026-12-04T20:00:00-04:00",
+      "starts_at_ms": 1796428800000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Viernes 4 de diciembre · 20:00",
+      "lifecycle": "hoy",
+      "lifecycle_label": "Hoy",
+      "days_until": 0,
+      "is_upcoming": true,
+      "city": "Santa Cruz de la Sierra",
+      "department": "Santa Cruz",
+      "venue": "Cinemark - Ventura - Cinemark",
+      "image_url": "https://cdn.bolivia.com/cine/2026/9/los-juegos-del-hambre-amanecer-en-la-cosecha-47834.jpg",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [
+        "20:00",
+        "19:00",
+        "19:40",
+        "20:40",
+        "20:20",
+        "18:30",
+        "18:20",
+        "21:00",
+        "18:40",
+        "21:30",
+        "21:50",
+        "20:10",
+        "19:30"
+      ],
+      "formats": [
+        "2D - DBOX - XD - Doblada",
+        "2D - Doblada",
+        "2D - PRE - Doblada",
+        "2D - PRE - Subtitulada",
+        "2D - DBOX - Doblada"
+      ],
+      "occurrences": [
+        "2026-12-04T20:00:00-04:00",
+        "2026-12-04T19:00:00-04:00",
+        "2026-12-04T19:40:00-04:00",
+        "2026-12-04T20:40:00-04:00",
+        "2026-12-04T20:20:00-04:00",
+        "2026-12-04T18:30:00-04:00",
+        "2026-12-04T18:20:00-04:00",
+        "2026-12-04T21:00:00-04:00",
+        "2026-12-04T18:40:00-04:00",
+        "2026-12-04T21:30:00-04:00",
+        "2026-12-04T21:50:00-04:00",
+        "2026-12-04T20:10:00-04:00",
+        "2026-12-04T19:30:00-04:00"
+      ],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 68,
       "is_featured": true,
       "status": "programado",
       "source_count": 1
@@ -2291,6 +2301,44 @@
       "director": null,
       "cast": [],
       "quality_score": 59,
+      "is_featured": false,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
+      "event_id": "evt_4bce17a268b1a4",
+      "title": "Alianza Francesa de Cochabamba",
+      "category": "danza",
+      "category_label": "Danza",
+      "starts_at": "2027-01-26T19:30:00-04:00",
+      "starts_at_ms": 1801006200000,
+      "ends_at_ms": 1801799940000,
+      "multi_day": true,
+      "display_date": "Del 26 de enero al 4 de febrero · 19:30",
+      "lifecycle": "proximo",
+      "lifecycle_label": "Próximos",
+      "days_until": 53,
+      "is_upcoming": true,
+      "city": "Cochabamba",
+      "department": "Cochabamba",
+      "venue": null,
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/934533388_1456624466083288_8488135383866075198_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=xOBlz5MfOaUQ7kNvwFL61Eo&_nc_oc=AdoCn2AFym2zMMwJNGJDHoW7j-wk_wO6buDFQYfB6AVWZ2m22vtxyp2T3iySUEAG9wQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=iBo93kUwHtzz-qfEzg5yEA&_nc_ss=7f389&oh=00_AQWWH9K6MR5wf3Zp38m3rc-btb3FIEzNu4-LtEoOodGqtA&oe=6B194768",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": 200.0,
+      "currency": "BOB",
+      "price_label": "Bs 200 - 250",
+      "organizer": null,
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 63,
       "is_featured": false,
       "status": "programado",
       "source_count": 1
