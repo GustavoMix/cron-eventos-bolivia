@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-05T08:01:08-04:00",
+  "generated_at": "2026-12-05T16:34:30-04:00",
   "timezone": "America/La_Paz",
   "summary": {
-    "events_total": 72,
+    "events_total": 73,
     "events_today": 14
   },
   "filters": {
@@ -73,13 +73,13 @@
         "count": 8
       },
       {
-        "key": "exposicion",
-        "label": "Exposiciones",
-        "count": 5
-      },
-      {
         "key": "concierto",
         "label": "Conciertos",
+        "count": 6
+      },
+      {
+        "key": "exposicion",
+        "label": "Exposiciones",
         "count": 5
       },
       {
@@ -194,7 +194,7 @@
       {
         "key": "Bolivia",
         "label": "Bolivia",
-        "count": 6
+        "count": 7
       },
       {
         "key": "Oruro",
@@ -226,12 +226,12 @@
       {
         "key": "este_mes",
         "label": "Este mes",
-        "count": 25
+        "count": 26
       },
       {
         "key": "todos",
         "label": "Todos",
-        "count": 72
+        "count": 73
       }
     ],
     "price": [
@@ -243,7 +243,7 @@
       {
         "key": "pagado",
         "label": "Con entrada",
-        "count": 19
+        "count": 20
       },
       {
         "key": "por_confirmar",
@@ -255,7 +255,7 @@
       {
         "key": "con_foto",
         "label": "Con foto",
-        "count": 64
+        "count": 65
       },
       {
         "key": "con_video",
@@ -409,7 +409,7 @@
       {
         "key": "ticketera",
         "label": "ticketera",
-        "count": 6
+        "count": 7
       },
       {
         "key": "municipio",
@@ -427,7 +427,6 @@
     "today": [
       "evt_c2a3680d4cc3ad",
       "evt_c9b2c38c3556f5",
-      "evt_f844646d19e176",
       "evt_bb38d3d2d9d4d6",
       "evt_55d989aaeb2ade",
       "evt_d6d3ffe871f096",
@@ -439,13 +438,13 @@
       "evt_483ed066d1b8bd",
       "evt_ecc4f16ffad505",
       "evt_6bb342d3f6b386",
+      "evt_f844646d19e176",
       "evt_ccb16a0e344907"
     ],
     "tomorrow": [],
     "this_weekend": [
       "evt_c2a3680d4cc3ad",
       "evt_c9b2c38c3556f5",
-      "evt_f844646d19e176",
       "evt_bb38d3d2d9d4d6",
       "evt_55d989aaeb2ade",
       "evt_d6d3ffe871f096",
@@ -457,6 +456,7 @@
       "evt_483ed066d1b8bd",
       "evt_ecc4f16ffad505",
       "evt_6bb342d3f6b386",
+      "evt_f844646d19e176",
       "evt_ccb16a0e344907"
     ],
     "free": [
@@ -468,7 +468,6 @@
     ],
     "featured": [
       "evt_c2a3680d4cc3ad",
-      "evt_f844646d19e176",
       "evt_bb38d3d2d9d4d6",
       "evt_55d989aaeb2ade",
       "evt_d6d3ffe871f096",
@@ -480,9 +479,11 @@
       "evt_483ed066d1b8bd",
       "evt_ecc4f16ffad505",
       "evt_6bb342d3f6b386",
+      "evt_f844646d19e176",
       "evt_ccb16a0e344907",
       "evt_2c84e78b84b6ca",
       "evt_77460cd52f99b6",
+      "evt_5035c99e2b2b36",
       "evt_463d66a9230abb",
       "evt_bb5cf19806c196",
       "evt_1e9cd168d22284",
@@ -499,31 +500,31 @@
   },
   "coverage_by_department": {
     "La Paz": {
-      "events_total": 35,
+      "events_total": 31,
       "events_upcoming": 14,
       "events_with_image": 13,
       "events_with_video": 0,
       "sources_total": 26,
-      "sources_ok": 5
+      "sources_ok": 3
     },
     "Cochabamba": {
-      "events_total": 33,
+      "events_total": 31,
       "events_upcoming": 24,
       "events_with_image": 24,
       "events_with_video": 0,
       "sources_total": 13,
-      "sources_ok": 4
+      "sources_ok": 3
     },
     "Santa Cruz": {
-      "events_total": 28,
+      "events_total": 24,
       "events_upcoming": 11,
       "events_with_image": 6,
       "events_with_video": 0,
       "sources_total": 13,
-      "sources_ok": 2
+      "sources_ok": 3
     },
     "Chuquisaca": {
-      "events_total": 12,
+      "events_total": 10,
       "events_upcoming": 7,
       "events_with_image": 7,
       "events_with_video": 0,
@@ -547,12 +548,12 @@
       "sources_ok": 0
     },
     "Tarija": {
-      "events_total": 7,
+      "events_total": 6,
       "events_upcoming": 3,
       "events_with_image": 1,
       "events_with_video": 0,
       "sources_total": 5,
-      "sources_ok": 2
+      "sources_ok": 3
     },
     "Beni": {
       "events_total": 0,
@@ -574,16 +575,16 @@
   "coverage_by_category": {
     "cine": {
       "label": "Cine",
-      "events_total": 67,
+      "events_total": 56,
       "events_upcoming": 15,
       "events_with_image": 15,
       "events_with_video": 0
     },
     "concierto": {
       "label": "Conciertos",
-      "events_total": 7,
-      "events_upcoming": 5,
-      "events_with_image": 5,
+      "events_total": 8,
+      "events_upcoming": 6,
+      "events_with_image": 6,
       "events_with_video": 0
     },
     "conferencia": {
@@ -665,7 +666,7 @@
     },
     "turismo": {
       "label": "Turismo y patrimonio",
-      "events_total": 3,
+      "events_total": 1,
       "events_upcoming": 1,
       "events_with_image": 1,
       "events_with_video": 0
@@ -745,129 +746,6 @@
       "cast": [],
       "quality_score": 51,
       "is_featured": false,
-      "status": "programado",
-      "source_count": 1
-    },
-    {
-      "event_id": "evt_f844646d19e176",
-      "title": "Película en cartelera de cine",
-      "category": "cine",
-      "category_label": "Cine",
-      "starts_at": "2026-12-05T10:30:00-04:00",
-      "starts_at_ms": 1796481000000,
-      "ends_at_ms": null,
-      "multi_day": false,
-      "display_date": "Sábado 5 de diciembre · 10:30",
-      "lifecycle": "hoy",
-      "lifecycle_label": "Hoy",
-      "days_until": 0,
-      "is_upcoming": true,
-      "city": "Santa Cruz de la Sierra",
-      "department": "Santa Cruz",
-      "venue": "Cinemark - Ventura - Cinemark",
-      "image_url": "https://cdn.bolivia.com/cine/2026/9/los-juegos-del-hambre-amanecer-en-la-cosecha-47834.jpg",
-      "has_video": false,
-      "video_thumbnail_url": null,
-      "is_free": false,
-      "price_from": null,
-      "currency": null,
-      "price_label": null,
-      "organizer": null,
-      "showtimes": [
-        "10:30",
-        "13:40",
-        "16:50",
-        "20:00",
-        "12:40",
-        "15:50",
-        "18:00",
-        "19:00",
-        "09:30",
-        "10:10",
-        "13:20",
-        "16:30",
-        "19:40",
-        "11:10",
-        "14:20",
-        "17:30",
-        "20:40",
-        "11:00",
-        "15:40",
-        "20:20",
-        "21:50",
-        "10:40",
-        "15:20",
-        "13:00",
-        "17:40",
-        "12:00",
-        "12:50",
-        "14:30",
-        "15:10",
-        "16:00",
-        "19:30",
-        "10:00"
-      ],
-      "formats": [
-        "2D - DBOX - XD - Doblada",
-        "2D - Doblada",
-        "2D - PRE - Doblada",
-        "2D - PRE - Subtitulada",
-        "2D - DBOX - Doblada"
-      ],
-      "occurrences": [
-        "2026-12-05T10:30:00-04:00",
-        "2026-12-05T13:40:00-04:00",
-        "2026-12-05T16:50:00-04:00",
-        "2026-12-05T20:00:00-04:00",
-        "2026-12-05T12:40:00-04:00",
-        "2026-12-05T15:50:00-04:00",
-        "2026-12-05T18:00:00-04:00",
-        "2026-12-05T19:00:00-04:00",
-        "2026-12-05T09:30:00-04:00",
-        "2026-12-05T10:10:00-04:00",
-        "2026-12-05T13:20:00-04:00",
-        "2026-12-05T16:30:00-04:00",
-        "2026-12-05T19:40:00-04:00",
-        "2026-12-05T11:10:00-04:00",
-        "2026-12-05T14:20:00-04:00",
-        "2026-12-05T17:30:00-04:00",
-        "2026-12-05T20:40:00-04:00",
-        "2026-12-05T11:00:00-04:00",
-        "2026-12-05T15:40:00-04:00",
-        "2026-12-05T20:20:00-04:00",
-        "2026-12-05T21:50:00-04:00",
-        "2026-12-05T10:40:00-04:00",
-        "2026-12-05T15:20:00-04:00",
-        "2026-12-05T13:00:00-04:00",
-        "2026-12-05T17:40:00-04:00",
-        "2026-12-05T12:00:00-04:00",
-        "2026-12-05T12:50:00-04:00",
-        "2026-12-05T14:30:00-04:00",
-        "2026-12-05T15:10:00-04:00",
-        "2026-12-05T16:00:00-04:00",
-        "2026-12-05T19:30:00-04:00",
-        "2026-12-05T10:00:00-04:00",
-        "2026-12-05T10:50:00-04:00",
-        "2026-12-05T14:00:00-04:00",
-        "2026-12-05T17:10:00-04:00",
-        "2026-12-05T18:30:00-04:00",
-        "2026-12-05T18:20:00-04:00",
-        "2026-12-05T21:00:00-04:00",
-        "2026-12-05T18:40:00-04:00",
-        "2026-12-05T21:30:00-04:00",
-        "2026-12-05T12:30:00-04:00",
-        "2026-12-05T16:10:00-04:00",
-        "2026-12-05T13:30:00-04:00",
-        "2026-12-05T17:00:00-04:00",
-        "2026-12-05T20:10:00-04:00"
-      ],
-      "content_genre": null,
-      "duration_minutes": null,
-      "age_restriction": null,
-      "director": null,
-      "cast": [],
-      "quality_score": 68,
-      "is_featured": true,
       "status": "programado",
       "source_count": 1
     },
@@ -1879,6 +1757,108 @@
       "source_count": 1
     },
     {
+      "event_id": "evt_f844646d19e176",
+      "title": "Película en cartelera de cine",
+      "category": "cine",
+      "category_label": "Cine",
+      "starts_at": "2026-12-05T16:50:00-04:00",
+      "starts_at_ms": 1796503800000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Sábado 5 de diciembre · 16:50",
+      "lifecycle": "hoy",
+      "lifecycle_label": "Hoy",
+      "days_until": 0,
+      "is_upcoming": true,
+      "city": "Santa Cruz de la Sierra",
+      "department": "Santa Cruz",
+      "venue": "Cinemark - Ventura - Cinemark",
+      "image_url": "https://cdn.bolivia.com/cine/2026/9/los-juegos-del-hambre-amanecer-en-la-cosecha-47834.jpg",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [
+        "16:50",
+        "20:00",
+        "15:50",
+        "18:00",
+        "19:00",
+        "16:30",
+        "19:40",
+        "14:20",
+        "17:30",
+        "20:40",
+        "15:40",
+        "20:20",
+        "21:50",
+        "15:20",
+        "17:40",
+        "18:20",
+        "21:00",
+        "17:10",
+        "18:30",
+        "14:30",
+        "15:10",
+        "16:00",
+        "19:30",
+        "18:40",
+        "21:30",
+        "16:10",
+        "20:10",
+        "17:00"
+      ],
+      "formats": [
+        "2D - DBOX - XD - Doblada",
+        "2D - Doblada",
+        "2D - PRE - Doblada",
+        "2D - PRE - Subtitulada",
+        "2D - DBOX - Doblada"
+      ],
+      "occurrences": [
+        "2026-12-05T16:50:00-04:00",
+        "2026-12-05T20:00:00-04:00",
+        "2026-12-05T15:50:00-04:00",
+        "2026-12-05T18:00:00-04:00",
+        "2026-12-05T19:00:00-04:00",
+        "2026-12-05T16:30:00-04:00",
+        "2026-12-05T19:40:00-04:00",
+        "2026-12-05T14:20:00-04:00",
+        "2026-12-05T17:30:00-04:00",
+        "2026-12-05T20:40:00-04:00",
+        "2026-12-05T15:40:00-04:00",
+        "2026-12-05T20:20:00-04:00",
+        "2026-12-05T21:50:00-04:00",
+        "2026-12-05T15:20:00-04:00",
+        "2026-12-05T17:40:00-04:00",
+        "2026-12-05T18:20:00-04:00",
+        "2026-12-05T21:00:00-04:00",
+        "2026-12-05T17:10:00-04:00",
+        "2026-12-05T18:30:00-04:00",
+        "2026-12-05T14:30:00-04:00",
+        "2026-12-05T15:10:00-04:00",
+        "2026-12-05T16:00:00-04:00",
+        "2026-12-05T19:30:00-04:00",
+        "2026-12-05T18:40:00-04:00",
+        "2026-12-05T21:30:00-04:00",
+        "2026-12-05T16:10:00-04:00",
+        "2026-12-05T20:10:00-04:00",
+        "2026-12-05T17:00:00-04:00"
+      ],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 68,
+      "is_featured": true,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
       "event_id": "evt_ccb16a0e344907",
       "title": "Película en cartelera de cine",
       "category": "cine",
@@ -1992,6 +1972,44 @@
       "price_from": 100.0,
       "currency": "None",
       "price_label": "Bs 100",
+      "organizer": "SuperTicket.bo",
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 72,
+      "is_featured": true,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
+      "event_id": "evt_5035c99e2b2b36",
+      "title": "Amaru en concierto: Despidiendo el Año",
+      "category": "concierto",
+      "category_label": "Conciertos",
+      "starts_at": "2026-12-18T19:30:00-04:00",
+      "starts_at_ms": 1797636600000,
+      "ends_at_ms": 1797566400000,
+      "multi_day": false,
+      "display_date": "Viernes 18 de diciembre · 19:30",
+      "lifecycle": "proximo",
+      "lifecycle_label": "Próximos",
+      "days_until": 13,
+      "is_upcoming": true,
+      "city": null,
+      "department": "Bolivia",
+      "venue": "Centro Cultural Torino",
+      "image_url": "https://superticket.bo/media/imagenes_eventos/home/2026/12/Shop5_Cuadrado_LMSbuGk.jpg",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": 70.0,
+      "currency": "None",
+      "price_label": "Bs 70",
       "organizer": "SuperTicket.bo",
       "showtimes": [],
       "formats": [],
