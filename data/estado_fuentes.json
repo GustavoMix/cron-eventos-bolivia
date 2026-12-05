@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:00:24-04:00",
+  "generated_at": "2026-12-05T08:01:08-04:00",
   "coverage": {
     "fuentes_totales": 70,
     "con_datos_alguna_vez": 68,
@@ -8,20 +8,20 @@
       "fb_ministerio_culturas"
     ],
     "bloqueadas_en_la_ultima_corrida": [
-      "fb_alianza_francesa_sucre",
-      "fb_crc_lapaz",
+      "fb_alianza_francesa_lapaz",
+      "fb_fexpocruz",
       "fb_fundacion_cultural_bcb",
       "fb_gam_cbba",
-      "fb_goethe_lapaz",
       "fb_lostiempos",
       "fb_ministerio_culturas",
       "fb_municipio_lapaz",
+      "fb_tarija_cultura",
       "fb_teatro_aire_libre",
       "fb_teatros_municipales_lapaz"
     ],
     "con_fallos_persistentes": [],
-    "horas_promedio_sin_datos": 188.1,
-    "horas_maximo_sin_datos": 2563.8
+    "horas_promedio_sin_datos": 179.7,
+    "horas_maximo_sin_datos": 2572.8
   },
   "sources": [
     {
@@ -67,13 +67,22 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/326302764_1301891790661238_494645145659689936_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1946&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=6QlZjtLAqWIQ7kNvwEnua3N&_nc_oc=AdqlBdbo7Frc8Xvou4IxXAHxuYo6SNBqANKWQcgGEyPkSe5BaLWoOszmJS7VPq7m5q0&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=7FWlCyD_LVboJ7aGLMeceg&_nc_ss=7f389&oh=00_AQUgqu0uO4uSFLTKPP8T4epuTTY8DadB4EetMd12ikoTZw&oe=6B19D036",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/1573529954800458/?__cft__[0]=AZhOH3hFdIS9HwiiVrpLDzISHEQandAIQ2SUkk-0QYUsBrHTgGSPKFrE0mfvZAR4_CrpepjGIr2jtLoZxGwzZdme1Up2Vzn4eFIiVkCHr0t44f9qmdKYVUCU4U9pcy3PoyncvJ4d9gNHbcv55nTcXjXOYT50R61kreFmIchdJTlDX1yP8jNrMYflmWyHHr2vdEHI&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "Steve Aoki ya está en #Bolivia!!! M… Ver más Steve Aoki ya está en #Bolivia!!! M… Ver más Tenemos problemas para reproducir este video. Más información"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_festivales_eventos",
@@ -102,12 +111,12 @@
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Fexpocruz 293 mil seguidores • 225 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un error técni'"
     },
     {
       "id": "fb_teatro_aire_libre",
@@ -141,7 +150,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. GMT-FML-XJSF Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. ABI-HRF-CPTO Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
     },
     {
       "id": "fb_amun_lapaz",
@@ -209,7 +218,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. ZDI-BQW-WLHH Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. NUY-MEW-AUIO Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
     },
     {
       "id": "fb_gob_cbba",
@@ -277,7 +286,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. BOM-YPV-QSDV Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. IFY-TGO-KABQ Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
     },
     {
       "id": "fb_opinion",
@@ -475,22 +484,13 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/871000228_1760278452768967_5369085719919323129_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=p720x720&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=TJ8kdDLmOEsQ7kNvwGa2nZE&_nc_oc=AdqdU6u-8DdKNEX08hEywSWv3ZwadxkVpNUUwOZwrL471-lYq83961SI2tbEyG9dg6w&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=sKB9RaJL9F4QBUUzsAojhA&_nc_ss=7f389&oh=00_AQXqjOvYmsJVDGwkk5Lf8eTAGPaRrRFcuC5HuvmTxKYbAA&oe=6B195BF0",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 6,
-          "category": "otro",
-          "url": "https://www.facebook.com/AbyaYalaTv/posts/pfbid021X3JEY3WcP4gcjGSMCo5HKdMbhQupSndb6NRrKH3GgCkA8QB1bCTNjpvVZzGqUwCl?__cft__[0]=AZiUdzsrW0_ydMXb5lVzMG3Qg9S9wZ3qMUxL66J0SK2GWpuSppZIHaMqqBve-DvYG7veCaW0BacwWZUD5KaE4E6Xvi-Gzx_bCNYoYdpvFUNnn_hHWhENAvvPkXA-UqZAeHsTmTgAkXYxTtUTW7KJfvzDMPY5-03zbsT7iax8l3ASfBJIevXTO7f5sL4&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "#EstadosUnidos Piloto canadiense Steve Mylrea aterriza en Florida tras violar el espacio aéreo cubano… Ver más #EstadosUnidos Piloto canadiense Steve Mylrea aterriza en Florida tras violar el espacio aéreo cubano… Ver más"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_eldeber_radio",
@@ -541,7 +541,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. RZK-XWP-MSUE Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. ROA-VGR-KAAT Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
     },
     {
       "id": "fb_fundacion_cultural_bcb",
@@ -586,13 +586,22 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-1/886552896_1605269878311656_9122383736169227369_n.jpg?stp=dst-jpg_tt6&cstp=mx954x953&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=kd9wqAwBCm0Q7kNvwEQnH8U&_nc_oc=AdqkFVg__hP8AP6Iz636DEbGZmtVHBOfW54T2FZb9EcoEUYad6Ekf6WwLRBlFaWJn4c&_nc_zt=24&_nc_ht=scontent-atl3-1.xx&_nc_gid=iMbuEZh2rVlF7X2GdOt4Jw&_nc_ss=7f389&oh=00_AQV_v625Lh9AszHhbTlNBh8jC3o3YkDiAG5sgRxoQ7q6Sw&oe=6B19D72A",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/ccelp.bo/posts/pfbid09YpfN8tTY78Lpc5PQLKMDwysxF32MWwXXkbpEYYyBNwiGqtpgDZddg6rA6EiXxHil?__cft__[0]=AZhl2TeaN-RgUBVTurkfuMWlNhEowZIoyi5V3JlidAdEVT_ygxJ2jmIMCYHtlzQY3b6b8_Vwgh6mZQFqYRumc8Q5vkjOixaRohE8nGH1t-RaZtWuPNfo26cGac9ZJ3HtuCWf8UZSkycezRU1rYftH6DK1Hn-LH7lGVKXZNz8Wt7jEGccef8LZfVs-I4&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "Escape Rooms por las Bibliotecas EUNIC Celebrando el Día Europeo de Autores Tr… Ver más Escape Rooms por las Bibliotecas EUNIC Celebrando el Día Europeo de Autores Tr… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_museo_nacional_arte",
@@ -637,13 +646,13 @@
       "tier": 1,
       "region": "Potosí",
       "city": "Potosí",
-      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/748745859_1475576784610073_3589186367146427662_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=fGUvPfumWYEQ7kNvwEKO15O&_nc_oc=AdqzpYzNCUYzSo3Mf-9QtgE2nFU3rp-gVomRkjDJYJU4bOLi6HCO0hVL-_yzx-ZdoeM&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=vVSuZGm9H1Yuqg7DPEoY8Q&_nc_ss=7f389&oh=00_AQUYglvb5k0_cEDxVyO1k31EESZvbW4i61eDM3-zQohuQg&oe=6B19374F",
-      "status": "ok",
-      "raw_items": 1,
-      "events": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
+      "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": null
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_crc_lapaz",
@@ -654,13 +663,22 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/489903616_1266244638844403_1058528984042186093_n.jpg?stp=dst-jpg_tt6&cstp=mx930x930&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=i8MCTr82GTsQ7kNvwEMRL-p&_nc_oc=AdpipIDIcXzRXGSeWdYDSp4kny0FylXv5dqA9XgZ0K3BBSJO7NEskwJVamgdaqltjbE&_nc_zt=24&_nc_ht=scontent-lga3-2.xx&_nc_gid=idC2X0yvxksxKNBlq42O1Q&_nc_ss=7f389&oh=00_AQVvZx07m-jB7ayctR0vR6vWOxxT7lyBmA87KyBCpQUY7w&oe=6B19CE92",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Centro de la Revolución Cultural 17 mil seguidores • 325 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede de'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 24,
+          "category": "teatro",
+          "url": "https://www.facebook.com/centrodelarevolucioncultural/posts/pfbid0256KcESArVeow3yLuarWcoT1THGBr29qseoshzHuQZU9QAuziuddbkLA75TgAtbRxl?__cft__[0]=AZjexQG4xiUTbCY-cwiiFb28L6Ym2MgdVqoR6o0F71VUGKn_HpsWWbMQR2BueYmwiTmkgz1w3RagjG0kfJ6qhz2l1261qskfqZJFPEGKWKDhMbvaD-XsMbQpakcxUP6qSSuJeJ43SPy6kSXlULMmHv94dzCym7PPUH9E2eQXoxWqTgHCj1XGPgRqyn-I7cdGLwHzAEY5eg&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "#CRC | 𝐄𝐋 𝐓𝐄𝐀𝐓𝐑𝐎 𝐍𝐎𝐒 𝐈𝐍𝐕𝐈𝐓𝐀 𝐀 𝐑𝐄𝐅𝐋𝐄𝐗𝐈𝐎𝐍𝐀𝐑 𝐒𝐎𝐁𝐑𝐄 𝐋𝐀 𝐉𝐔𝐒𝐓𝐈𝐂𝐈𝐀 𝐘 𝐄𝐋 𝐏𝐎𝐃𝐄𝐑 Compartimos la propuesta teatral \"𝗖𝗟𝗔𝗩𝗜𝗝𝗢: 𝗘𝘀𝗲 𝗵𝗼𝗺𝗯𝗿… Ver más #CRC | 𝐄𝐋 𝐓𝐄𝐀𝐓𝐑𝐎 𝐍𝐎𝐒 𝐈𝐍𝐕𝐈𝐓𝐀 𝐀 𝐑𝐄𝐅𝐋𝐄𝐗𝐈𝐎𝐍𝐀𝐑 𝐒𝐎𝐁𝐑𝐄 𝐋𝐀 𝐉𝐔𝐒𝐓𝐈𝐂𝐈𝐀 𝐘 𝐄𝐋 𝐏𝐎𝐃𝐄𝐑 Compartimos la propuesta teatral \"𝗖𝗟𝗔𝗩𝗜𝗝𝗢: 𝗘𝘀𝗲 𝗵𝗼𝗺𝗯𝗿… Ver más El contenido no está disponible en este momento Por lo general, esto sucede porque el propietario solo compartió el contenido con un g"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_municipio_sucre",
@@ -705,30 +723,13 @@
       "tier": 2,
       "region": "Tarija",
       "city": "Tarija",
-      "icon_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-1/860022429_1591124346393630_4143973801356347298_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=dXqvkJz_sZUQ7kNvwFczbBk&_nc_oc=AdoGtdVchTAWE3BItR1Gqmc_s-Zvm9dn9-9B9xVLlRgJoPxEdEG3UXyRioCGg6nEdrE&_nc_zt=24&_nc_ht=scontent-lga3-1.xx&_nc_gid=u2r3P96oAE5rZEhcWQLBJA&_nc_ss=7f389&oh=00_AQX97MKd6gxqM0vAKH6t4qJdaB3G1rdPuTLcJesuOXSp0Q&oe=6B1950C8",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/Gobierno.Autonomo.Municipal.Tarija/videos/3695441747277212/?__cft__[0]=AZhjr7Xxk0jazdmy5A86eqI1sla4umGv_xTAvoiulM6SaZWwP2DnBFIPMhVkUZ-5eHQQJVxTp_1B3ktoB0XORlS-7QcqPq1ZGWBqVRgZouqwCWf8doCexDcGtvGpByYuiOPypzgddeWcnv6o8GkWhBTDaJuK2kH6rdj-l2It1U_1wyZntpjHRRY8IZtVAB_BTTo&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "Adornos navideños hechos con material reciclados Excelente trabajo punto alto para el personal de obras públicas del Municipio Tenemos problemas para reproducir este video. Más información Ver más comentarios Virginia Ortega"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/Gobierno.Autonomo.Municipal.Tarija/videos/3695441747277212/?comment_id=1774458163623044&__cft__[0]=AZhjr7Xxk0jazdmy5A86eqI1sla4umGv_xTAvoiulM6SaZWwP2DnBFIPMhVkUZ-5eHQQJVxTp_1B3ktoB0XORlS-7QcqPq1ZGWBqVRgZouqwCWf8doCexDcGtvGpByYuiOPypzgddeWcnv6o8GkWhBTDaJuK2kH6rdj-l2It1U_1wyZntpjHRRY8IZtVAB_BTTo&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Excelente trabajo punto alto para el personal de obras públicas del Municipio Virginia Ortega"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_municipio_potosi",
@@ -927,12 +928,12 @@
       "region": "La Paz",
       "city": "La Paz",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_teatros_municipales_lapaz",
@@ -960,13 +961,22 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/327353662_741137784235064_8318577951319875007_n.png?stp=dst-png&cstp=mx626x626&ctp=s626x626&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=19QD5uJS-xIQ7kNvwHZmB-N&_nc_oc=AdoJjf1K0lGBODEdGBw7RXXvPQBvQOZSO-1qJleFJaVn4JRQwbT3ijaCMXf__x20DF0&_nc_zt=24&_nc_ht=scontent-lga3-2.xx&_nc_gid=xqdX_RxLOoxV70ma-L-FMw&_nc_ss=7f389&oh=00_AQVsDe4SVsHAW9dMUid8JTW37qNNOJggpA6dbwc8cQBlvQ&oe=6B19C907",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/CasaDeLaCulturaCochabamba/posts/pfbid02iFun2h8SewXk2HnmH2PrKhj2ejncq2J9NtSDHbwHoqYRX5J4zL9zFYK6v68bKWucl?__cft__[0]=AZjLomnmTXKcULkL6k8j-jJyZRhwCC0TvFD6sKaoPmO5M4c8g79z3bI1KseAUT4FrTCRfQzddak5JrwBl_bjg18-yhu9rKTue-a2Pp1Qw8xjvXb-BK9cDllDp3k2XM1wtRsyv7Lr02TWM17D3h2zlEfT4K8_j-O-ISPw9-5F_s9636UliTxnSoo8_cQ&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "¡𝗟𝗼𝘀 𝗽𝗿𝗲𝗺𝗶𝗼𝘀 𝗲𝘀𝘁𝗮́𝗻 𝗱𝗲 𝗹𝗼𝗰𝘂𝗿𝗮! ¡Haz que tu hogar bri… Ver más ¡𝗟𝗼𝘀 𝗽𝗿𝗲𝗺𝗶𝗼𝘀 𝗲𝘀𝘁𝗮́𝗻 𝗱𝗲 𝗹𝗼𝗰𝘂𝗿𝗮! ¡Haz que tu hogar bri… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_manzana1",
@@ -977,22 +987,13 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/657628652_1405689151599558_7132455753012962389_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s720x720&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=nCOswdCD4rUQ7kNvwHAneqg&_nc_oc=Adqmxgz18a_I9w6aGmwhDzzHtjaq1QH_a0eLtfhpx0nGW_VrM5g5Fh-Q-cWb9vACQnw&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=o0KwMZZdB7_HDHuWMhwTGw&_nc_ss=7f389&oh=00_AQWiVUaO2U3xftljorFtHuCnQUDvefbOIqJ3cH-dK9seNA&oe=6B196897",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_de_evento_en_el_texto",
-          "score": 34,
-          "category": "otro",
-          "url": "https://www.facebook.com/Manzana1espaciodearte/posts/pfbid0xoLjTtCx3TX5BXRcfj8o9XY7FLcLP8PjfjXiYDhXP14kzdXwa5TUpL8WquHuHiP5l?__cft__[0]=AZis62P4pG-MXVwSCNpsoYNlAY10piDgNBlWMIqb0ZqhloownmmgQyjZBhv0G8broCiwZsQXi2VCQBRU6W1HD1YRMSEv0IyDwRRyMkgQPYH4MPEpesXBMkBcEBVUQNTxQ2Yrj4buBRK41k9y93mRaBdVtyRc4GH_-u3ZwtLTZsn6VrvgNdkrO4FuCDo&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "2 días, hace 2 días miércoles, 2 de diciembre de 2026 a las 9:20 am 2 días ¿Todavía no la has visto?… Ver más Todas las reacciones:"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_casa_melchor_pinto",
@@ -1021,12 +1022,12 @@
       "region": "Tarija",
       "city": "Tarija",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Dirección de Cultura y Patrimonio Gobierno Autónomo Departamental de Tarija 14 mil seguidores • 300 seguidos Más Publicaciones Información Reels Fotos Esta página '"
     },
     {
       "id": "fb_fundacion_patino_cbba",
@@ -1054,13 +1055,22 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/914369371_1592040646295207_7830897400888409230_n.avif?stp=dst-jpg_tt6&cstp=mx400x400&ctp=s400x400&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=BhcKjea1mRwQ7kNvwGoi5qe&_nc_oc=Ado3lqMR1DPQSQcb5PhpiaZweCYr3rXST3DqW4hkF_EOt9xvVxEbxwITayfAdadgnnQ&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=fUxlLM5oB4T6Q4I_RBUJWA&_nc_ss=7f389&oh=00_AQURbz9zPjzcfc4gErlX-d0Uxe4hHeNKuw-pf1Iblms6NQ&oe=6B19DAF4",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. VCW-KPJ-TPIM Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/goetheinstitut.lapaz/posts/pfbid02bNrfG9KxPhtp9etWAKbPSUYCoRQoyRHpQNqwT6f8zFUv3amZxFYmBwhhmX5DB25El?__cft__[0]=AZh8AaBCu6UkoCduuzBd3JfSsQ12nGrRplIUjfQp4VnrKzejcUhSHZG56TeuUwfcdRARcrwMTmdovk3D_LViPCtgYZf8cCthedAD1HERwQzh09McW77luPQAsuvZqSTlOFzDhLAgEoS0Gs0Fawfr_FixNdPrvyN_CJfMX3BvcuFdqwGuXG6lXolX83s&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "A pedido de muchos de nuestros seguidores volvemos a compartir la receta del Glühwein. Ustedes piden, nosotros estamos para complacerlos. … Ver más A pedido de muchos de nuestros seguidores volvemos a compartir la receta del Glühwein. Ustedes piden, nosotros estamos para complacerlos. … Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_alianza_francesa_cbba",
@@ -1071,13 +1081,13 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/936088295_1701152622051167_7772152369839469925_n.jpg?stp=dst-jpg_tt6&cstp=mx1334x1334&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=35F1-vMpZSQQ7kNvwFHr_Hf&_nc_oc=AdqG9gDYe9KpBvfZnHOy-Egtt7umnpjN_2a4-jTXagHrXZvqHgwEVP-pcDyKqZ3r1Y0&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=gZy0gSxbCSA_MTk9uQTRZA&_nc_ss=7f389&oh=00_AQX9BMAax1a0L6T1oVLdE6UhWBiyv4yF9gVkWb9iK3HQRg&oe=6B196C50",
-      "status": "ok",
-      "raw_items": 1,
-      "events": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
+      "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": null
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_alianza_francesa_sucre",
@@ -1088,13 +1098,22 @@
       "tier": 1,
       "region": "Chuquisaca",
       "city": "Sucre",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-qro3-1.xx.fbcdn.net/v/t39.30808-1/341351281_688004476432014_2289124810583481295_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1638&ctp=p720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=Ef-MVH1dmq8Q7kNvwEraNn1&_nc_oc=AdpuHljOj_ADG73hUfHorWgqPzIDFoOAsxUQqTzz8cDP9lw5z2mwItma2VwslzoITyk&_nc_zt=24&_nc_ht=scontent-qro3-1.xx&_nc_gid=SevYBYPd3CqlUgsY_feTmw&_nc_ss=7f389&oh=00_AQVftdoEBLE7OQ-Sg5ByVvH0p87GuBotqZDirXC74cIBQw&oe=6B19BE12",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. OXH-STU-YNGH Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Inici'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/AlianzaFrancesaSucre/posts/pfbid02RGqR8dRJm7BzhNyEHayLMFy2RHjcYd3nc4mDj7axiW32Lt31f93fd8XtmwjWV9Jhl?__cft__[0]=AZhfVWq_KV_HgWTLL8e0S-aoyXuBaW33G9qBG7xWcsLhNx-gAgh3yCveTSyBkIlYzY1rm6m6VCiwqdKhpAjcZtTJrZ9zb4_yWMxGkbVGD5dfeIaxxvOK2uef7BAxj9D08hOPduuiqTtvsv0e8WWnul55ASzf9vGIQR5tGrFJgQ0wwXZne0hvb5-rKCc&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "¡CHUNTUNQUIS EN LA ALIANZA FRANCESA! Lu… Ver más ¡CHUNTUNQUIS EN LA ALIANZA FRANCESA! Lu… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_centro_cultura_scz",
@@ -1139,22 +1158,13 @@
       "tier": 1,
       "region": "Chuquisaca",
       "city": "Sucre",
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/612029655_1396428305605672_5825903729373284780_n.jpg?stp=dst-jpg_tt6&cstp=mx1250x1250&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=1YTDJM6pfiMQ7kNvwHWB_Fb&_nc_oc=AdqjxQt1K20LavekL2UiqR-7eLM3idhDTRql0bRZJK2Erhti4OrZV2rBGu9kN4aiZVQ&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=5cBAidOivZq25rp_dE92Vw&_nc_ss=7f389&oh=00_AQUkrkXuW5qeAeSFMKH1qyKq4NVs3LGLU7F99mos-mpy7w&oe=6B1944A4",
-      "status": "ok",
-      "raw_items": 2,
-      "events": 1,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 8,
-          "category": "otro",
-          "url": "https://www.facebook.com/musefsucre/posts/pfbid0rCZSAmVywwYKb615zk7o8hX2M6HUiKCfGMGgCesysCe5zpFm4kDwfStKyEmSRUMhl?comment_id=927525680326122&__cft__[0]=AZih30LENXyR0jxz-k38yFvz2E0SHvAvlhq88znz1Henv9JFPvxjmEkWdtCguE7ywanr9Mm9A0x8n8ihAzEhya8h1dlsq5Anjpm-4A3bI4MN1eh4pNik6r9Vc2jlndVkgd4OwojdnSP459i77OExvfr8BQCm-8lBoe4--DK_v5UydteCTlKF8G1ibKE&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Muchas gracias MUSEF Regional Sucre Maryy Ríos"
-        }
-      ],
-      "error": null
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
+      "events": 0,
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_usfx",
@@ -1574,8 +1584,8 @@
       "city": "Cochabamba",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 9,
-      "events": 9,
+      "raw_items": 10,
+      "events": 10,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
@@ -1608,8 +1618,8 @@
       "city": "Santa Cruz de la Sierra",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 34,
-      "events": 34,
+      "raw_items": 36,
+      "events": 36,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
@@ -1642,8 +1652,8 @@
       "city": "Tarija",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 10,
-      "events": 10,
+      "raw_items": 11,
+      "events": 11,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
