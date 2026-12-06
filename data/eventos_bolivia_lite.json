@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-06T07:58:22-04:00",
+  "generated_at": "2026-12-06T16:35:06-04:00",
   "timezone": "America/La_Paz",
   "summary": {
-    "events_total": 72,
-    "events_today": 13
+    "events_total": 73,
+    "events_today": 14
   },
   "filters": {
     "ui_groups": [
@@ -63,14 +63,14 @@
         "count": 15
       },
       {
-        "key": "festival",
-        "label": "Festivales",
+        "key": "feria",
+        "label": "Ferias y expos",
         "count": 9
       },
       {
-        "key": "feria",
-        "label": "Ferias y expos",
-        "count": 8
+        "key": "festival",
+        "label": "Festivales",
+        "count": 9
       },
       {
         "key": "concierto",
@@ -184,7 +184,7 @@
       {
         "key": "Santa Cruz",
         "label": "Santa Cruz",
-        "count": 11
+        "count": 12
       },
       {
         "key": "Bolivia",
@@ -216,22 +216,22 @@
       {
         "key": "hoy",
         "label": "Hoy",
-        "count": 13
+        "count": 14
       },
       {
         "key": "esta_semana",
         "label": "Esta semana",
-        "count": 15
+        "count": 16
       },
       {
         "key": "este_mes",
         "label": "Este mes",
-        "count": 24
+        "count": 25
       },
       {
         "key": "todos",
         "label": "Todos",
-        "count": 72
+        "count": 73
       }
     ],
     "price": [
@@ -248,19 +248,19 @@
       {
         "key": "por_confirmar",
         "label": "Precio por confirmar",
-        "count": 47
+        "count": 48
       }
     ],
     "media": [
       {
         "key": "con_foto",
         "label": "Con foto",
-        "count": 64
+        "count": 65
       },
       {
         "key": "con_video",
         "label": "Con video",
-        "count": 0
+        "count": 1
       }
     ],
     "tags": [
@@ -412,20 +412,19 @@
         "count": 7
       },
       {
-        "key": "eventos",
-        "label": "eventos",
+        "key": "municipio",
+        "label": "municipio",
         "count": 2
       },
       {
-        "key": "municipio",
-        "label": "municipio",
-        "count": 1
+        "key": "eventos",
+        "label": "eventos",
+        "count": 2
       }
     ]
   },
   "sections": {
     "today": [
-      "evt_9d0900df7bfeac",
       "evt_a9316c204c16d2",
       "evt_71b4be088b5064",
       "evt_2d14489920f9ae",
@@ -437,11 +436,12 @@
       "evt_e1d18300bf396e",
       "evt_914c0d3b257b44",
       "evt_bd00be1fc7db62",
+      "evt_9015d118f6c906",
+      "evt_9d0900df7bfeac",
       "evt_18686e1f7f2508"
     ],
     "tomorrow": [],
     "this_weekend": [
-      "evt_9d0900df7bfeac",
       "evt_a9316c204c16d2",
       "evt_71b4be088b5064",
       "evt_2d14489920f9ae",
@@ -453,6 +453,8 @@
       "evt_e1d18300bf396e",
       "evt_914c0d3b257b44",
       "evt_bd00be1fc7db62",
+      "evt_9015d118f6c906",
+      "evt_9d0900df7bfeac",
       "evt_18686e1f7f2508"
     ],
     "free": [
@@ -462,7 +464,6 @@
       "evt_b97f0ee05c975b"
     ],
     "featured": [
-      "evt_9d0900df7bfeac",
       "evt_a9316c204c16d2",
       "evt_71b4be088b5064",
       "evt_2d14489920f9ae",
@@ -474,6 +475,7 @@
       "evt_e1d18300bf396e",
       "evt_914c0d3b257b44",
       "evt_bd00be1fc7db62",
+      "evt_9d0900df7bfeac",
       "evt_18686e1f7f2508",
       "evt_2c84e78b84b6ca",
       "evt_77460cd52f99b6",
@@ -494,7 +496,7 @@
   },
   "coverage_by_department": {
     "La Paz": {
-      "events_total": 34,
+      "events_total": 31,
       "events_upcoming": 14,
       "events_with_image": 13,
       "events_with_video": 0,
@@ -502,23 +504,23 @@
       "sources_ok": 3
     },
     "Cochabamba": {
-      "events_total": 34,
+      "events_total": 32,
       "events_upcoming": 25,
       "events_with_image": 25,
       "events_with_video": 0,
       "sources_total": 13,
-      "sources_ok": 4
+      "sources_ok": 5
     },
     "Santa Cruz": {
-      "events_total": 28,
-      "events_upcoming": 11,
-      "events_with_image": 6,
-      "events_with_video": 0,
+      "events_total": 25,
+      "events_upcoming": 12,
+      "events_with_image": 7,
+      "events_with_video": 1,
       "sources_total": 13,
-      "sources_ok": 3
+      "sources_ok": 4
     },
     "Chuquisaca": {
-      "events_total": 11,
+      "events_total": 10,
       "events_upcoming": 6,
       "events_with_image": 6,
       "events_with_video": 0,
@@ -542,7 +544,7 @@
       "sources_ok": 0
     },
     "Tarija": {
-      "events_total": 7,
+      "events_total": 6,
       "events_upcoming": 3,
       "events_with_image": 1,
       "events_with_video": 0,
@@ -555,7 +557,7 @@
       "events_with_image": 0,
       "events_with_video": 0,
       "sources_total": 3,
-      "sources_ok": 1
+      "sources_ok": 2
     },
     "Pando": {
       "events_total": 0,
@@ -569,7 +571,7 @@
   "coverage_by_category": {
     "cine": {
       "label": "Cine",
-      "events_total": 67,
+      "events_total": 56,
       "events_upcoming": 15,
       "events_with_image": 15,
       "events_with_video": 0
@@ -611,10 +613,10 @@
     },
     "feria": {
       "label": "Ferias y expos",
-      "events_total": 9,
-      "events_upcoming": 8,
-      "events_with_image": 3,
-      "events_with_video": 0
+      "events_total": 10,
+      "events_upcoming": 9,
+      "events_with_image": 4,
+      "events_with_video": 1
     },
     "festival": {
       "label": "Festivales",
@@ -667,130 +669,6 @@
     }
   },
   "events": [
-    {
-      "event_id": "evt_9d0900df7bfeac",
-      "title": "Película en cartelera de cine",
-      "category": "cine",
-      "category_label": "Cine",
-      "starts_at": "2026-12-06T10:30:00-04:00",
-      "starts_at_ms": 1796567400000,
-      "ends_at_ms": null,
-      "multi_day": false,
-      "display_date": "Domingo 6 de diciembre · 10:30",
-      "lifecycle": "hoy",
-      "lifecycle_label": "Hoy",
-      "days_until": 0,
-      "is_upcoming": true,
-      "city": "Santa Cruz de la Sierra",
-      "department": "Santa Cruz",
-      "venue": "Cinemark - Ventura - Cinemark",
-      "image_url": "https://cdn.bolivia.com/cine/2026/9/los-juegos-del-hambre-amanecer-en-la-cosecha-47834.jpg",
-      "has_video": false,
-      "video_thumbnail_url": null,
-      "is_free": false,
-      "price_from": null,
-      "currency": null,
-      "price_label": null,
-      "organizer": null,
-      "showtimes": [
-        "10:30",
-        "13:40",
-        "16:50",
-        "20:00",
-        "12:40",
-        "15:50",
-        "18:30",
-        "19:00",
-        "09:30",
-        "10:10",
-        "13:20",
-        "16:30",
-        "19:40",
-        "11:10",
-        "14:20",
-        "17:30",
-        "20:40",
-        "11:00",
-        "15:40",
-        "18:00",
-        "20:20",
-        "21:50",
-        "10:40",
-        "15:20",
-        "13:00",
-        "17:40",
-        "12:00",
-        "12:50",
-        "14:30",
-        "15:10",
-        "16:00",
-        "19:30"
-      ],
-      "formats": [
-        "2D - DBOX - XD - Doblada",
-        "2D - Doblada",
-        "2D - PRE - Doblada",
-        "2D - PRE - Subtitulada",
-        "2D - DBOX - Doblada",
-        "2D - DISTENDIDA - Doblada"
-      ],
-      "occurrences": [
-        "2026-12-06T10:30:00-04:00",
-        "2026-12-06T13:40:00-04:00",
-        "2026-12-06T16:50:00-04:00",
-        "2026-12-06T20:00:00-04:00",
-        "2026-12-06T12:40:00-04:00",
-        "2026-12-06T15:50:00-04:00",
-        "2026-12-06T18:30:00-04:00",
-        "2026-12-06T19:00:00-04:00",
-        "2026-12-06T09:30:00-04:00",
-        "2026-12-06T10:10:00-04:00",
-        "2026-12-06T13:20:00-04:00",
-        "2026-12-06T16:30:00-04:00",
-        "2026-12-06T19:40:00-04:00",
-        "2026-12-06T11:10:00-04:00",
-        "2026-12-06T14:20:00-04:00",
-        "2026-12-06T17:30:00-04:00",
-        "2026-12-06T20:40:00-04:00",
-        "2026-12-06T11:00:00-04:00",
-        "2026-12-06T15:40:00-04:00",
-        "2026-12-06T18:00:00-04:00",
-        "2026-12-06T20:20:00-04:00",
-        "2026-12-06T21:50:00-04:00",
-        "2026-12-06T10:40:00-04:00",
-        "2026-12-06T15:20:00-04:00",
-        "2026-12-06T13:00:00-04:00",
-        "2026-12-06T17:40:00-04:00",
-        "2026-12-06T12:00:00-04:00",
-        "2026-12-06T12:50:00-04:00",
-        "2026-12-06T14:30:00-04:00",
-        "2026-12-06T15:10:00-04:00",
-        "2026-12-06T16:00:00-04:00",
-        "2026-12-06T19:30:00-04:00",
-        "2026-12-06T10:00:00-04:00",
-        "2026-12-06T10:50:00-04:00",
-        "2026-12-06T14:00:00-04:00",
-        "2026-12-06T17:10:00-04:00",
-        "2026-12-06T13:30:00-04:00",
-        "2026-12-06T17:00:00-04:00",
-        "2026-12-06T18:20:00-04:00",
-        "2026-12-06T21:00:00-04:00",
-        "2026-12-06T18:40:00-04:00",
-        "2026-12-06T21:30:00-04:00",
-        "2026-12-06T14:50:00-04:00",
-        "2026-12-06T16:40:00-04:00",
-        "2026-12-06T20:10:00-04:00"
-      ],
-      "content_genre": null,
-      "duration_minutes": null,
-      "age_restriction": null,
-      "director": null,
-      "cast": [],
-      "quality_score": 68,
-      "is_featured": true,
-      "status": "programado",
-      "source_count": 1
-    },
     {
       "event_id": "evt_a9316c204c16d2",
       "title": "Película en cartelera de cine",
@@ -1833,6 +1711,148 @@
         "2026-12-06T21:45:00-04:00",
         "2026-12-06T12:45:00-04:00",
         "2026-12-06T10:25:00-04:00"
+      ],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 68,
+      "is_featured": true,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
+      "event_id": "evt_9015d118f6c906",
+      "title": "41 reacciones · 5 comentarios | ¡Hoy es el día! A partir de las 15:00, vení a la 2.ª Feria Manos Emprendedoras –…",
+      "category": "feria",
+      "category_label": "Ferias y expos",
+      "starts_at": "2026-12-06T15:00:00-04:00",
+      "starts_at_ms": 1796583600000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Domingo 6 de diciembre · 15:00",
+      "lifecycle": "hoy",
+      "lifecycle_label": "Hoy",
+      "days_until": 0,
+      "is_upcoming": true,
+      "city": null,
+      "department": "Santa Cruz",
+      "venue": null,
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/944415215_18513198505096777_7829920674938970134_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=n0fnW59-jz8Q7kNvwEFDtf-&_nc_oc=Adr_4e1zMJSFs76ZW6HW_2-2mf1Waz9_Ab9F9n50k0LYPYMFCGyu3oxJOw1N94ihwWU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=MrrJ58HQSLXoGM7UJaCrOA&_nc_ss=7f389&oh=00_AQVImh01NW0xsQekiIamIt3qb6fTyYrN-1KQW_CU-npDCg&oe=6B1B906A",
+      "has_video": true,
+      "video_thumbnail_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/944415215_18513198505096777_7829920674938970134_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=n0fnW59-jz8Q7kNvwEFDtf-&_nc_oc=Adr_4e1zMJSFs76ZW6HW_2-2mf1Waz9_Ab9F9n50k0LYPYMFCGyu3oxJOw1N94ihwWU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=MrrJ58HQSLXoGM7UJaCrOA&_nc_ss=7f389&oh=00_AQVImh01NW0xsQekiIamIt3qb6fTyYrN-1KQW_CU-npDCg&oe=6B1B906A",
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 52,
+      "is_featured": false,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
+      "event_id": "evt_9d0900df7bfeac",
+      "title": "Película en cartelera de cine",
+      "category": "cine",
+      "category_label": "Cine",
+      "starts_at": "2026-12-06T16:50:00-04:00",
+      "starts_at_ms": 1796590200000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Domingo 6 de diciembre · 16:50",
+      "lifecycle": "hoy",
+      "lifecycle_label": "Hoy",
+      "days_until": 0,
+      "is_upcoming": true,
+      "city": "Santa Cruz de la Sierra",
+      "department": "Santa Cruz",
+      "venue": "Cinemark - Ventura - Cinemark",
+      "image_url": "https://cdn.bolivia.com/cine/2026/9/los-juegos-del-hambre-amanecer-en-la-cosecha-47834.jpg",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [
+        "16:50",
+        "20:00",
+        "15:50",
+        "18:30",
+        "19:00",
+        "16:30",
+        "19:40",
+        "14:20",
+        "17:30",
+        "20:40",
+        "15:40",
+        "18:00",
+        "20:20",
+        "21:50",
+        "15:20",
+        "17:40",
+        "18:20",
+        "21:00",
+        "17:10",
+        "14:30",
+        "15:10",
+        "16:00",
+        "19:30",
+        "18:40",
+        "21:30",
+        "14:50",
+        "16:40",
+        "20:10",
+        "17:00"
+      ],
+      "formats": [
+        "2D - DBOX - XD - Doblada",
+        "2D - Doblada",
+        "2D - PRE - Doblada",
+        "2D - PRE - Subtitulada",
+        "2D - DBOX - Doblada"
+      ],
+      "occurrences": [
+        "2026-12-06T16:50:00-04:00",
+        "2026-12-06T20:00:00-04:00",
+        "2026-12-06T15:50:00-04:00",
+        "2026-12-06T18:30:00-04:00",
+        "2026-12-06T19:00:00-04:00",
+        "2026-12-06T16:30:00-04:00",
+        "2026-12-06T19:40:00-04:00",
+        "2026-12-06T14:20:00-04:00",
+        "2026-12-06T17:30:00-04:00",
+        "2026-12-06T20:40:00-04:00",
+        "2026-12-06T15:40:00-04:00",
+        "2026-12-06T18:00:00-04:00",
+        "2026-12-06T20:20:00-04:00",
+        "2026-12-06T21:50:00-04:00",
+        "2026-12-06T15:20:00-04:00",
+        "2026-12-06T17:40:00-04:00",
+        "2026-12-06T18:20:00-04:00",
+        "2026-12-06T21:00:00-04:00",
+        "2026-12-06T17:10:00-04:00",
+        "2026-12-06T14:30:00-04:00",
+        "2026-12-06T15:10:00-04:00",
+        "2026-12-06T16:00:00-04:00",
+        "2026-12-06T19:30:00-04:00",
+        "2026-12-06T18:40:00-04:00",
+        "2026-12-06T21:30:00-04:00",
+        "2026-12-06T14:50:00-04:00",
+        "2026-12-06T16:40:00-04:00",
+        "2026-12-06T20:10:00-04:00",
+        "2026-12-06T17:00:00-04:00"
       ],
       "content_genre": null,
       "duration_minutes": null,
