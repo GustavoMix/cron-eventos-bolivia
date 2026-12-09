@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:28:20-04:00",
+  "generated_at": "2026-12-09T01:48:01-04:00",
   "coverage": {
     "fuentes_totales": 70,
     "con_datos_alguna_vez": 68,
@@ -8,8 +8,13 @@
       "fb_ministerio_culturas"
     ],
     "bloqueadas_en_la_ultima_corrida": [
+      "fb_alcaldia_el_alto",
+      "fb_casa_melchor_pinto",
+      "fb_centro_cultura_scz",
       "fb_eldeber",
       "fb_erbol",
+      "fb_espacio_patino_lapaz",
+      "fb_eventos_bolivia",
       "fb_gam_cbba",
       "fb_gob_oruro",
       "fb_lostiempos",
@@ -19,8 +24,8 @@
       "fb_teatro_aire_libre"
     ],
     "con_fallos_persistentes": [],
-    "horas_promedio_sin_datos": 170.8,
-    "horas_maximo_sin_datos": 2651.3
+    "horas_promedio_sin_datos": 179.0,
+    "horas_maximo_sin_datos": 2662.6
   },
   "sources": [
     {
@@ -67,12 +72,12 @@
       "region": "Bolivia",
       "city": null,
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. PAO-GFI-LLHM Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
     },
     {
       "id": "fb_festivales_eventos",
@@ -83,22 +88,13 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/456708984_923624456475497_4741253631361604860_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=FIYdwjc5T1EQ7kNvwFwPesa&_nc_oc=AdopYN0pzZ7JsciSr8fjY3Cw-JiUaEzwIxRZC9e7JrDAicdmM6fwBiqml8ei1rfW2S4&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=5mMHB9eDhtExl6CTDpzOiA&_nc_ss=7f389&oh=00_AQU4WAa4dXKge4q6vw4GQk5Hj95M6VFvFpXM_SLlS7b2TQ&oe=6B1E15C3",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 8,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/1736404487425826/?__cft__[0]=AZhaFsRUGhXfcG3ZxHCGbE630j_ulgeNavz8EAbQ-CnfQ6RZIeQnmhyznn8PKdj_czYJGbrYiR5Eny2hUVhVLj-7EHF0Cfy-QIbKj4VxestSE_-MYoW1nqmAZw-UeqeKqTtnFcsKdpuk_qHxSn5-Q5pGnjH6KfY7EgH_8Qagf8eaccWfzcnTohLpb_F-CK4-ukXv&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "Cuánto vacío hay en esta habitación tanta pasión colgada en la pared Ricardo Montaner #b… Ver más Cuánto vacío hay en esta habitación tanta pasión colgada en la pared Ricardo Montaner #b… Ver más Tenemos problemas para reproducir este video. Más información"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_fexpocruz",
@@ -149,7 +145,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. QDY-ANK-LLGJ Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. GRK-INT-OZYS Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
     },
     {
       "id": "fb_amun_lapaz",
@@ -178,12 +174,12 @@
       "region": "La Paz",
       "city": "El Alto",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. MMV-UND-ANZJ Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
     },
     {
       "id": "fb_gobernacion_lapaz",
@@ -217,7 +213,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. ZEA-ILN-IOCR Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. WCE-EMP-IRXR Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
     },
     {
       "id": "fb_gob_cbba",
@@ -285,7 +281,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. JSF-YUR-VXJB Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. NNV-RPT-BTCA Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
     },
     {
       "id": "fb_opinion",
@@ -296,30 +292,13 @@
       "tier": 3,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/684866589_1381114427380048_3328968822147263420_n.avif?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=55JPdXaesh8Q7kNvwFRD-R2&_nc_oc=AdrA1fDOl84qOCHMfh6-3kLz4AEXneiVraJq5z3rJVrkIdtAnFJIUChebdCNNsaLltM&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=Mwe1dnFx-UWcAbSqoYK5xg&_nc_ss=7f389&oh=00_AQV7TM3ZpdDUP9k-vJ8LxQBGbes6KOQlb3wY46-KFjR1Kg&oe=6B1E19A6",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 6,
-          "category": "otro",
-          "url": "https://www.facebook.com/DiarioOpinion/posts/pfbid02tNNTRxcbMnL5zMU4GfJGirpfAtHXfVgFYVkCsemfsXgkBzR88cuYbamBhoTfeii9l?__cft__[0]=AZhRdX3rqEW-Yd5ryBse0xviDZetjEhHNE-OqF8bpO6ruGti-PTL97yL2VSGT0dkoVxEpoRZk1bBeu3SLsZ4PErvs-4Q9klid2A0EHaKSdIMO2gEDnvclueW1Z5WDD6m6QrrMyfuvCiqesmJIfyClPleVB3vxB8fzkfZOn1EOHyfLppNyPdGQ-Cnvgw&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "El presidente Rodrigo Paz afirmó que la macroeconomía boliviana está estable y que ahora el desafío es que esa situación se traduzca en resultados para la economía de l… Ver más Para la ventanilla única. OPINION.COM.BO Paz: la macroeconomía está estable, ahora la microeconomía tiene que dar frutos Ver más comentarios Jorge B. Rodriguez"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/DiarioOpinion/posts/pfbid02tNNTRxcbMnL5zMU4GfJGirpfAtHXfVgFYVkCsemfsXgkBzR88cuYbamBhoTfeii9l?comment_id=1095144720252113&__cft__[0]=AZhRdX3rqEW-Yd5ryBse0xviDZetjEhHNE-OqF8bpO6ruGti-PTL97yL2VSGT0dkoVxEpoRZk1bBeu3SLsZ4PErvs-4Q9klid2A0EHaKSdIMO2gEDnvclueW1Z5WDD6m6QrrMyfuvCiqesmJIfyClPleVB3vxB8fzkfZOn1EOHyfLppNyPdGQ-Cnvgw&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Para la ventanilla única. Jorge B. Rodriguez"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_eldeber",
@@ -336,7 +315,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. JOK-HQN-MAVN Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. EGH-QPW-ZNCP Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
     },
     {
       "id": "fb_reduno",
@@ -421,7 +400,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Periódico Digital Erbol 597 mil seguidores • 2 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Periódico Digital Erbol 598 mil seguidores • 2 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un'"
     },
     {
       "id": "fb_el_diario",
@@ -449,22 +428,13 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-1/462177243_947080740783807_138883739190192321_n.jpg?stp=dst-jpg_tt6&cstp=mx851x851&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=J1r01nHzgVUQ7kNvwGfY3cm&_nc_oc=AdrqyC8fi1SgEnJ2u7NLakMDp7aAfU01YgsCNB6VjsUBq34lbdTPjz9ZjL-HGeM9yMQ&_nc_zt=24&_nc_ht=scontent-atl3-2.xx&_nc_gid=jWyF7N7dySBx76TgCypNBQ&_nc_ss=7f389&oh=00_AQVG1ijtcJPHGIGbsdK1wi9RZM0AhCzTinpRia-R9H7r-Q&oe=6B1E2088",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_de_evento_en_el_texto",
-          "score": 34,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/1509308597742250/?__cft__[0]=AZgsst5n3nVEDKShCfNI2FPKGLNzcWGg-_D4tl19iWl-MpoaOOiXxRcFcgfurU14K2ckziV65GX08vl4zwCglwhMUeSU6jp2zxJmXZdXGbYqK9b3khfGRTqqSJ7muFIAkQsYgrrG4qb_cUKr8aH5fTnvCwGjT88MKRkOPEajCXvKdVQHG0N-I-0deFhA76WUjXkt&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "#GrupoFides | #RadioFidesLaPaz #Política El presidente Rodrigo Paz confirmó que este lunes llegarán sus homólogos de Paraguay, Pedro Alliana, y Uruguay, Yamandú Orsi, … Ver más Tenemos problemas para reproducir este video. Más información"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_anf",
@@ -526,22 +496,13 @@
       "tier": 3,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/902755443_1180396121052196_5761275687725298277_n.avif?stp=dst-jpg_tt6&cstp=mx753x753&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=V24ujyXYPWEQ7kNvwFtn6Vs&_nc_oc=AdqX_9ENEZpPiSDwvJfYi0_BOiCWUiPBWtcSbK1g6n9PoQU_WiyZLPo9AOO7ffqsj4M&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=JMWc0FryeIFuuTt2ZGcHAA&_nc_ss=7f389&oh=00_AQUKKa4f2DV4kmq3J3upH-GMl76QpiT15ZXD1kiypU6nTQ&oe=6B1E1A3F",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_de_evento_en_el_texto",
-          "score": 34,
-          "category": "otro",
-          "url": "https://www.facebook.com/eldeberradio/videos/1271649451883244/?__cft__[0]=AZi8b_S2mniY0_EnvUwci1K0fumKNJdoxN8K5TEe1Qg5DVbM7cqmZVaGKOjFlHyiWOgadGEBeSuuTgBB10KsQ729qJ8asWKNktCyXqhLLFF1RZtbJsw2PnKPrlnR7BdTDP27yunrSzG4bykdIcAJYa1boSxRo8a1BFXcol2rZyeBClEUQsHOuY8gHFvNePCkAO8&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "#AquiEstoyENVIVO | MARTES 08-12-2026 Tenemos problemas para reproducir este video. Más información"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_fides_cbba",
@@ -552,22 +513,13 @@
       "tier": 3,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/608954805_1753269002592699_8721920969112624285_n.jpg?stp=dst-jpg_tt6&cstp=mx891x779&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=Nz59PK9GbMUQ7kNvwGxMR9O&_nc_oc=AdqLQVIM0X41wwEAHJZU5P-aRdxj_sccMqi1X7ReV3VL_28QwFpN_Ed5Tnak1NLneNk&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=ITmAh2Fj7vZPhF2fKLR_SQ&_nc_ss=7f389&oh=00_AQWfer_fW7o9yhXx5aiLXQazHch4P5yb0hU91qQR6Npq-g&oe=6B1E22F7",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/4179123942386696/?__cft__[0]=AZhLVrI6tiPtMTdJ28MxCS6tYcxT3lKtU5uSiFbtHKeA69ecy0Kq6adKbw4A2l-Lq9aoIpjUD1F4dpkw4Fds2KCALMHSuJorm_xBVReK9bAu3ybq5NXgO0z01GsuMFC_8BYYUWgeoRpljMRJoX03dPfHn7QQgdTOTugTHcwD1Gf0yk8zBEdUPdxJ6aRfKIxBGXVg&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "#GrupoFides | #FidesCochabamba Transporte pesado señala que no hay mantenimiento de carreteras. Además, el precio del diésel estaría afectando a sus trabajos. #noticia… Ver más #GrupoFides | #FidesCochabamba Transporte pesado señala que no hay mantenimiento de carreteras. Además, el precio del diésel estaría afectando a sus trabajos. #noticia… Ver más Tenemos problemas para reproducir este video. "
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_ministerio_culturas",
@@ -584,7 +536,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. SYT-OQK-SHYA Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (Fra'"
     },
     {
       "id": "fb_fundacion_cultural_bcb",
@@ -612,13 +564,13 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
-      "events": 0,
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/806073055_1515367603964978_7446835923590785498_n.jpg?stp=dst-jpg_tt6&cstp=mx719x703&ctp=s719x703&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=lEc4fPO5G1sQ7kNvwEFmFFV&_nc_oc=Adpnqi2Y7kctO1sXmfsJe3J_XFVW3XlyHqs0GKzIvkoyG5h951c33OcXkdz6GHuoJ7M&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=DtA3vYiYspPtvkwzchpwhw&_nc_ss=7f389&oh=00_AQXFF24oTu9_eR4ifWjG0ORk24P6bulfP7R-6OVPme1FUw&oe=6B1EC333",
+      "status": "ok",
+      "raw_items": 1,
+      "events": 1,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": null
     },
     {
       "id": "fb_ccelp",
@@ -737,7 +689,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Gobierno Autónomo Municipal de Oruro 307 mil seguidores • 2 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. DWS-AAI-LEXE Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
     },
     {
       "id": "fb_municipio_tarija",
@@ -816,22 +768,13 @@
       "tier": 2,
       "region": "Chuquisaca",
       "city": null,
-      "icon_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-1/688543748_1529092835442672_6050917350946150639_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ISHmUdKSkWEQ7kNvwFeceTd&_nc_oc=AdpltFR48Krbx_U5jyKrmHvdb-if8LiJrC1XHwJLsQi_zHX0kMox7bx1w572A13YsnY&_nc_zt=24&_nc_ht=scontent-atl3-1.xx&_nc_gid=Ds7RoB1R9_8O25eNrdwT7w&_nc_ss=7f389&oh=00_AQVOTUtZK2RmPkJs6jwtsUlvDx1-BY4mPK7TIkOgn5b9Pg&oe=6B1E0DAA",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 6,
-          "category": "otro",
-          "url": "https://www.facebook.com/GobChuquisaca/posts/pfbid0336T3utR7aqqN7LQXuAqBNywjwhFcn7m83hxigsEwD7jGqYRva9V62sKmRgznuruol?__cft__[0]=AZj_-8gFtVDpvEqO26mfb8qyxEipGhdVa68d-gaGVdsgY9PeQxo3dUeltbcdqKSQkjmONJtl_k_lL3PjP5FxiQPcZLi67W4-KWzWoVorDnO_4pvgfSdVbnuuy6EuYbeqeaNRHddq5EjdI2h9Bxr2Ka2k7fb4YXs4XpsVnfXmnr7fS5VaAF9Kw3J5KK4&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "¡EL HOSPITAL DEL DISTRITO 7 DEL CHACO SE ENCAMINA A SU REACTIVACIÓN!… Ver más"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_gob_oruro",
@@ -848,7 +791,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. LUZ-QEM-PFWX Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Gobierno Autónomo Departamental de Oruro - Bolivia 34 mil seguidores • 1 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este '"
     },
     {
       "id": "fb_gob_tarija",
@@ -876,30 +819,13 @@
       "tier": 2,
       "region": "Pando",
       "city": null,
-      "icon_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-1/913277662_1630278689141928_8803562088006325355_n.avif?stp=dst-jpg_tt6&cstp=mx1181x1181&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=kyQiZj_SPVIQ7kNvwFYHC75&_nc_oc=Adp0hOIzXc4IpfdXB_jgup-EJy34ngZMgaaMtXtcFOGaQ-LSyYBY9di6fbTcln-MJOM&_nc_zt=24&_nc_ht=scontent-atl3-2.xx&_nc_gid=g9iTOBJ9CX_W_C0WpLUieA&_nc_ss=7f389&oh=00_AQVl3t6c-oJ2Zfw6VSc0mnWNlKIwzUlKNK_zLGjvGq2kpw&oe=6B1E1EE2",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/gobiernodepartamentaldepando/posts/pfbid02MDVNN4AVKYvtpGS1oib6XAzvTY2uM1CyzpHe7NJHkscUEPqcydyYy6nDP1DfdLyTl?__cft__[0]=AZht-FZK-V1UJD5S_AKDvP9IpkfHG9LIN7dYgE3rBCvRZnNF2lGkaYwhyek0zhJt8tt8jQuWrzVJbQIIH9zZeKsCkJtA9G4fFsk5O0-8R2R1Op6X7U2Nh1PrqwV2IQyvqaYmGLwLObo-cQ0KuVUopTjube6yDo5erMjDWguR6QcbhlnxXXj0s4VdipSGO8qQj5sFeErKAQ&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "La AGETIC busca infraestructura para centros de innovación tecnológica El contenido no está disponible en este momento Por lo general, esto sucede porque el propietario solo compartió el contenido con un grupo reducido de personas, cambió quién puede verlo o este se eliminó. Mari Choque"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/gobiernodepartamentaldepando/posts/pfbid02MDVNN4AVKYvtpGS1oib6XAzvTY2uM1CyzpHe7NJHkscUEPqcydyYy6nDP1DfdLyTl?comment_id=584098196711804&__cft__[0]=AZht-FZK-V1UJD5S_AKDvP9IpkfHG9LIN7dYgE3rBCvRZnNF2lGkaYwhyek0zhJt8tt8jQuWrzVJbQIIH9zZeKsCkJtA9G4fFsk5O0-8R2R1Op6X7U2Nh1PrqwV2IQyvqaYmGLwLObo-cQ0KuVUopTjube6yDo5erMjDWguR6QcbhlnxXXj0s4VdipSGO8qQj5sFeErKAQ&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "La AGETIC busca infraestructura para centros de innovación tecnológica Mari Choque"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_gob_beni",
@@ -962,12 +888,12 @@
       "region": "La Paz",
       "city": "La Paz",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Fundación Patiño La Paz 42 mil seguidores • 55 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un'"
     },
     {
       "id": "fb_alianza_francesa_lapaz",
@@ -1047,12 +973,12 @@
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Casa Melchor Pinto 19 mil seguidores • 361 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un err'"
     },
     {
       "id": "fb_tarija_cultura",
@@ -1080,13 +1006,30 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/559274116_1251698593663065_6378498009903483997_n.jpg?stp=dst-jpg_tt6&cstp=mx886x886&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=j1t9tw-8yoYQ7kNvwHC1Luh&_nc_oc=AdoqpRzhfjLWvSGXMRnwKu7gLbPQlIWFpF7cZBqcT3ksnnKrqVM7Q_avTYhqfY7gYsg&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=wDfxshWAYXQLssxajnr2Eg&_nc_ss=7f389&oh=00_AQX_NoKuHYAPff9zwRwIv1TtVlsNzOEibSNiiB2kEs9iaA&oe=6B1EA7F4",
+      "status": "ok",
+      "raw_items": 2,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/FundacionPatinoCochabamba/posts/pfbid071AzRYKmRGVNHccsQL1WTtbJRZMigisRK54ttR5VrsyDnQWD9cmAYeoktrB8mENkl?__cft__[0]=AZhT5ipe4B__3LQcn3RwKVfEoI8nPdB_bJiFK0uCMyG_uKQOJLGZwb7nmFbS_leez7hoctURUdwrnlNVxXSz83jaArDU2B_aDn-GaJHCwsRjLpp0MiHtyL5RPIt8NLgqTMcfuYFRFTcpNdo-zWPFzy9QlZ6hW1JNmqeVXfsFE-7D_5Gv1O1hGEQ2s6k&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "#Cultura | UN DOMINGO EN VILLA ALBINA: ESPECIAL DE NAVIDAD … Ver más No pueden ampliar hasta el 23? Ver más comentarios Natalia Ledezma Vargas"
+        },
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.facebook.com/FundacionPatinoCochabamba/posts/pfbid071AzRYKmRGVNHccsQL1WTtbJRZMigisRK54ttR5VrsyDnQWD9cmAYeoktrB8mENkl?comment_id=1500804008657137&__cft__[0]=AZhT5ipe4B__3LQcn3RwKVfEoI8nPdB_bJiFK0uCMyG_uKQOJLGZwb7nmFbS_leez7hoctURUdwrnlNVxXSz83jaArDU2B_aDn-GaJHCwsRjLpp0MiHtyL5RPIt8NLgqTMcfuYFRFTcpNdo-zWPFzy9QlZ6hW1JNmqeVXfsFE-7D_5Gv1O1hGEQ2s6k&__tn__=R-R",
+          "has_image": false,
+          "text_preview": "No pueden ampliar hasta el 23? Natalia Ledezma Vargas"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_goethe_lapaz",
@@ -1149,12 +1092,12 @@
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. WPM-DBJ-PEWY Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
     },
     {
       "id": "fb_casa_libertad",
@@ -1303,8 +1246,8 @@
       "city": null,
       "icon_url": "https://superticket.bo/media/configuracion/favicon.ico",
       "status": "ok",
-      "raw_items": 6,
-      "events": 5,
+      "raw_items": 7,
+      "events": 6,
       "rejected": 1,
       "rejected_samples": [
         {
@@ -1660,8 +1603,8 @@
       "city": "Tarija",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 12,
-      "events": 12,
+      "raw_items": 10,
+      "events": 10,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
@@ -1734,13 +1677,38 @@
       "tier": 2,
       "region": "Tarija",
       "city": "Tarija",
-      "icon_url": null,
-      "status": "error",
-      "raw_items": 0,
+      "icon_url": "https://www.tarija.gob.bo/templates/tarija/images/nuevo.png",
+      "status": "ok",
+      "raw_items": 6,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Server error '502 Bad Gateway' for url 'https://www.tarija.gob.bo/' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+      "rejected": 6,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 24,
+          "category": "turismo",
+          "url": "https://www.tarija.gob.bo/gobierno/desarrollo-productivo-recursos-naturales",
+          "has_image": false,
+          "text_preview": "Información turística del Departamento de Tarija, encuentra lo que buscas aquí...noticias, eventos, lugares.... Descubre los diferentes sectores conformados por las unidades productivas del Departamento de Tarija :) El Programa Solidario Comunal (PROSOL), es un programa dependiente del Gobierno Autónomo Departamental que administra y transfiere de manera eficiente y transparente recursos departame"
+        },
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.tarija.gob.bo/normativa/manual-de-organizacion-y-funciones",
+          "has_image": false,
+          "text_preview": "Manuales de organizacion y funciones Powered by Phoca Download"
+        },
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.tarija.gob.bo/normativa/manual-de-organizacion-y-funciones/ejecutivo",
+          "has_image": false,
+          "text_preview": "Normativa - Ejecutivo Manual de Organización y Funciones - Unidad Departamental de Auditoría Interna (0) Manual de Organización y Funciones - MOFs Cercado MOF - SUB GOBERNACIN CERCADO.pdf Descarga Detalles Manual de Organización y Funciones - SECRETARIA ECONOMIA Y FINANZAS MOF - SECRETARIA_ECONOMIA Y FINANZAS.pdf Descarga Detalles Manual de Organización y Funciones Secretaria Departamental de Plan"
+        }
+      ],
+      "error": null
     },
     {
       "id": "web_uto_cultura",
