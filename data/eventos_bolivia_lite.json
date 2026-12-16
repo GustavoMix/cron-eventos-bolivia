@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-16T02:01:54-04:00",
+  "generated_at": "2026-12-16T13:19:14-04:00",
   "timezone": "America/La_Paz",
   "summary": {
-    "events_total": 74,
-    "events_today": 11
+    "events_total": 76,
+    "events_today": 12
   },
   "filters": {
     "ui_groups": [
@@ -60,12 +60,12 @@
       {
         "key": "cine",
         "label": "Cine",
-        "count": 13
+        "count": 14
       },
       {
         "key": "feria",
         "label": "Ferias y expos",
-        "count": 11
+        "count": 12
       },
       {
         "key": "festival",
@@ -132,7 +132,7 @@
       {
         "key": "La Paz",
         "label": "La Paz",
-        "count": 15
+        "count": 16
       },
       {
         "key": "Santa Cruz de la Sierra",
@@ -142,7 +142,7 @@
       {
         "key": "Sucre",
         "label": "Sucre",
-        "count": 7
+        "count": 8
       },
       {
         "key": "Quillacollo",
@@ -179,7 +179,7 @@
       {
         "key": "La Paz",
         "label": "La Paz",
-        "count": 14
+        "count": 15
       },
       {
         "key": "Santa Cruz",
@@ -189,7 +189,7 @@
       {
         "key": "Chuquisaca",
         "label": "Chuquisaca",
-        "count": 7
+        "count": 8
       },
       {
         "key": "Bolivia",
@@ -216,22 +216,22 @@
       {
         "key": "hoy",
         "label": "Hoy",
-        "count": 11
+        "count": 12
       },
       {
         "key": "esta_semana",
         "label": "Esta semana",
-        "count": 18
+        "count": 19
       },
       {
         "key": "este_mes",
         "label": "Este mes",
-        "count": 22
+        "count": 23
       },
       {
         "key": "todos",
         "label": "Todos",
-        "count": 74
+        "count": 76
       }
     ],
     "price": [
@@ -248,14 +248,14 @@
       {
         "key": "por_confirmar",
         "label": "Precio por confirmar",
-        "count": 49
+        "count": 51
       }
     ],
     "media": [
       {
         "key": "con_foto",
         "label": "Con foto",
-        "count": 64
+        "count": 66
       },
       {
         "key": "con_video",
@@ -288,6 +288,11 @@
         "key": "Cochabamba",
         "label": "Cochabamba",
         "count": 2
+      },
+      {
+        "key": "1495",
+        "label": "1495",
+        "count": 1
       },
       {
         "key": "alianzafrancesa",
@@ -378,11 +383,6 @@
         "key": "ATar",
         "label": "ATar",
         "count": 1
-      },
-      {
-        "key": "KellyLedezma",
-        "label": "KellyLedezma",
-        "count": 1
       }
     ],
     "source_classes": [
@@ -404,7 +404,7 @@
       {
         "key": "cartelera_cine",
         "label": "cartelera_cine",
-        "count": 11
+        "count": 12
       },
       {
         "key": "ticketera",
@@ -414,7 +414,7 @@
       {
         "key": "eventos",
         "label": "eventos",
-        "count": 2
+        "count": 3
       },
       {
         "key": "municipio",
@@ -425,7 +425,6 @@
   },
   "sections": {
     "today": [
-      "evt_e44712b5ad6799",
       "evt_c049ff905afb81",
       "evt_ccb081a872f3d8",
       "evt_46a47d0bdc4af6",
@@ -434,8 +433,10 @@
       "evt_ab85e156ec9cf1",
       "evt_408447547e7eaa",
       "evt_8b0f1d830e1ffe",
-      "evt_eb5304027bc319",
-      "evt_e2a03de073b10d"
+      "evt_5456b129ae45a1",
+      "evt_e2a03de073b10d",
+      "evt_e44712b5ad6799",
+      "evt_eb5304027bc319"
     ],
     "tomorrow": [],
     "this_weekend": [
@@ -450,7 +451,6 @@
       "evt_b97f0ee05c975b"
     ],
     "featured": [
-      "evt_e44712b5ad6799",
       "evt_c049ff905afb81",
       "evt_ccb081a872f3d8",
       "evt_46a47d0bdc4af6",
@@ -459,8 +459,10 @@
       "evt_ab85e156ec9cf1",
       "evt_408447547e7eaa",
       "evt_8b0f1d830e1ffe",
-      "evt_eb5304027bc319",
+      "evt_5456b129ae45a1",
       "evt_e2a03de073b10d",
+      "evt_e44712b5ad6799",
+      "evt_eb5304027bc319",
       "evt_686c1ceb5c50e0",
       "evt_5035c99e2b2b36",
       "evt_463d66a9230abb",
@@ -480,33 +482,33 @@
   },
   "coverage_by_department": {
     "La Paz": {
-      "events_total": 34,
-      "events_upcoming": 14,
-      "events_with_image": 13,
+      "events_total": 31,
+      "events_upcoming": 15,
+      "events_with_image": 14,
       "events_with_video": 0,
       "sources_total": 26,
       "sources_ok": 3
     },
     "Cochabamba": {
-      "events_total": 34,
+      "events_total": 32,
       "events_upcoming": 25,
       "events_with_image": 25,
       "events_with_video": 0,
       "sources_total": 13,
-      "sources_ok": 4
+      "sources_ok": 3
     },
     "Santa Cruz": {
-      "events_total": 29,
+      "events_total": 25,
       "events_upcoming": 13,
       "events_with_image": 6,
       "events_with_video": 2,
       "sources_total": 13,
-      "sources_ok": 3
+      "sources_ok": 2
     },
     "Chuquisaca": {
       "events_total": 10,
-      "events_upcoming": 7,
-      "events_with_image": 7,
+      "events_upcoming": 8,
+      "events_with_image": 8,
       "events_with_video": 0,
       "sources_total": 8,
       "sources_ok": 2
@@ -525,10 +527,10 @@
       "events_with_image": 3,
       "events_with_video": 0,
       "sources_total": 3,
-      "sources_ok": 1
+      "sources_ok": 0
     },
     "Tarija": {
-      "events_total": 7,
+      "events_total": 6,
       "events_upcoming": 3,
       "events_with_image": 1,
       "events_with_video": 0,
@@ -541,7 +543,7 @@
       "events_with_image": 0,
       "events_with_video": 0,
       "sources_total": 3,
-      "sources_ok": 1
+      "sources_ok": 2
     },
     "Pando": {
       "events_total": 0,
@@ -555,9 +557,9 @@
   "coverage_by_category": {
     "cine": {
       "label": "Cine",
-      "events_total": 63,
-      "events_upcoming": 13,
-      "events_with_image": 13,
+      "events_total": 52,
+      "events_upcoming": 14,
+      "events_with_image": 14,
       "events_with_video": 0
     },
     "concierto": {
@@ -597,9 +599,9 @@
     },
     "feria": {
       "label": "Ferias y expos",
-      "events_total": 12,
-      "events_upcoming": 11,
-      "events_with_image": 4,
+      "events_total": 13,
+      "events_upcoming": 12,
+      "events_with_image": 5,
       "events_with_video": 2
     },
     "festival": {
@@ -661,7 +663,7 @@
   },
   "events": [
     {
-      "event_id": "evt_e44712b5ad6799",
+      "event_id": "evt_c049ff905afb81",
       "title": "Película en cartelera de cine",
       "category": "cine",
       "category_label": "Cine",
@@ -781,86 +783,6 @@
       "source_count": 1
     },
     {
-      "event_id": "evt_c049ff905afb81",
-      "title": "Película en cartelera de cine",
-      "category": "cine",
-      "category_label": "Cine",
-      "starts_at": "2026-12-16T00:00:00-04:00",
-      "starts_at_ms": 1797393600000,
-      "ends_at_ms": null,
-      "multi_day": false,
-      "display_date": "Miércoles 16 de diciembre · 00:00",
-      "lifecycle": "hoy",
-      "lifecycle_label": "Hoy",
-      "days_until": 0,
-      "is_upcoming": true,
-      "city": "La Paz",
-      "department": "La Paz",
-      "venue": "Plaza 21 Mall - Multicine",
-      "image_url": "https://cdn.bolivia.com/cine/2026/8/avengers-doomsday-47702.jpg",
-      "has_video": false,
-      "video_thumbnail_url": null,
-      "is_free": false,
-      "price_from": null,
-      "currency": null,
-      "price_label": null,
-      "organizer": null,
-      "showtimes": [
-        "00:00",
-        "03:30",
-        "11:00",
-        "12:00",
-        "14:40",
-        "15:30",
-        "18:20",
-        "22:00",
-        "09:00",
-        "12:40",
-        "16:20",
-        "20:00",
-        "10:00",
-        "13:40",
-        "17:20",
-        "21:00",
-        "22:30",
-        "19:10"
-      ],
-      "formats": [
-        "2D PLUS",
-        "2D PLUS SUB",
-        "3D PLUS"
-      ],
-      "occurrences": [
-        "2026-12-16T00:00:00-04:00",
-        "2026-12-16T03:30:00-04:00",
-        "2026-12-16T11:00:00-04:00",
-        "2026-12-16T12:00:00-04:00",
-        "2026-12-16T14:40:00-04:00",
-        "2026-12-16T15:30:00-04:00",
-        "2026-12-16T18:20:00-04:00",
-        "2026-12-16T22:00:00-04:00",
-        "2026-12-16T09:00:00-04:00",
-        "2026-12-16T12:40:00-04:00",
-        "2026-12-16T16:20:00-04:00",
-        "2026-12-16T20:00:00-04:00",
-        "2026-12-16T10:00:00-04:00",
-        "2026-12-16T13:40:00-04:00",
-        "2026-12-16T17:20:00-04:00",
-        "2026-12-16T21:00:00-04:00",
-        "2026-12-16T22:30:00-04:00",
-        "2026-12-16T19:10:00-04:00"
-      ],
-      "content_genre": null,
-      "duration_minutes": null,
-      "age_restriction": null,
-      "director": null,
-      "cast": [],
-      "quality_score": 68,
-      "is_featured": true,
-      "status": "programado",
-      "source_count": 1
-    },
-    {
       "event_id": "evt_ccb081a872f3d8",
       "title": "Película en cartelera de cine",
       "category": "cine",
@@ -887,9 +809,12 @@
       "organizer": null,
       "showtimes": [
         "00:00",
+        "03:30",
         "09:00",
+        "09:30",
         "11:30",
         "12:30",
+        "13:00",
         "15:00",
         "15:30",
         "16:00",
@@ -900,24 +825,20 @@
         "22:00",
         "22:30",
         "23:00",
-        "03:30",
         "10:00",
         "13:30",
         "17:00",
         "20:30",
         "12:00",
+        "07:30",
         "10:15",
         "13:45",
         "17:15",
         "20:45",
-        "09:30",
-        "13:00",
         "16:30",
         "20:00",
-        "09:35",
-        "11:00",
         "16:20",
-        "13:20"
+        "09:55"
       ],
       "formats": [
         "2D",
@@ -928,9 +849,12 @@
       ],
       "occurrences": [
         "2026-12-16T00:00:00-04:00",
+        "2026-12-16T03:30:00-04:00",
         "2026-12-16T09:00:00-04:00",
+        "2026-12-16T09:30:00-04:00",
         "2026-12-16T11:30:00-04:00",
         "2026-12-16T12:30:00-04:00",
+        "2026-12-16T13:00:00-04:00",
         "2026-12-16T15:00:00-04:00",
         "2026-12-16T15:30:00-04:00",
         "2026-12-16T16:00:00-04:00",
@@ -941,24 +865,19 @@
         "2026-12-16T22:00:00-04:00",
         "2026-12-16T22:30:00-04:00",
         "2026-12-16T23:00:00-04:00",
-        "2026-12-16T03:30:00-04:00",
         "2026-12-16T10:00:00-04:00",
         "2026-12-16T13:30:00-04:00",
         "2026-12-16T17:00:00-04:00",
         "2026-12-16T20:30:00-04:00",
         "2026-12-16T12:00:00-04:00",
+        "2026-12-16T07:30:00-04:00",
         "2026-12-16T10:15:00-04:00",
         "2026-12-16T13:45:00-04:00",
         "2026-12-16T17:15:00-04:00",
         "2026-12-16T20:45:00-04:00",
-        "2026-12-16T09:30:00-04:00",
-        "2026-12-16T13:00:00-04:00",
         "2026-12-16T16:30:00-04:00",
         "2026-12-16T20:00:00-04:00",
-        "2026-12-16T09:35:00-04:00",
-        "2026-12-16T11:00:00-04:00",
         "2026-12-16T16:20:00-04:00",
-        "2026-12-16T13:20:00-04:00",
         "2026-12-16T09:55:00-04:00"
       ],
       "content_genre": null,
@@ -1127,6 +1046,7 @@
         "22:20",
         "23:00",
         "23:20",
+        "23:30",
         "10:00",
         "13:30",
         "17:00",
@@ -1136,8 +1056,7 @@
         "16:30",
         "20:00",
         "10:50",
-        "17:10",
-        "21:20"
+        "17:10"
       ],
       "formats": [
         "2D",
@@ -1166,6 +1085,7 @@
         "2026-12-16T22:20:00-04:00",
         "2026-12-16T23:00:00-04:00",
         "2026-12-16T23:20:00-04:00",
+        "2026-12-16T23:30:00-04:00",
         "2026-12-16T10:00:00-04:00",
         "2026-12-16T13:30:00-04:00",
         "2026-12-16T17:00:00-04:00",
@@ -1661,23 +1581,23 @@
       "source_count": 1
     },
     {
-      "event_id": "evt_eb5304027bc319",
+      "event_id": "evt_5456b129ae45a1",
       "title": "Película en cartelera de cine",
       "category": "cine",
       "category_label": "Cine",
-      "starts_at": "2026-12-16T10:40:00-04:00",
-      "starts_at_ms": 1797432000000,
+      "starts_at": "2026-12-16T10:15:00-04:00",
+      "starts_at_ms": 1797430500000,
       "ends_at_ms": null,
       "multi_day": false,
-      "display_date": "Miércoles 16 de diciembre · 10:40",
+      "display_date": "Miércoles 16 de diciembre · 10:15",
       "lifecycle": "hoy",
       "lifecycle_label": "Hoy",
       "days_until": 0,
       "is_upcoming": true,
-      "city": "Santa Cruz de la Sierra",
-      "department": "Santa Cruz",
-      "venue": "Cinemark - Ventura - Cinemark",
-      "image_url": "https://cdn.bolivia.com/cine/2026/8/avengers-doomsday-47702.jpg",
+      "city": "Sucre",
+      "department": "Chuquisaca",
+      "venue": "Cine SAS",
+      "image_url": "https://cdn.bolivia.com/cine/2026/5/spider-man-un-nuevo-dia-47429.jpg",
       "has_video": false,
       "video_thumbnail_url": null,
       "is_free": false,
@@ -1686,108 +1606,43 @@
       "price_label": null,
       "organizer": null,
       "showtimes": [
-        "10:40",
-        "14:00",
-        "17:20",
-        "23:50",
-        "10:20",
-        "13:40",
-        "17:00",
-        "18:30",
-        "20:20",
-        "21:40",
-        "23:25",
-        "11:10",
-        "14:30",
-        "17:50",
-        "21:10",
-        "10:00",
-        "13:20",
-        "16:40",
-        "20:00",
-        "23:10",
-        "11:00",
+        "10:15",
+        "13:03",
+        "16:00",
+        "18:50",
+        "11:50",
         "14:20",
-        "17:40",
-        "21:00",
-        "20:40",
-        "13:00",
-        "16:20",
-        "22:50",
-        "09:40",
-        "19:40",
-        "11:30",
-        "12:20"
+        "16:25",
+        "18:30",
+        "21:45",
+        "11:45",
+        "16:30",
+        "09:45",
+        "21:35",
+        "18:40",
+        "14:05"
       ],
       "formats": [
-        "2D - DBOX - IV - Doblada",
-        "2D - Doblada",
-        "2D - IV - Doblada",
-        "2D - PRE - Doblada",
-        "2D - Subtitulada",
-        "3D - DBOX - IV - Doblada",
-        "3D - DBOX - XD - IV - Doblada",
-        "3D - DBOX - XD - IV - Subtitulada",
-        "3D - Doblada",
-        "3D - PRE - Doblada",
-        "3D - PRE - Subtitulada"
+        "2D DOBLADO",
+        "ANIMADO 3D",
+        "2D DOBLADA"
       ],
       "occurrences": [
-        "2026-12-16T10:40:00-04:00",
-        "2026-12-16T14:00:00-04:00",
-        "2026-12-16T17:20:00-04:00",
-        "2026-12-16T23:50:00-04:00",
-        "2026-12-16T10:20:00-04:00",
-        "2026-12-16T13:40:00-04:00",
-        "2026-12-16T17:00:00-04:00",
-        "2026-12-16T18:30:00-04:00",
-        "2026-12-16T20:20:00-04:00",
-        "2026-12-16T21:40:00-04:00",
-        "2026-12-16T23:25:00-04:00",
-        "2026-12-16T11:10:00-04:00",
-        "2026-12-16T14:30:00-04:00",
-        "2026-12-16T17:50:00-04:00",
-        "2026-12-16T21:10:00-04:00",
-        "2026-12-16T10:00:00-04:00",
-        "2026-12-16T13:20:00-04:00",
-        "2026-12-16T16:40:00-04:00",
-        "2026-12-16T20:00:00-04:00",
-        "2026-12-16T23:10:00-04:00",
-        "2026-12-16T11:00:00-04:00",
+        "2026-12-16T10:15:00-04:00",
+        "2026-12-16T13:03:00-04:00",
+        "2026-12-16T16:00:00-04:00",
+        "2026-12-16T18:50:00-04:00",
+        "2026-12-16T11:50:00-04:00",
         "2026-12-16T14:20:00-04:00",
-        "2026-12-16T17:40:00-04:00",
-        "2026-12-16T21:00:00-04:00",
-        "2026-12-16T20:40:00-04:00",
-        "2026-12-16T13:00:00-04:00",
-        "2026-12-16T16:20:00-04:00",
-        "2026-12-16T22:50:00-04:00",
-        "2026-12-16T09:40:00-04:00",
-        "2026-12-16T19:40:00-04:00",
-        "2026-12-16T11:30:00-04:00",
-        "2026-12-16T12:20:00-04:00",
-        "2026-12-16T14:50:00-04:00",
-        "2026-12-16T15:40:00-04:00",
-        "2026-12-16T18:10:00-04:00",
-        "2026-12-16T19:00:00-04:00",
-        "2026-12-16T21:30:00-04:00",
-        "2026-12-16T22:10:00-04:00",
-        "2026-12-16T09:10:00-04:00",
-        "2026-12-16T11:20:00-04:00",
-        "2026-12-16T12:50:00-04:00",
-        "2026-12-16T14:40:00-04:00",
-        "2026-12-16T16:10:00-04:00",
-        "2026-12-16T18:00:00-04:00",
-        "2026-12-16T19:30:00-04:00",
-        "2026-12-16T09:30:00-04:00",
-        "2026-12-16T10:30:00-04:00",
-        "2026-12-16T13:50:00-04:00",
-        "2026-12-16T17:10:00-04:00",
-        "2026-12-16T20:30:00-04:00",
-        "2026-12-16T21:20:00-04:00",
-        "2026-12-16T22:40:00-04:00",
-        "2026-12-16T23:35:00-04:00",
-        "2026-12-16T12:10:00-04:00",
-        "2026-12-16T15:20:00-04:00"
+        "2026-12-16T16:25:00-04:00",
+        "2026-12-16T18:30:00-04:00",
+        "2026-12-16T21:45:00-04:00",
+        "2026-12-16T11:45:00-04:00",
+        "2026-12-16T16:30:00-04:00",
+        "2026-12-16T09:45:00-04:00",
+        "2026-12-16T21:35:00-04:00",
+        "2026-12-16T18:40:00-04:00",
+        "2026-12-16T14:05:00-04:00"
       ],
       "content_genre": null,
       "duration_minutes": null,
@@ -1891,15 +1746,207 @@
       "source_count": 1
     },
     {
+      "event_id": "evt_e44712b5ad6799",
+      "title": "Película en cartelera de cine",
+      "category": "cine",
+      "category_label": "Cine",
+      "starts_at": "2026-12-16T12:25:00-04:00",
+      "starts_at_ms": 1797438300000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Miércoles 16 de diciembre · 12:25",
+      "lifecycle": "hoy",
+      "lifecycle_label": "Hoy",
+      "days_until": 0,
+      "is_upcoming": true,
+      "city": "La Paz",
+      "department": "La Paz",
+      "venue": "Monje Campero",
+      "image_url": "https://cdn.bolivia.com/cine/2026/11/ebenezer-48065.jpg",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [
+        "12:25",
+        "13:00",
+        "10:40",
+        "15:15",
+        "17:25",
+        "19:40",
+        "18:30",
+        "21:25",
+        "21:45",
+        "15:20",
+        "12:45"
+      ],
+      "formats": [
+        "2D - Doblado"
+      ],
+      "occurrences": [
+        "2026-12-16T12:25:00-04:00",
+        "2026-12-16T13:00:00-04:00",
+        "2026-12-16T10:40:00-04:00",
+        "2026-12-16T15:15:00-04:00",
+        "2026-12-16T17:25:00-04:00",
+        "2026-12-16T19:40:00-04:00",
+        "2026-12-16T18:30:00-04:00",
+        "2026-12-16T21:25:00-04:00",
+        "2026-12-16T21:45:00-04:00",
+        "2026-12-16T15:20:00-04:00",
+        "2026-12-16T12:45:00-04:00"
+      ],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 68,
+      "is_featured": true,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
+      "event_id": "evt_eb5304027bc319",
+      "title": "Película en cartelera de cine",
+      "category": "cine",
+      "category_label": "Cine",
+      "starts_at": "2026-12-16T14:00:00-04:00",
+      "starts_at_ms": 1797444000000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Miércoles 16 de diciembre · 14:00",
+      "lifecycle": "hoy",
+      "lifecycle_label": "Hoy",
+      "days_until": 0,
+      "is_upcoming": true,
+      "city": "Santa Cruz de la Sierra",
+      "department": "Santa Cruz",
+      "venue": "Cinemark - Ventura - Cinemark",
+      "image_url": "https://cdn.bolivia.com/cine/2026/8/avengers-doomsday-47702.jpg",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [
+        "14:00",
+        "17:20",
+        "23:50",
+        "13:40",
+        "17:00",
+        "18:30",
+        "20:20",
+        "21:40",
+        "23:25",
+        "14:30",
+        "17:50",
+        "21:10",
+        "13:20",
+        "16:40",
+        "20:00",
+        "23:10",
+        "14:20",
+        "17:40",
+        "21:00",
+        "20:40",
+        "13:00",
+        "16:20",
+        "22:50",
+        "19:40",
+        "12:20",
+        "14:50",
+        "15:40",
+        "18:10",
+        "19:00",
+        "21:30",
+        "22:10",
+        "12:50"
+      ],
+      "formats": [
+        "2D - DBOX - IV - Doblada",
+        "2D - Doblada",
+        "2D - IV - Doblada",
+        "2D - PRE - Doblada",
+        "2D - Subtitulada",
+        "3D - DBOX - IV - Doblada",
+        "3D - DBOX - XD - IV - Doblada",
+        "3D - DBOX - XD - IV - Subtitulada",
+        "3D - Doblada",
+        "3D - PRE - Doblada",
+        "3D - PRE - Subtitulada"
+      ],
+      "occurrences": [
+        "2026-12-16T14:00:00-04:00",
+        "2026-12-16T17:20:00-04:00",
+        "2026-12-16T23:50:00-04:00",
+        "2026-12-16T13:40:00-04:00",
+        "2026-12-16T17:00:00-04:00",
+        "2026-12-16T18:30:00-04:00",
+        "2026-12-16T20:20:00-04:00",
+        "2026-12-16T21:40:00-04:00",
+        "2026-12-16T23:25:00-04:00",
+        "2026-12-16T14:30:00-04:00",
+        "2026-12-16T17:50:00-04:00",
+        "2026-12-16T21:10:00-04:00",
+        "2026-12-16T13:20:00-04:00",
+        "2026-12-16T16:40:00-04:00",
+        "2026-12-16T20:00:00-04:00",
+        "2026-12-16T23:10:00-04:00",
+        "2026-12-16T14:20:00-04:00",
+        "2026-12-16T17:40:00-04:00",
+        "2026-12-16T21:00:00-04:00",
+        "2026-12-16T20:40:00-04:00",
+        "2026-12-16T13:00:00-04:00",
+        "2026-12-16T16:20:00-04:00",
+        "2026-12-16T22:50:00-04:00",
+        "2026-12-16T19:40:00-04:00",
+        "2026-12-16T12:20:00-04:00",
+        "2026-12-16T14:50:00-04:00",
+        "2026-12-16T15:40:00-04:00",
+        "2026-12-16T18:10:00-04:00",
+        "2026-12-16T19:00:00-04:00",
+        "2026-12-16T21:30:00-04:00",
+        "2026-12-16T22:10:00-04:00",
+        "2026-12-16T12:50:00-04:00",
+        "2026-12-16T14:40:00-04:00",
+        "2026-12-16T16:10:00-04:00",
+        "2026-12-16T18:00:00-04:00",
+        "2026-12-16T19:30:00-04:00",
+        "2026-12-16T13:50:00-04:00",
+        "2026-12-16T17:10:00-04:00",
+        "2026-12-16T20:30:00-04:00",
+        "2026-12-16T21:20:00-04:00",
+        "2026-12-16T22:40:00-04:00",
+        "2026-12-16T23:35:00-04:00",
+        "2026-12-16T12:10:00-04:00",
+        "2026-12-16T15:20:00-04:00"
+      ],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 68,
+      "is_featured": true,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
       "event_id": "evt_e8dffaa4a986dc",
       "title": "SUCRE LLEVA EL ARTE Y LA CULTURA A LOS BARRIOS CON EL PROGRAMA “CHASKA WAWITAS” - GAMS",
       "category": "teatro",
       "category_label": "Teatro",
-      "starts_at": "2026-12-18T14:00:00-04:00",
-      "starts_at_ms": 1797616800000,
+      "starts_at": "2026-12-18T00:00:00-04:00",
+      "starts_at_ms": 1797566400000,
       "ends_at_ms": null,
       "multi_day": false,
-      "display_date": "Viernes 18 de diciembre · 14:00",
+      "display_date": "Viernes 18 de diciembre",
       "lifecycle": "proximo",
       "lifecycle_label": "Próximos",
       "days_until": 2,
@@ -4090,6 +4137,44 @@
       "director": null,
       "cast": [],
       "quality_score": 59,
+      "is_featured": false,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
+      "event_id": "evt_af5312e2fef601",
+      "title": "FIPAZ - Feria Internacional de La Paz",
+      "category": "feria",
+      "category_label": "Ferias y expos",
+      "starts_at": "2027-10-27T00:00:00-04:00",
+      "starts_at_ms": 1824609600000,
+      "ends_at_ms": 1825646340000,
+      "multi_day": true,
+      "display_date": "Del 27 de octubre al 7 de noviembre",
+      "lifecycle": "proximo",
+      "lifecycle_label": "Próximos",
+      "days_until": 315,
+      "is_upcoming": true,
+      "city": "La Paz",
+      "department": "La Paz",
+      "venue": null,
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.82787-15/952361562_18460117843127611_4552301623531260993_n.jpg?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=p600x600&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=kZ3KSeVufpwQ7kNvwF8DH-P&_nc_oc=Adppl0UabEGx_2Dwvjv8S6VYPX_ADO5LWHju-NFf_W7zkEXVimNGblutHHpAhe7kHfM&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=MvtbnVRLUuLhxzXQWuMhCA&_nc_ss=7f389&oh=00_AQX4wQ5XRU1prjx2i22sJZQRuHyNdNGVyQ_5wO6X0zIsEQ&oe=6B28AB6C",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 55,
       "is_featured": false,
       "status": "programado",
       "source_count": 1
