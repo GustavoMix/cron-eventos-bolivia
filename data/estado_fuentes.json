@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:19:14-04:00",
+  "generated_at": "2026-12-16T20:10:09-04:00",
   "coverage": {
     "fuentes_totales": 70,
     "con_datos_alguna_vez": 68,
@@ -9,23 +9,19 @@
     ],
     "bloqueadas_en_la_ultima_corrida": [
       "fb_centro_cultura_scz",
-      "fb_cinemateca_boliviana",
       "fb_gam_cbba",
-      "fb_gamscs",
+      "fb_gob_scz",
       "fb_lostiempos",
       "fb_manzana1",
       "fb_ministerio_culturas",
       "fb_municipio_lapaz",
-      "fb_municipio_tarija",
-      "fb_municipio_trinidad",
-      "fb_musef_sucre",
       "fb_teatro_aire_libre",
       "fb_ucb_lapaz",
       "fb_umss"
     ],
     "con_fallos_persistentes": [],
-    "horas_promedio_sin_datos": 223.7,
-    "horas_maximo_sin_datos": 2842.1
+    "horas_promedio_sin_datos": 209.3,
+    "horas_maximo_sin_datos": 2849.0
   },
   "sources": [
     {
@@ -145,7 +141,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. NHP-GBQ-GHIK Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. UVT-DJT-HYRD Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
     },
     {
       "id": "fb_amun_lapaz",
@@ -213,7 +209,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. VQY-GTB-NCZP Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. DTZ-JJT-MCSZ Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
     },
     {
       "id": "fb_gob_cbba",
@@ -224,13 +220,22 @@
       "tier": 2,
       "region": "Cochabamba",
       "city": null,
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/279669759_364273245744401_480300021015194641_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1280&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=7IrGLVUZfWQQ7kNvwFY-Xr0&_nc_oc=Adr3EJQZ0Sk17ovoF5gF2CUtQ9F7yyRPSIHwLahMN2s69RvXy7i2qLvfNdSGEgdyJeE&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=aTOaKq_h0T2i7gqw-wH1GA&_nc_ss=7f389&oh=00_AQW8TGrDWkDjtj-exZ5Lij_yeCEPpvb18ehrac-UyoAyZA&oe=6B290517",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 6,
+          "category": "otro",
+          "url": "https://www.facebook.com/GobernacionDeCochabamba/posts/pfbid02y3KqxN9YsxYFNBMk9UMGNjqa7cMz1saNMquHAsu43tnwY811yQL69CyHgbqqXA2ul?__cft__[0]=AZj1eYDX0GZp6DXtoSWVdXhXeIu4KJLvX6ns8Eo4MR6CqBQyPG2hbgwJwQ_EXn01oFGwyst5Ad-uCHQIkQBi53nLJ3lyoXebGuwm13Ds8R0roRY5h_8Qy0K2PFC2iYoSm3-NdQxKtW8V_lphRjp0wYBF_j-PXzn-oFeBVcfyV9J04NborfAiicRE03o&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "La Gobernación, en coordinación con el municipio de Capinota, realiza inspección a centros de acopio e industrialización de minerales no metálicos.… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_gamscs",
@@ -241,13 +246,30 @@
       "tier": 2,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/687957513_1411363784368660_5571870812287095388_n.avif?stp=dst-jpg_tt6&cstp=mx1308x1312&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=od7gY9iUi-4Q7kNvwHVkeGS&_nc_oc=AdoSePMleDdxh73qHZixagPcI4rR_lemZVC8knoYlUNUhjaQtPVl3gKEvX6aDAcT2r4&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=GQtABm8-4g4WR8owWXPpqQ&_nc_ss=7f389&oh=00_AQWLEegdzUO2BrSUq-rSvxISg4p83YJaK8fiLt9bLyo_8A&oe=6B28FCD7",
+      "status": "ok",
+      "raw_items": 2,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. VTX-BEX-EZQT Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "rejected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 0,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/1580533593914400/?__cft__[0]=AZiCbFnx2A9TeerofNYU5erkGAmq4uph03XUE6kAS7YYz3DmF2dCMZFYCyxy-XA_WxUNcvpZMQztOKItU1yuIkmY-pl_OiubJ17I0W5Ts5SHPgXveSakh9fKJH87Qs6Ty1BGWZCYwNmqCVSU4S2yESabYSkk_tGDd3VX4aWXORU_4JWo9hrRxy65xaDYem5-InH8&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "¡Pagar puntual también tiene recompensa! E… Ver más ¡Pagar puntual también tiene recompensa! E… Ver más Cuántito creen que costo este video Tenemos problemas para reproducir este video. Más información Ver más comentarios Roberto Iriarte Alvarez"
+        },
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 0,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/1580533593914400/?comment_id=1218067787321458&__cft__[0]=AZiCbFnx2A9TeerofNYU5erkGAmq4uph03XUE6kAS7YYz3DmF2dCMZFYCyxy-XA_WxUNcvpZMQztOKItU1yuIkmY-pl_OiubJ17I0W5Ts5SHPgXveSakh9fKJH87Qs6Ty1BGWZCYwNmqCVSU4S2yESabYSkk_tGDd3VX4aWXORU_4JWo9hrRxy65xaDYem5-InH8&__tn__=R-R",
+          "has_image": false,
+          "text_preview": "Cuántito creen que costo este video Roberto Iriarte Alvarez"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_gob_scz",
@@ -259,12 +281,12 @@
       "region": "Santa Cruz",
       "city": null,
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. JRA-QKF-IFJA Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
     },
     {
       "id": "fb_lostiempos",
@@ -281,7 +303,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. PKC-SCU-DJAS Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. JHT-ARN-CLOD Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
     },
     {
       "id": "fb_opinion",
@@ -536,7 +558,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. AFK-FYT-DQNH Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. OQT-ESI-HUVG Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
     },
     {
       "id": "fb_fundacion_cultural_bcb",
@@ -564,13 +586,13 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
-      "events": 0,
+      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/806073055_1515367603964978_7446835923590785498_n.jpg?stp=dst-jpg_tt6&cstp=mx719x703&ctp=s719x703&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=m_m47SWuoxsQ7kNvwFVMRYe&_nc_oc=AdpaICsUHHnK9v9uVgqtk5y8s9tieiLIzC2i7p95qXVYpF9axXNKg4oTI-4Qt3ETAPc&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=gD8_-J0i850Fp2eBmSTTbQ&_nc_ss=7f389&oh=00_AQVRojaLQFos8fMJrBmu8y2R-yL2h1-MWobBlXsKyYtZdw&oe=6B28DEB3",
+      "status": "ok",
+      "raw_items": 1,
+      "events": 1,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. CJA-STJ-ZPRD Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "error": null
     },
     {
       "id": "fb_ccelp",
@@ -700,13 +722,22 @@
       "tier": 2,
       "region": "Tarija",
       "city": "Tarija",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/860022429_1591124346393630_4143973801356347298_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=bLDBN6uNGm4Q7kNvwHPCR1L&_nc_oc=AdqM8aTKmo33N1xtCdgEqCpjtsDMpXzEmzfm9GnjH1962dAzD6i-1Bpw4lgmz65pGdQ&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&_nc_gid=038YUcHtJVTDYuQl7PRa1w&_nc_ss=7f389&oh=00_AQXqxcwNEc0J6YBmXAiqyQbsWFLWS9RqH7CZkVqAjzAFeA&oe=6B28EA88",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. ONX-UFQ-MLUI Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 0,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/1205994311776154/?__cft__[0]=AZhkzVM4TtNEYozhj_Fu-KQyQGnxXEZQrxL1kGS4dRqpSJ4ctwelurxoRaXchMIPzI035_iF_YJJF7KOK07khv1MYT6_ArdWvmm_PR5zG05KKO5DZVLNFZqWjEJyCkf_DLa4WZ8Y834k74DGoQYEfyTryaT0TCYn2A7mA0uCBpmVVhp-N1Ars70Jm2G1EVVP1jjH&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "La Alcaldía de Tarija anunció el pago acumulativo del bono para personas con discapacidad durante esta Navidad, con medidas para facilitar el acceso a este beneficio.… Ver más Tenemos problemas para reproducir este video. Más información"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_municipio_potosi",
@@ -734,13 +765,22 @@
       "tier": 2,
       "region": "Beni",
       "city": "Trinidad",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/933052989_1502701908707314_3313433636370757988_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=7pxT6nFi8NIQ7kNvwGKRe3b&_nc_oc=AdosDzr6VvZekKI1ZaximntWDC99v08uqn8j9nxQqB4sgzqvEcsn-lZce6kRnLK7wAk&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=fAlSBoRdkD1BWf6urc_xxw&_nc_ss=7f389&oh=00_AQUBwUybgT4KEy6myurwbF267EWe6ETkFnvvr3pg5qUg7w&oe=6B2915A4",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Gobierno Autónomo Municipal de Trinidad 59 mil seguidores • 14 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Pu'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_de_evento_en_el_texto",
+          "score": 54,
+          "category": "otro",
+          "url": "https://www.facebook.com/GAMTDD/posts/pfbid0QdvvB7TFqbUZnNcCpaqstbwQtaPX2nuN1eoH7gPDUrnPP3LgsfXJNZ129UiRHFehl?__cft__[0]=AZg-jviNnVURIDxK9-bmXM5fV4X9DNxN0h8Nqz_ropylF2EA-YvBYr89D-1EYr7YwUpjkIIkOxWwfYsLi2CtY2xd_a9sNUiwIxdlXH22LXDmxcksN1WMsbhmh7Dnu3h9VN2ydOtqgFQ9e9rVQw2fG_lMoyiMouQlweygzIVJytL10nfKuf1xdYSg-WI&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "Las cuentas que tienen una insignia de verificación se autenticaron y pueden pertenecer a suscriptores de Meta Verified o a personas o marcas destacadas. 3 h, hace 3 horas miércoles, 16 de diciembre de 2026 a las 4:23 pm 3 h LA NAVIDAD SE VIVE EN TRINIDAD… Ver más Todas las reacciones:"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_municipio_cobija",
@@ -836,30 +876,13 @@
       "tier": 2,
       "region": "Beni",
       "city": null,
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/701636457_1015000024522833_2512050596104306509_n.jpg?stp=dst-jpg_tt6&cstp=mx516x509&ctp=s516x509&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=rmg4rmfFUO0Q7kNvwFV-8_P&_nc_oc=AdpE_ixa4CkQugBeODBYSdrF2uMm8LJg5BrC42baxAcdrDQAtvMrWb-ENhJk8AWwVB4&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=qBDuIhFRRcV8hk-WCxHbEw&_nc_ss=7f389&oh=00_AQXujywfCMvYr8mh9ySxTnaSc0GZcLvItdWMdn_4zbrvxg&oe=6B2885E9",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/4573438102927735/?__cft__[0]=AZhEEINj-iJxUW9G-j-Uem9YF7wMJUzikq85K9fZ17_Bq5VTwzxelK7f9XMIaReWqtGbkfuIodzn5c7z7PqnNE0bfDqMhh7uXtH-w8DNb_WxRHDYW-t52FS7MRfTFrwO9gHaQ4nhV52A_pHTsBorY_TZhZ246iTjd5_kjww7FqmlpKQrJImE_AF9FNsyL9VBSGYY&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "Feliz cumpleaños a su princesa y Dios la cuide mucho! Tenemos problemas para reproducir este video. Más información Ver más comentarios Fabiola Franco Soria"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/4573438102927735/?comment_id=1696931752442171&__cft__[0]=AZhEEINj-iJxUW9G-j-Uem9YF7wMJUzikq85K9fZ17_Bq5VTwzxelK7f9XMIaReWqtGbkfuIodzn5c7z7PqnNE0bfDqMhh7uXtH-w8DNb_WxRHDYW-t52FS7MRfTFrwO9gHaQ4nhV52A_pHTsBorY_TZhZ246iTjd5_kjww7FqmlpKQrJImE_AF9FNsyL9VBSGYY&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Feliz cumpleaños a su princesa y Dios la cuide mucho! Fabiola Franco Soria"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_fipaz",
@@ -870,13 +893,13 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/736008010_1451722183654968_5533458099503975142_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=UQGedFWHAW0Q7kNvwH6DmSq&_nc_oc=AdorW9z8q2aNErQ584Zv0X3ZZgOxvY3XObX5mZAJDK2OWfxvHR66oATD-7WjhJfSYJM&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&_nc_gid=6x-V-_1BkAvGOOU_0c2C3A&_nc_ss=7f389&oh=00_AQWgPYvWHnmi83iBRIzNQSYMCrJME7y0PuUVoZj-ryGZ8A&oe=6B2890A1",
-      "status": "ok",
-      "raw_items": 1,
-      "events": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
+      "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": null
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_feicobol",
@@ -978,7 +1001,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. MJW-ZNR-EWBA Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. WXJ-WCG-OKMT Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
     },
     {
       "id": "fb_casa_melchor_pinto",
@@ -1097,7 +1120,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. GHR-RYL-GECN Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Centro de la Cultura Plurinacional Santa Cruz 37 mil seguidores • 369 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este mom'"
     },
     {
       "id": "fb_casa_libertad",
@@ -1125,13 +1148,22 @@
       "tier": 1,
       "region": "Chuquisaca",
       "city": "Sucre",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/612029655_1396428305605672_5825903729373284780_n.jpg?stp=dst-jpg_tt6&cstp=mx1250x1250&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=L7ZfdaXpBDIQ7kNvwHYlM0N&_nc_oc=AdqPk1pfDpefRgnstb2eHXweBHrN4zXwuMgUMYjbnMqNrMgAO7lR0FB1ZeBCxjco0mo&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=BUhmMcRIog1vZg8HmhTzNA&_nc_ss=7f389&oh=00_AQVekjSm9rzHyuSgUXyp1pvyuPeia_BTthCPdo02G53vgQ&oe=6B28DE64",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. QZM-SJU-DERH Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "parece_cronica_de_algo_que_ya_paso",
+          "score": 53,
+          "category": "exposicion",
+          "url": "https://www.facebook.com/musefsucre/posts/musefsucre-%F0%9D%90%84%F0%9D%90%B1%F0%9D%90%A9%F0%9D%90%A8%F0%9D%90%AC%F0%9D%90%A2%F0%9D%90%9C%F0%9D%90%A2%C3%B3%F0%9D%90%A7-%F0%9D%90%93%F0%9D%90%9E%F0%9D%90%A6%F0%9D%90%A9%F0%9D%90%A8%F0%9D%90%AB%F0%9D%90%9A%F0%9D%90%A5hoy-martes-15-de-diciembre-inauguramos-una-hermosa/1704970974751402/",
+          "has_image": true,
+          "text_preview": "#MUSEFSucre | 𝐄𝐱𝐩𝐨𝐬𝐢𝐜𝐢ó𝐧 𝐓𝐞𝐦𝐩𝐨𝐫𝐚𝐥 Hoy martes 15 de diciembre inauguramos una hermosa exposición fotográfica \"TOTORA Y SU BELLEZA SILENCIOSA\", de los artistas Katina Arciénega Huayllasi y Marco... #MUSEFSucre | 𝐄𝐱𝐩𝐨𝐬𝐢𝐜𝐢ó𝐧 𝐓𝐞𝐦𝐩𝐨𝐫𝐚𝐥 Hoy martes 15 de diciembre inauguramos una hermosa exposición fotográfica \"TOTORA Y SU BELLEZA SILENCIOSA\", de los... #MUSEFSucre | 𝐄𝐱𝐩𝐨𝐬𝐢𝐜𝐢ó𝐧 𝐓𝐞𝐦𝐩𝐨𝐫𝐚𝐥 Hoy martes 15 de d"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_usfx",
@@ -1199,7 +1231,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Scan the QR code with your phone’s camera and enter this code to log in. XUJ-TOR-VAJI Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Ini'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? UMSS - Universidad Mayor de San Simón 136 mil seguidores • 269 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Pu'"
     },
     {
       "id": "fb_ucb_lapaz",
@@ -1336,7 +1368,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
+      "error": "[Errno 101] Network is unreachable"
     },
     {
       "id": "web_agenda_jiwaki",
@@ -1485,8 +1517,8 @@
       "city": "La Paz",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 23,
-      "events": 23,
+      "raw_items": 21,
+      "events": 21,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
@@ -1519,8 +1551,8 @@
       "city": "Cochabamba",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 3,
-      "events": 3,
+      "raw_items": 2,
+      "events": 2,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
@@ -1536,8 +1568,8 @@
       "city": "Quillacollo",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 2,
-      "events": 2,
+      "raw_items": 1,
+      "events": 1,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
@@ -1553,8 +1585,8 @@
       "city": "Santa Cruz de la Sierra",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 23,
-      "events": 23,
+      "raw_items": 18,
+      "events": 18,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
@@ -1587,8 +1619,8 @@
       "city": "Tarija",
       "icon_url": null,
       "status": "ok",
-      "raw_items": 12,
-      "events": 12,
+      "raw_items": 7,
+      "events": 7,
       "rejected": 0,
       "rejected_samples": [],
       "error": null
@@ -1780,12 +1812,12 @@
       "region": "Pando",
       "city": "Cobija",
       "icon_url": null,
-      "status": "ok",
+      "status": "error",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": null
+      "error": "[Errno 101] Network is unreachable"
     }
   ]
 }
