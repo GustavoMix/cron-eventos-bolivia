@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-17T15:50:47-04:00",
+  "generated_at": "2026-12-17T20:39:42-04:00",
   "timezone": "America/La_Paz",
   "summary": {
-    "events_total": 79,
+    "events_total": 81,
     "events_today": 13
   },
   "filters": {
@@ -75,12 +75,17 @@
       {
         "key": "concierto",
         "label": "Conciertos",
-        "count": 6
+        "count": 7
       },
       {
         "key": "conferencia",
         "label": "Conferencias",
         "count": 5
+      },
+      {
+        "key": "otro",
+        "label": "Otros",
+        "count": 4
       },
       {
         "key": "exposicion",
@@ -90,11 +95,6 @@
       {
         "key": "teatro",
         "label": "Teatro",
-        "count": 3
-      },
-      {
-        "key": "otro",
-        "label": "Otros",
         "count": 3
       },
       {
@@ -127,12 +127,12 @@
       {
         "key": "Cochabamba",
         "label": "Cochabamba",
-        "count": 19
+        "count": 20
       },
       {
         "key": "La Paz",
         "label": "La Paz",
-        "count": 17
+        "count": 18
       },
       {
         "key": "Santa Cruz de la Sierra",
@@ -174,12 +174,12 @@
       {
         "key": "Cochabamba",
         "label": "Cochabamba",
-        "count": 25
+        "count": 26
       },
       {
         "key": "La Paz",
         "label": "La Paz",
-        "count": 16
+        "count": 17
       },
       {
         "key": "Santa Cruz",
@@ -216,22 +216,22 @@
       {
         "key": "hoy",
         "label": "Hoy",
-        "count": 13
+        "count": 14
       },
       {
         "key": "esta_semana",
         "label": "Esta semana",
-        "count": 22
+        "count": 23
       },
       {
         "key": "este_mes",
         "label": "Este mes",
-        "count": 26
+        "count": 28
       },
       {
         "key": "todos",
         "label": "Todos",
-        "count": 79
+        "count": 81
       }
     ],
     "price": [
@@ -248,22 +248,27 @@
       {
         "key": "por_confirmar",
         "label": "Precio por confirmar",
-        "count": 52
+        "count": 54
       }
     ],
     "media": [
       {
         "key": "con_foto",
         "label": "Con foto",
-        "count": 69
+        "count": 70
       },
       {
         "key": "con_video",
         "label": "Con video",
-        "count": 2
+        "count": 3
       }
     ],
     "tags": [
+      {
+        "key": "Cochabamba",
+        "label": "Cochabamba",
+        "count": 3
+      },
       {
         "key": "UTO",
         "label": "UTO",
@@ -285,13 +290,38 @@
         "count": 2
       },
       {
-        "key": "Cochabamba",
-        "label": "Cochabamba",
-        "count": 2
+        "key": "CRC",
+        "label": "CRC",
+        "count": 1
       },
       {
         "key": "1495",
         "label": "1495",
+        "count": 1
+      },
+      {
+        "key": "Barderos",
+        "label": "Barderos",
+        "count": 1
+      },
+      {
+        "key": "WorldTour2027",
+        "label": "WorldTour2027",
+        "count": 1
+      },
+      {
+        "key": "BarderosEnCochabamba",
+        "label": "BarderosEnCochabamba",
+        "count": 1
+      },
+      {
+        "key": "MusicaEnVivo",
+        "label": "MusicaEnVivo",
+        "count": 1
+      },
+      {
+        "key": "SuperTicket",
+        "label": "SuperTicket",
         "count": 1
       },
       {
@@ -353,36 +383,6 @@
         "key": "SucreCultural",
         "label": "SucreCultural",
         "count": 1
-      },
-      {
-        "key": "RTvU",
-        "label": "RTvU",
-        "count": 1
-      },
-      {
-        "key": "FeriaProfesiográfica",
-        "label": "FeriaProfesiográfica",
-        "count": 1
-      },
-      {
-        "key": "Carreras",
-        "label": "Carreras",
-        "count": 1
-      },
-      {
-        "key": "Vinculación",
-        "label": "Vinculación",
-        "count": 1
-      },
-      {
-        "key": "OrientaciónVocacional",
-        "label": "OrientaciónVocacional",
-        "count": 1
-      },
-      {
-        "key": "ATar",
-        "label": "ATar",
-        "count": 1
       }
     ],
     "source_classes": [
@@ -394,7 +394,7 @@
       {
         "key": "venue",
         "label": "venue",
-        "count": 16
+        "count": 17
       },
       {
         "key": "cultura_oficial",
@@ -409,7 +409,7 @@
       {
         "key": "ticketera",
         "label": "ticketera",
-        "count": 7
+        "count": 8
       },
       {
         "key": "eventos",
@@ -428,6 +428,7 @@
       "evt_d7438d17de7e76",
       "evt_6fa140096b66c5",
       "evt_392c56b80fedee",
+      "evt_6c0b6e5dfc1253",
       "evt_731024086db2e9",
       "evt_0a68e9e0173855",
       "evt_c6cacc6d5a4129",
@@ -436,8 +437,8 @@
       "evt_264b2f3d02089d",
       "evt_8e6827437c258c",
       "evt_c1f8e69493ed16",
-      "evt_db627476dddeb7",
-      "evt_576e2f896f2221"
+      "evt_576e2f896f2221",
+      "evt_db627476dddeb7"
     ],
     "tomorrow": [
       "evt_576e2f896f2221",
@@ -472,8 +473,8 @@
       "evt_264b2f3d02089d",
       "evt_8e6827437c258c",
       "evt_c1f8e69493ed16",
-      "evt_db627476dddeb7",
       "evt_576e2f896f2221",
+      "evt_db627476dddeb7",
       "evt_5035c99e2b2b36",
       "evt_686c1ceb5c50e0",
       "evt_a6471a89cc3253",
@@ -489,29 +490,28 @@
       "evt_48c45c2c902fde",
       "evt_9ea8741680468c",
       "evt_cab71456af6bc1",
-      "evt_b97f0ee05c975b",
-      "evt_0e8e8464e61f72"
+      "evt_b97f0ee05c975b"
     ]
   },
   "coverage_by_department": {
     "La Paz": {
       "events_total": 31,
-      "events_upcoming": 16,
+      "events_upcoming": 17,
       "events_with_image": 15,
-      "events_with_video": 0,
+      "events_with_video": 1,
       "sources_total": 26,
-      "sources_ok": 3
-    },
-    "Cochabamba": {
-      "events_total": 34,
-      "events_upcoming": 25,
-      "events_with_image": 25,
-      "events_with_video": 0,
-      "sources_total": 13,
       "sources_ok": 4
     },
+    "Cochabamba": {
+      "events_total": 33,
+      "events_upcoming": 26,
+      "events_with_image": 26,
+      "events_with_video": 0,
+      "sources_total": 13,
+      "sources_ok": 3
+    },
     "Santa Cruz": {
-      "events_total": 29,
+      "events_total": 26,
       "events_upcoming": 14,
       "events_with_image": 7,
       "events_with_video": 2,
@@ -524,7 +524,7 @@
       "events_with_image": 8,
       "events_with_video": 0,
       "sources_total": 8,
-      "sources_ok": 1
+      "sources_ok": 2
     },
     "Oruro": {
       "events_total": 3,
@@ -543,7 +543,7 @@
       "sources_ok": 0
     },
     "Tarija": {
-      "events_total": 7,
+      "events_total": 6,
       "events_upcoming": 3,
       "events_with_image": 1,
       "events_with_video": 0,
@@ -570,16 +570,16 @@
   "coverage_by_category": {
     "cine": {
       "label": "Cine",
-      "events_total": 59,
+      "events_total": 52,
       "events_upcoming": 15,
       "events_with_image": 15,
       "events_with_video": 0
     },
     "concierto": {
       "label": "Conciertos",
-      "events_total": 6,
-      "events_upcoming": 6,
-      "events_with_image": 6,
+      "events_total": 7,
+      "events_upcoming": 7,
+      "events_with_image": 7,
       "events_with_video": 0
     },
     "conferencia": {
@@ -640,10 +640,10 @@
     },
     "otro": {
       "label": "Otros",
-      "events_total": 3,
-      "events_upcoming": 3,
+      "events_total": 4,
+      "events_upcoming": 4,
       "events_with_image": 3,
-      "events_with_video": 0
+      "events_with_video": 1
     },
     "taller": {
       "label": "Talleres y cursos",
@@ -999,6 +999,44 @@
       "cast": [],
       "quality_score": 68,
       "is_featured": true,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
+      "event_id": "evt_6c0b6e5dfc1253",
+      "title": "CRC ¡La Navidad se vive con arte, música y tradición!",
+      "category": "otro",
+      "category_label": "Otros",
+      "starts_at": "2026-12-17T09:36:00-04:00",
+      "starts_at_ms": 1797514560000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Jueves 17 de diciembre · 09:36",
+      "lifecycle": "hoy",
+      "lifecycle_label": "Hoy",
+      "days_until": 0,
+      "is_upcoming": true,
+      "city": "La Paz",
+      "department": "La Paz",
+      "venue": null,
+      "image_url": null,
+      "has_video": true,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 48,
+      "is_featured": false,
       "status": "programado",
       "source_count": 1
     },
@@ -1728,126 +1766,6 @@
       "source_count": 1
     },
     {
-      "event_id": "evt_db627476dddeb7",
-      "title": "Película en cartelera de cine",
-      "category": "cine",
-      "category_label": "Cine",
-      "starts_at": "2026-12-17T17:20:00-04:00",
-      "starts_at_ms": 1797542400000,
-      "ends_at_ms": null,
-      "multi_day": false,
-      "display_date": "Jueves 17 de diciembre · 17:20",
-      "lifecycle": "hoy",
-      "lifecycle_label": "Hoy",
-      "days_until": 0,
-      "is_upcoming": true,
-      "city": "Santa Cruz de la Sierra",
-      "department": "Santa Cruz",
-      "venue": "Cinemark - Ventura - Cinemark",
-      "image_url": "https://cdn.bolivia.com/cine/2026/8/avengers-doomsday-47702.jpg",
-      "has_video": false,
-      "video_thumbnail_url": null,
-      "is_free": false,
-      "price_from": null,
-      "currency": null,
-      "price_label": null,
-      "organizer": null,
-      "showtimes": [
-        "17:20",
-        "23:50",
-        "17:00",
-        "18:30",
-        "20:20",
-        "21:40",
-        "23:30",
-        "14:30",
-        "17:50",
-        "21:10",
-        "16:40",
-        "23:05",
-        "20:00",
-        "15:40",
-        "18:50",
-        "22:00",
-        "20:40",
-        "16:20",
-        "19:40",
-        "22:50",
-        "14:50",
-        "15:30",
-        "18:10",
-        "18:40",
-        "21:30",
-        "21:50",
-        "14:40",
-        "16:10",
-        "18:00",
-        "19:30",
-        "22:40",
-        "17:10"
-      ],
-      "formats": [
-        "2D - DBOX - IV - Doblada",
-        "2D - Doblada",
-        "2D - IV - Doblada",
-        "2D - PRE - Doblada",
-        "2D - PRE - Subtitulada",
-        "2D - Subtitulada",
-        "3D - DBOX - IV - Doblada",
-        "3D - DBOX - XD - IV - Doblada",
-        "3D - DBOX - XD - IV - Subtitulada",
-        "3D - Doblada",
-        "3D - PRE - Doblada",
-        "3D - PRE - Subtitulada"
-      ],
-      "occurrences": [
-        "2026-12-17T17:20:00-04:00",
-        "2026-12-17T23:50:00-04:00",
-        "2026-12-17T17:00:00-04:00",
-        "2026-12-17T18:30:00-04:00",
-        "2026-12-17T20:20:00-04:00",
-        "2026-12-17T21:40:00-04:00",
-        "2026-12-17T23:30:00-04:00",
-        "2026-12-17T14:30:00-04:00",
-        "2026-12-17T17:50:00-04:00",
-        "2026-12-17T21:10:00-04:00",
-        "2026-12-17T16:40:00-04:00",
-        "2026-12-17T23:05:00-04:00",
-        "2026-12-17T20:00:00-04:00",
-        "2026-12-17T15:40:00-04:00",
-        "2026-12-17T18:50:00-04:00",
-        "2026-12-17T22:00:00-04:00",
-        "2026-12-17T20:40:00-04:00",
-        "2026-12-17T16:20:00-04:00",
-        "2026-12-17T19:40:00-04:00",
-        "2026-12-17T22:50:00-04:00",
-        "2026-12-17T14:50:00-04:00",
-        "2026-12-17T15:30:00-04:00",
-        "2026-12-17T18:10:00-04:00",
-        "2026-12-17T18:40:00-04:00",
-        "2026-12-17T21:30:00-04:00",
-        "2026-12-17T21:50:00-04:00",
-        "2026-12-17T14:40:00-04:00",
-        "2026-12-17T16:10:00-04:00",
-        "2026-12-17T18:00:00-04:00",
-        "2026-12-17T19:30:00-04:00",
-        "2026-12-17T22:40:00-04:00",
-        "2026-12-17T17:10:00-04:00",
-        "2026-12-17T20:30:00-04:00",
-        "2026-12-17T21:20:00-04:00",
-        "2026-12-17T16:30:00-04:00"
-      ],
-      "content_genre": null,
-      "duration_minutes": null,
-      "age_restriction": null,
-      "director": null,
-      "cast": [],
-      "quality_score": 68,
-      "is_featured": true,
-      "status": "programado",
-      "source_count": 1
-    },
-    {
       "event_id": "evt_576e2f896f2221",
       "title": "Cinemateca Boliviana",
       "category": "cine",
@@ -1857,8 +1775,8 @@
       "ends_at_ms": 1798084740000,
       "multi_day": true,
       "display_date": "Del 17 al 23 de diciembre · 19:10",
-      "lifecycle": "hoy",
-      "lifecycle_label": "Hoy",
+      "lifecycle": "en_curso",
+      "lifecycle_label": "En curso",
       "days_until": 0,
       "is_upcoming": true,
       "city": "La Paz",
@@ -1881,6 +1799,100 @@
       "director": null,
       "cast": [],
       "quality_score": 73,
+      "is_featured": true,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
+      "event_id": "evt_db627476dddeb7",
+      "title": "Película en cartelera de cine",
+      "category": "cine",
+      "category_label": "Cine",
+      "starts_at": "2026-12-17T23:50:00-04:00",
+      "starts_at_ms": 1797565800000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Jueves 17 de diciembre · 23:50",
+      "lifecycle": "hoy",
+      "lifecycle_label": "Hoy",
+      "days_until": 0,
+      "is_upcoming": true,
+      "city": "Santa Cruz de la Sierra",
+      "department": "Santa Cruz",
+      "venue": "Cinemark - Ventura - Cinemark",
+      "image_url": "https://cdn.bolivia.com/cine/2026/8/avengers-doomsday-47702.jpg",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [
+        "23:50",
+        "18:30",
+        "20:20",
+        "21:40",
+        "23:30",
+        "21:10",
+        "23:05",
+        "20:00",
+        "18:50",
+        "22:00",
+        "20:40",
+        "19:40",
+        "22:50",
+        "18:10",
+        "18:40",
+        "21:30",
+        "21:50",
+        "19:30",
+        "22:40",
+        "20:30",
+        "21:20"
+      ],
+      "formats": [
+        "2D - DBOX - IV - Doblada",
+        "2D - Doblada",
+        "2D - IV - Doblada",
+        "2D - PRE - Doblada",
+        "2D - PRE - Subtitulada",
+        "2D - Subtitulada",
+        "3D - DBOX - IV - Doblada",
+        "3D - DBOX - XD - IV - Subtitulada",
+        "3D - Doblada",
+        "3D - PRE - Doblada",
+        "3D - PRE - Subtitulada"
+      ],
+      "occurrences": [
+        "2026-12-17T23:50:00-04:00",
+        "2026-12-17T18:30:00-04:00",
+        "2026-12-17T20:20:00-04:00",
+        "2026-12-17T21:40:00-04:00",
+        "2026-12-17T23:30:00-04:00",
+        "2026-12-17T21:10:00-04:00",
+        "2026-12-17T23:05:00-04:00",
+        "2026-12-17T20:00:00-04:00",
+        "2026-12-17T18:50:00-04:00",
+        "2026-12-17T22:00:00-04:00",
+        "2026-12-17T20:40:00-04:00",
+        "2026-12-17T19:40:00-04:00",
+        "2026-12-17T22:50:00-04:00",
+        "2026-12-17T18:10:00-04:00",
+        "2026-12-17T18:40:00-04:00",
+        "2026-12-17T21:30:00-04:00",
+        "2026-12-17T21:50:00-04:00",
+        "2026-12-17T19:30:00-04:00",
+        "2026-12-17T22:40:00-04:00",
+        "2026-12-17T20:30:00-04:00",
+        "2026-12-17T21:20:00-04:00"
+      ],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 68,
       "is_featured": true,
       "status": "programado",
       "source_count": 1
@@ -1944,9 +1956,9 @@
       "has_video": false,
       "video_thumbnail_url": null,
       "is_free": false,
-      "price_from": 70.0,
+      "price_from": 0.0,
       "currency": "None",
-      "price_label": "Bs 70",
+      "price_label": "Bs 0",
       "organizer": "SuperTicket.bo",
       "showtimes": [],
       "formats": [],
@@ -2224,6 +2236,44 @@
       "cast": [],
       "quality_score": 78,
       "is_featured": true,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
+      "event_id": "evt_faf8cd5060dc9a",
+      "title": "SuperTicket",
+      "category": "concierto",
+      "category_label": "Conciertos",
+      "starts_at": "2026-12-31T20:00:00-04:00",
+      "starts_at_ms": 1798761600000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Jueves 31 de diciembre · 20:00",
+      "lifecycle": "proximo",
+      "lifecycle_label": "Próximos",
+      "days_until": 14,
+      "is_upcoming": true,
+      "city": "Cochabamba",
+      "department": "Cochabamba",
+      "venue": null,
+      "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.99422-6/932396653_1510358934363396_8758962950391735278_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s600x600&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=YKwyn3aKzRYQ7kNvwE1E9al&_nc_oc=Adp2lX1REoisTVd08ZvrZzH769tAS3MweHqpxoQhCAi902_8T6Vr_NMflKqbz2PoSpQ&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=Q7RluMCebY_8rT1RlGwLjg&_nc_ss=7f389&oh=00_AQVmpVaVv5HyessF1zmYmwLAxhUZoKFXNSQyhUlP3CfNsw&oe=6B2A5A1A",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": 150.0,
+      "currency": "BOB",
+      "price_label": "Bs 150 - 290",
+      "organizer": null,
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 63,
+      "is_featured": false,
       "status": "programado",
       "source_count": 1
     },
@@ -4318,6 +4368,44 @@
       "source_count": 1
     },
     {
+      "event_id": "evt_0e8e8464e61f72",
+      "title": "GAMS Gobierno Autonomo Municipal de Sucre",
+      "category": "feria",
+      "category_label": "Ferias y expos",
+      "starts_at": "2027-12-11T05:00:00-04:00",
+      "starts_at_ms": 1828515600000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Sábado 11 de diciembre · 05:00",
+      "lifecycle": "proximo",
+      "lifecycle_label": "Próximos",
+      "days_until": 359,
+      "is_upcoming": true,
+      "city": "Sucre",
+      "department": "Chuquisaca",
+      "venue": "plaza 25 de Mayo",
+      "image_url": "https://sucre.bo/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-14.04.21-310x165.jpeg",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 61,
+      "is_featured": false,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
       "event_id": "evt_5e5ea650a2e657",
       "title": "Universidad Mayor de San Andrés - UMSA",
       "category": "deporte",
@@ -4352,44 +4440,6 @@
       "cast": [],
       "quality_score": 51,
       "is_featured": false,
-      "status": "programado",
-      "source_count": 1
-    },
-    {
-      "event_id": "evt_0e8e8464e61f72",
-      "title": "GAMS Gobierno Autonomo Municipal de Sucre",
-      "category": "feria",
-      "category_label": "Ferias y expos",
-      "starts_at": "2027-12-11T19:44:00-04:00",
-      "starts_at_ms": 1828568640000,
-      "ends_at_ms": null,
-      "multi_day": false,
-      "display_date": "Sábado 11 de diciembre · 19:44",
-      "lifecycle": "proximo",
-      "lifecycle_label": "Próximos",
-      "days_until": 359,
-      "is_upcoming": true,
-      "city": "Sucre",
-      "department": "Chuquisaca",
-      "venue": "plaza 25 de Mayo",
-      "image_url": "https://sucre.bo/wp-content/uploads/2026/12/8-2-310x165.png",
-      "has_video": false,
-      "video_thumbnail_url": null,
-      "is_free": false,
-      "price_from": 7.44,
-      "currency": "BOB",
-      "price_label": "Bs 7.44",
-      "organizer": null,
-      "showtimes": [],
-      "formats": [],
-      "occurrences": [],
-      "content_genre": null,
-      "duration_minutes": null,
-      "age_restriction": null,
-      "director": null,
-      "cast": [],
-      "quality_score": 69,
-      "is_featured": true,
       "status": "programado",
       "source_count": 1
     }
