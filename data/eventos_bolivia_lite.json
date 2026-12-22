@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-22T02:48:19-04:00",
+  "generated_at": "2026-12-22T12:55:47-04:00",
   "timezone": "America/La_Paz",
   "summary": {
-    "events_total": 79,
+    "events_total": 81,
     "events_today": 14
   },
   "filters": {
@@ -65,7 +65,7 @@
       {
         "key": "feria",
         "label": "Ferias y expos",
-        "count": 12
+        "count": 13
       },
       {
         "key": "festival",
@@ -90,7 +90,7 @@
       {
         "key": "otro",
         "label": "Otros",
-        "count": 3
+        "count": 4
       },
       {
         "key": "danza",
@@ -168,6 +168,11 @@
         "key": "El Alto",
         "label": "El Alto",
         "count": 2
+      },
+      {
+        "key": "La Guardia",
+        "label": "La Guardia",
+        "count": 2
       }
     ],
     "departments": [
@@ -184,7 +189,7 @@
       {
         "key": "Santa Cruz",
         "label": "Santa Cruz",
-        "count": 16
+        "count": 18
       },
       {
         "key": "Chuquisaca",
@@ -221,17 +226,17 @@
       {
         "key": "esta_semana",
         "label": "Esta semana",
-        "count": 16
+        "count": 17
       },
       {
         "key": "este_mes",
         "label": "Este mes",
-        "count": 23
+        "count": 24
       },
       {
         "key": "todos",
         "label": "Todos",
-        "count": 79
+        "count": 81
       }
     ],
     "price": [
@@ -248,14 +253,14 @@
       {
         "key": "por_confirmar",
         "label": "Precio por confirmar",
-        "count": 54
+        "count": 56
       }
     ],
     "media": [
       {
         "key": "con_foto",
         "label": "Con foto",
-        "count": 69
+        "count": 71
       },
       {
         "key": "con_video",
@@ -399,7 +404,7 @@
       {
         "key": "cultura_oficial",
         "label": "cultura_oficial",
-        "count": 14
+        "count": 16
       },
       {
         "key": "cartelera_cine",
@@ -484,12 +489,12 @@
   },
   "coverage_by_department": {
     "La Paz": {
-      "events_total": 39,
+      "events_total": 35,
       "events_upcoming": 18,
       "events_with_image": 17,
       "events_with_video": 2,
       "sources_total": 26,
-      "sources_ok": 5
+      "sources_ok": 4
     },
     "Cochabamba": {
       "events_total": 34,
@@ -500,20 +505,20 @@
       "sources_ok": 3
     },
     "Santa Cruz": {
-      "events_total": 34,
-      "events_upcoming": 16,
-      "events_with_image": 9,
+      "events_total": 35,
+      "events_upcoming": 18,
+      "events_with_image": 11,
       "events_with_video": 2,
       "sources_total": 13,
-      "sources_ok": 3
+      "sources_ok": 2
     },
     "Chuquisaca": {
-      "events_total": 12,
+      "events_total": 11,
       "events_upcoming": 8,
       "events_with_image": 8,
       "events_with_video": 0,
       "sources_total": 8,
-      "sources_ok": 3
+      "sources_ok": 2
     },
     "Oruro": {
       "events_total": 3,
@@ -529,7 +534,7 @@
       "events_with_image": 3,
       "events_with_video": 0,
       "sources_total": 3,
-      "sources_ok": 0
+      "sources_ok": 1
     },
     "Tarija": {
       "events_total": 7,
@@ -553,13 +558,13 @@
       "events_with_image": 0,
       "events_with_video": 0,
       "sources_total": 3,
-      "sources_ok": 0
+      "sources_ok": 1
     }
   },
   "coverage_by_category": {
     "cine": {
       "label": "Cine",
-      "events_total": 64,
+      "events_total": 58,
       "events_upcoming": 15,
       "events_with_image": 15,
       "events_with_video": 0
@@ -601,9 +606,9 @@
     },
     "feria": {
       "label": "Ferias y expos",
-      "events_total": 12,
-      "events_upcoming": 12,
-      "events_with_image": 5,
+      "events_total": 13,
+      "events_upcoming": 13,
+      "events_with_image": 6,
       "events_with_video": 2
     },
     "festival": {
@@ -629,9 +634,9 @@
     },
     "otro": {
       "label": "Otros",
-      "events_total": 9,
-      "events_upcoming": 3,
-      "events_with_image": 3,
+      "events_total": 10,
+      "events_upcoming": 4,
+      "events_with_image": 4,
       "events_with_video": 0
     },
     "taller": {
@@ -1237,23 +1242,23 @@
         "21:10",
         "13:00",
         "16:00",
-        "09:50",
         "19:10",
         "22:20",
         "12:30",
         "15:40",
         "18:50",
         "22:00",
-        "09:20",
         "20:40",
         "16:20",
-        "09:40",
         "19:40",
         "11:30",
         "12:20",
         "14:50",
         "15:30",
-        "18:10"
+        "18:10",
+        "18:40",
+        "21:30",
+        "21:50"
       ],
       "formats": [
         "2D - DBOX - IV - Doblada",
@@ -1285,17 +1290,14 @@
         "2026-12-22T21:10:00-04:00",
         "2026-12-22T13:00:00-04:00",
         "2026-12-22T16:00:00-04:00",
-        "2026-12-22T09:50:00-04:00",
         "2026-12-22T19:10:00-04:00",
         "2026-12-22T22:20:00-04:00",
         "2026-12-22T12:30:00-04:00",
         "2026-12-22T15:40:00-04:00",
         "2026-12-22T18:50:00-04:00",
         "2026-12-22T22:00:00-04:00",
-        "2026-12-22T09:20:00-04:00",
         "2026-12-22T20:40:00-04:00",
         "2026-12-22T16:20:00-04:00",
-        "2026-12-22T09:40:00-04:00",
         "2026-12-22T19:40:00-04:00",
         "2026-12-22T11:30:00-04:00",
         "2026-12-22T12:20:00-04:00",
@@ -1312,7 +1314,6 @@
         "2026-12-22T18:00:00-04:00",
         "2026-12-22T19:30:00-04:00",
         "2026-12-22T22:40:00-04:00",
-        "2026-12-22T09:30:00-04:00",
         "2026-12-22T10:30:00-04:00",
         "2026-12-22T13:50:00-04:00",
         "2026-12-22T17:10:00-04:00",
@@ -1968,6 +1969,44 @@
       "cast": [],
       "quality_score": 78,
       "is_featured": true,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
+      "event_id": "evt_0eadc0c1a591b4",
+      "title": "EL SUCRE III ALCANZA UN AVANCE FÍSICO DEL 75,45% Y PROYECTA GARANTIZAR AGUA POTABLE PARA LOS PRÓXIMOS 50 AÑOS - GAMS",
+      "category": "otro",
+      "category_label": "Otros",
+      "starts_at": "2026-12-25T13:20:00-04:00",
+      "starts_at_ms": 1798219200000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Viernes 25 de diciembre · 13:20",
+      "lifecycle": "proximo",
+      "lifecycle_label": "Próximos",
+      "days_until": 3,
+      "is_upcoming": true,
+      "city": "La Guardia",
+      "department": "Santa Cruz",
+      "venue": null,
+      "image_url": "https://sucre.bo/wp-content/uploads/2026/12/1-6-660x330.png",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 51,
+      "is_featured": false,
       "status": "programado",
       "source_count": 1
     },
@@ -4247,6 +4286,44 @@
       "director": null,
       "cast": [],
       "quality_score": 55,
+      "is_featured": false,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
+      "event_id": "evt_5ade36bf28db57",
+      "title": "GAMS Gobierno Autonomo Municipal de Sucre",
+      "category": "feria",
+      "category_label": "Ferias y expos",
+      "starts_at": "2027-12-11T00:00:00-04:00",
+      "starts_at_ms": 1828497600000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Sábado 11 de diciembre",
+      "lifecycle": "proximo",
+      "lifecycle_label": "Próximos",
+      "days_until": 354,
+      "is_upcoming": true,
+      "city": "La Guardia",
+      "department": "Santa Cruz",
+      "venue": "plaza 25 de Mayo",
+      "image_url": "https://sucre.bo/wp-content/uploads/2026/12/7-1-310x165.png",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 61,
       "is_featured": false,
       "status": "programado",
       "source_count": 1
