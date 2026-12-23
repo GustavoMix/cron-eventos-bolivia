@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-23T09:51:30-04:00",
+  "generated_at": "2026-12-23T16:48:16-04:00",
   "timezone": "America/La_Paz",
   "summary": {
-    "events_total": 68,
+    "events_total": 69,
     "events_today": 1
   },
   "filters": {
@@ -88,13 +88,13 @@
         "count": 4
       },
       {
-        "key": "cine",
-        "label": "Cine",
-        "count": 3
-      },
-      {
         "key": "danza",
         "label": "Danza",
+        "count": 4
+      },
+      {
+        "key": "cine",
+        "label": "Cine",
         "count": 3
       },
       {
@@ -197,6 +197,11 @@
         "count": 8
       },
       {
+        "key": "Bolivia",
+        "label": "Bolivia",
+        "count": 3
+      },
+      {
         "key": "Potosí",
         "label": "Potosí",
         "count": 3
@@ -205,11 +210,6 @@
         "key": "Oruro",
         "label": "Oruro",
         "count": 3
-      },
-      {
-        "key": "Bolivia",
-        "label": "Bolivia",
-        "count": 2
       },
       {
         "key": "Tarija",
@@ -231,12 +231,12 @@
       {
         "key": "este_mes",
         "label": "Este mes",
-        "count": 11
+        "count": 12
       },
       {
         "key": "todos",
         "label": "Todos",
-        "count": 68
+        "count": 69
       }
     ],
     "price": [
@@ -248,7 +248,7 @@
       {
         "key": "pagado",
         "label": "Con entrada",
-        "count": 20
+        "count": 21
       },
       {
         "key": "por_confirmar",
@@ -260,7 +260,7 @@
       {
         "key": "con_foto",
         "label": "Con foto",
-        "count": 58
+        "count": 59
       },
       {
         "key": "con_video",
@@ -409,7 +409,7 @@
       {
         "key": "ticketera",
         "label": "ticketera",
-        "count": 5
+        "count": 6
       },
       {
         "key": "eventos",
@@ -443,6 +443,7 @@
       "evt_092634cf82f5d1",
       "evt_dea592c7788fb3",
       "evt_f00b6b3b9d40e1",
+      "evt_a7c9afcced283f",
       "evt_5bd3262807d615",
       "evt_2821894c1d5322",
       "evt_ab2d744f1fbd8e",
@@ -455,12 +456,12 @@
   },
   "coverage_by_department": {
     "La Paz": {
-      "events_total": 31,
+      "events_total": 29,
       "events_upcoming": 13,
       "events_with_image": 12,
       "events_with_video": 2,
       "sources_total": 26,
-      "sources_ok": 5
+      "sources_ok": 3
     },
     "Cochabamba": {
       "events_total": 32,
@@ -468,7 +469,7 @@
       "events_with_image": 24,
       "events_with_video": 0,
       "sources_total": 13,
-      "sources_ok": 3
+      "sources_ok": 4
     },
     "Santa Cruz": {
       "events_total": 31,
@@ -479,12 +480,12 @@
       "sources_ok": 2
     },
     "Chuquisaca": {
-      "events_total": 10,
+      "events_total": 9,
       "events_upcoming": 8,
       "events_with_image": 8,
       "events_with_video": 0,
       "sources_total": 8,
-      "sources_ok": 3
+      "sources_ok": 2
     },
     "Oruro": {
       "events_total": 3,
@@ -508,7 +509,7 @@
       "events_with_image": 0,
       "events_with_video": 0,
       "sources_total": 5,
-      "sources_ok": 3
+      "sources_ok": 2
     },
     "Beni": {
       "events_total": 0,
@@ -524,13 +525,13 @@
       "events_with_image": 0,
       "events_with_video": 0,
       "sources_total": 3,
-      "sources_ok": 1
+      "sources_ok": 2
     }
   },
   "coverage_by_category": {
     "cine": {
       "label": "Cine",
-      "events_total": 47,
+      "events_total": 45,
       "events_upcoming": 3,
       "events_with_image": 3,
       "events_with_video": 0
@@ -551,9 +552,9 @@
     },
     "danza": {
       "label": "Danza",
-      "events_total": 3,
-      "events_upcoming": 3,
-      "events_with_image": 3,
+      "events_total": 4,
+      "events_upcoming": 4,
+      "events_with_image": 4,
       "events_with_video": 1
     },
     "deporte": {
@@ -600,7 +601,7 @@
     },
     "otro": {
       "label": "Otros",
-      "events_total": 10,
+      "events_total": 9,
       "events_upcoming": 4,
       "events_with_image": 4,
       "events_with_video": 0
@@ -1043,6 +1044,44 @@
       "cast": [],
       "quality_score": 59,
       "is_featured": false,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
+      "event_id": "evt_a7c9afcced283f",
+      "title": "Espectáculo del Tango",
+      "category": "danza",
+      "category_label": "Danza",
+      "starts_at": "2027-01-08T19:00:00-04:00",
+      "starts_at_ms": 1799449200000,
+      "ends_at_ms": 1799380800000,
+      "multi_day": false,
+      "display_date": "Viernes 8 de enero · 19:00",
+      "lifecycle": "proximo",
+      "lifecycle_label": "Próximos",
+      "days_until": 16,
+      "is_upcoming": true,
+      "city": null,
+      "department": "Bolivia",
+      "venue": "Centro Cultural Torino",
+      "image_url": "https://superticket.bo/media/imagenes_eventos/home/2026/12/Shop5_Cuadrado_gD4ibzf.jpg",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": 60.0,
+      "currency": "None",
+      "price_label": "Bs 60",
+      "organizer": "SuperTicket.bo",
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 72,
+      "is_featured": true,
       "status": "programado",
       "source_count": 1
     },
@@ -3061,6 +3100,44 @@
       "source_count": 1
     },
     {
+      "event_id": "evt_5ade36bf28db57",
+      "title": "GAMS Gobierno Autonomo Municipal de Sucre",
+      "category": "feria",
+      "category_label": "Ferias y expos",
+      "starts_at": "2027-12-11T05:00:00-04:00",
+      "starts_at_ms": 1828515600000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Sábado 11 de diciembre · 05:00",
+      "lifecycle": "proximo",
+      "lifecycle_label": "Próximos",
+      "days_until": 353,
+      "is_upcoming": true,
+      "city": "La Guardia",
+      "department": "Santa Cruz",
+      "venue": "plaza 25 de Mayo",
+      "image_url": "https://sucre.bo/wp-content/uploads/2026/12/IMG_0939.JPG-310x165.jpeg",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 61,
+      "is_featured": false,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
       "event_id": "evt_5e5ea650a2e657",
       "title": "Universidad Mayor de San Andrés - UMSA",
       "category": "deporte",
@@ -3094,44 +3171,6 @@
       "director": null,
       "cast": [],
       "quality_score": 51,
-      "is_featured": false,
-      "status": "programado",
-      "source_count": 1
-    },
-    {
-      "event_id": "evt_5ade36bf28db57",
-      "title": "GAMS Gobierno Autonomo Municipal de Sucre",
-      "category": "feria",
-      "category_label": "Ferias y expos",
-      "starts_at": "2027-12-11T21:00:00-04:00",
-      "starts_at_ms": 1828573200000,
-      "ends_at_ms": null,
-      "multi_day": false,
-      "display_date": "Sábado 11 de diciembre · 21:00",
-      "lifecycle": "proximo",
-      "lifecycle_label": "Próximos",
-      "days_until": 353,
-      "is_upcoming": true,
-      "city": "La Guardia",
-      "department": "Santa Cruz",
-      "venue": "plaza 25 de Mayo",
-      "image_url": "https://sucre.bo/wp-content/uploads/2026/12/7-1-310x165.png",
-      "has_video": false,
-      "video_thumbnail_url": null,
-      "is_free": false,
-      "price_from": null,
-      "currency": null,
-      "price_label": null,
-      "organizer": null,
-      "showtimes": [],
-      "formats": [],
-      "occurrences": [],
-      "content_genre": null,
-      "duration_minutes": null,
-      "age_restriction": null,
-      "director": null,
-      "cast": [],
-      "quality_score": 61,
       "is_featured": false,
       "status": "programado",
       "source_count": 1
