@@ -1,21 +1,21 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-22T19:11:38-04:00",
+  "generated_at": "2026-12-23T02:04:13-04:00",
   "timezone": "America/La_Paz",
   "summary": {
-    "events_total": 129,
-    "events_upcoming": 82,
-    "events_today": 15,
-    "events_with_date": 129,
-    "events_free": 5,
-    "events_with_image": 118,
+    "events_total": 125,
+    "events_upcoming": 68,
+    "events_today": 1,
+    "events_with_date": 125,
+    "events_free": 4,
+    "events_with_image": 114,
     "events_with_video": 4,
     "events_corroborated": 1,
-    "events_seen_this_run": 12,
+    "events_seen_this_run": 8,
     "sources_total": 93,
     "sources_ok": 22,
-    "sources_blocked": 11,
-    "sources_error": 6,
+    "sources_blocked": 10,
+    "sources_error": 7,
     "sources_skipped": 54
   },
   "filters": {
@@ -70,11 +70,6 @@
         "count": 16
       },
       {
-        "key": "cine",
-        "label": "Cine",
-        "count": 15
-      },
-      {
         "key": "feria",
         "label": "Ferias y expos",
         "count": 13
@@ -85,24 +80,29 @@
         "count": 7
       },
       {
-        "key": "exposicion",
-        "label": "Exposiciones",
-        "count": 6
-      },
-      {
-        "key": "otro",
-        "label": "Otros",
+        "key": "concierto",
+        "label": "Conciertos",
         "count": 5
       },
       {
-        "key": "concierto",
-        "label": "Conciertos",
+        "key": "exposicion",
+        "label": "Exposiciones",
         "count": 5
       },
       {
         "key": "conferencia",
         "label": "Conferencias",
         "count": 5
+      },
+      {
+        "key": "otro",
+        "label": "Otros",
+        "count": 4
+      },
+      {
+        "key": "cine",
+        "label": "Cine",
+        "count": 3
       },
       {
         "key": "danza",
@@ -139,17 +139,17 @@
       {
         "key": "Cochabamba",
         "label": "Cochabamba",
-        "count": 20
+        "count": 19
       },
       {
         "key": "Santa Cruz de la Sierra",
         "label": "Santa Cruz de la Sierra",
-        "count": 19
+        "count": 13
       },
       {
         "key": "La Paz",
         "label": "La Paz",
-        "count": 16
+        "count": 12
       },
       {
         "key": "Sucre",
@@ -159,12 +159,7 @@
       {
         "key": "Quillacollo",
         "label": "Quillacollo",
-        "count": 5
-      },
-      {
-        "key": "Tarija",
-        "label": "Tarija",
-        "count": 3
+        "count": 4
       },
       {
         "key": "Potosí",
@@ -177,41 +172,41 @@
         "count": 3
       },
       {
-        "key": "El Alto",
-        "label": "El Alto",
-        "count": 2
-      },
-      {
         "key": "La Guardia",
         "label": "La Guardia",
         "count": 2
+      },
+      {
+        "key": "Tarija",
+        "label": "Tarija",
+        "count": 2
+      },
+      {
+        "key": "El Alto",
+        "label": "El Alto",
+        "count": 1
       }
     ],
     "departments": [
       {
         "key": "Cochabamba",
         "label": "Cochabamba",
-        "count": 26
-      },
-      {
-        "key": "Santa Cruz",
-        "label": "Santa Cruz",
-        "count": 19
+        "count": 24
       },
       {
         "key": "La Paz",
         "label": "La Paz",
-        "count": 18
+        "count": 13
+      },
+      {
+        "key": "Santa Cruz",
+        "label": "Santa Cruz",
+        "count": 13
       },
       {
         "key": "Chuquisaca",
         "label": "Chuquisaca",
         "count": 8
-      },
-      {
-        "key": "Tarija",
-        "label": "Tarija",
-        "count": 3
       },
       {
         "key": "Potosí",
@@ -227,35 +222,40 @@
         "key": "Bolivia",
         "label": "Bolivia",
         "count": 2
+      },
+      {
+        "key": "Tarija",
+        "label": "Tarija",
+        "count": 2
       }
     ],
     "when": [
       {
         "key": "hoy",
         "label": "Hoy",
-        "count": 16
+        "count": 2
       },
       {
         "key": "esta_semana",
         "label": "Esta semana",
-        "count": 18
+        "count": 4
       },
       {
         "key": "este_mes",
         "label": "Este mes",
-        "count": 25
+        "count": 11
       },
       {
         "key": "todos",
         "label": "Todos",
-        "count": 82
+        "count": 68
       }
     ],
     "price": [
       {
         "key": "gratis",
         "label": "Gratis",
-        "count": 5
+        "count": 4
       },
       {
         "key": "pagado",
@@ -265,14 +265,14 @@
       {
         "key": "por_confirmar",
         "label": "Precio por confirmar",
-        "count": 57
+        "count": 44
       }
     ],
     "media": [
       {
         "key": "con_foto",
         "label": "Con foto",
-        "count": 72
+        "count": 58
       },
       {
         "key": "con_video",
@@ -290,21 +290,6 @@
         "key": "Cochabamba",
         "label": "Cochabamba",
         "count": 3
-      },
-      {
-        "key": "MUSEFSucre",
-        "label": "MUSEFSucre",
-        "count": 2
-      },
-      {
-        "key": "Arte",
-        "label": "Arte",
-        "count": 2
-      },
-      {
-        "key": "CulturaViva",
-        "label": "CulturaViva",
-        "count": 2
       },
       {
         "key": "AñoNuevo2027",
@@ -352,53 +337,68 @@
         "count": 2
       },
       {
-        "key": "1495",
-        "label": "1495",
+        "key": "BAFOPAZ",
+        "label": "BAFOPAZ",
         "count": 1
       },
       {
-        "key": "CulturaParaTodos",
-        "label": "CulturaParaTodos",
+        "key": "Festival2026",
+        "label": "Festival2026",
         "count": 1
       },
       {
-        "key": "SucreBolivia",
-        "label": "SucreBolivia",
+        "key": "Danza",
+        "label": "Danza",
         "count": 1
       },
       {
-        "key": "Grabado",
-        "label": "Grabado",
+        "key": "CulturaBoliviana",
+        "label": "CulturaBoliviana",
         "count": 1
       },
       {
-        "key": "Xilografia",
-        "label": "Xilografia",
+        "key": "CierreDeGestion",
+        "label": "CierreDeGestion",
         "count": 1
       },
       {
-        "key": "ArteHistorico",
-        "label": "ArteHistorico",
+        "key": "Barderos",
+        "label": "Barderos",
         "count": 1
       },
       {
-        "key": "Música",
-        "label": "Música",
+        "key": "WorldTour2027",
+        "label": "WorldTour2027",
         "count": 1
       },
       {
-        "key": "Memorias",
-        "label": "Memorias",
+        "key": "BarderosEnCochabamba",
+        "label": "BarderosEnCochabamba",
         "count": 1
       },
       {
-        "key": "RAESucre",
-        "label": "RAESucre",
+        "key": "MusicaEnVivo",
+        "label": "MusicaEnVivo",
         "count": 1
       },
       {
-        "key": "SUCRE",
-        "label": "SUCRE",
+        "key": "alianzafrancesa",
+        "label": "alianzafrancesa",
+        "count": 1
+      },
+      {
+        "key": "cochabamba_bolivia",
+        "label": "cochabamba_bolivia",
+        "count": 1
+      },
+      {
+        "key": "aprenderfrancés",
+        "label": "aprenderfrancés",
+        "count": 1
+      },
+      {
+        "key": "idiomas",
+        "label": "idiomas",
         "count": 1
       }
     ],
@@ -411,17 +411,12 @@
       {
         "key": "venue",
         "label": "venue",
-        "count": 18
+        "count": 17
       },
       {
         "key": "cultura_oficial",
         "label": "cultura_oficial",
-        "count": 17
-      },
-      {
-        "key": "cartelera_cine",
-        "label": "cartelera_cine",
-        "count": 12
+        "count": 16
       },
       {
         "key": "ticketera",
@@ -443,28 +438,11 @@
   "sections": {
     "today": [
       "evt_576e2f896f2221",
-      "evt_a077d270911e83",
-      "evt_2d5c33b5b0b285",
-      "evt_17f7c92f465bed",
-      "evt_d3e05b1c25ec83",
-      "evt_0ad3a206a523f3",
-      "evt_52413b69926c71",
-      "evt_062ea311e11220",
-      "evt_fcd005218530dc",
-      "evt_574979494d7c98",
-      "evt_a1a93a8ce3d4f1",
-      "evt_b8e3967c18a294",
-      "evt_78bdd85d985500",
-      "evt_dc7d701c700d98",
-      "evt_d1766d668b8166",
-      "evt_57f7a5ea055a65"
+      "evt_9cecf2fb8b2158"
     ],
-    "tomorrow": [
-      "evt_576e2f896f2221"
-    ],
+    "tomorrow": [],
     "this_weekend": [],
     "free": [
-      "evt_d1766d668b8166",
       "evt_dea592c7788fb3",
       "evt_f00b6b3b9d40e1",
       "evt_ba15d62df4cd50",
@@ -472,20 +450,7 @@
     ],
     "featured": [
       "evt_576e2f896f2221",
-      "evt_a077d270911e83",
-      "evt_2d5c33b5b0b285",
-      "evt_17f7c92f465bed",
-      "evt_d3e05b1c25ec83",
-      "evt_0ad3a206a523f3",
-      "evt_52413b69926c71",
-      "evt_062ea311e11220",
-      "evt_fcd005218530dc",
-      "evt_574979494d7c98",
-      "evt_a1a93a8ce3d4f1",
-      "evt_b8e3967c18a294",
-      "evt_78bdd85d985500",
-      "evt_d1766d668b8166",
-      "evt_57f7a5ea055a65",
+      "evt_9cecf2fb8b2158",
       "evt_1fd6423aefdb3d",
       "evt_092634cf82f5d1",
       "evt_dea592c7788fb3",
@@ -502,25 +467,25 @@
   },
   "coverage_by_department": {
     "La Paz": {
-      "events_total": 34,
-      "events_upcoming": 18,
-      "events_with_image": 17,
+      "events_total": 33,
+      "events_upcoming": 13,
+      "events_with_image": 12,
       "events_with_video": 2,
       "sources_total": 26,
-      "sources_ok": 3
-    },
-    "Cochabamba": {
-      "events_total": 33,
-      "events_upcoming": 26,
-      "events_with_image": 26,
-      "events_with_video": 0,
-      "sources_total": 13,
       "sources_ok": 4
     },
+    "Cochabamba": {
+      "events_total": 32,
+      "events_upcoming": 24,
+      "events_with_image": 24,
+      "events_with_video": 0,
+      "sources_total": 13,
+      "sources_ok": 3
+    },
     "Santa Cruz": {
-      "events_total": 33,
-      "events_upcoming": 19,
-      "events_with_image": 12,
+      "events_total": 32,
+      "events_upcoming": 13,
+      "events_with_image": 6,
       "events_with_video": 2,
       "sources_total": 13,
       "sources_ok": 3
@@ -547,12 +512,12 @@
       "events_with_image": 3,
       "events_with_video": 0,
       "sources_total": 3,
-      "sources_ok": 1
+      "sources_ok": 0
     },
     "Tarija": {
       "events_total": 6,
-      "events_upcoming": 3,
-      "events_with_image": 1,
+      "events_upcoming": 2,
+      "events_with_image": 0,
       "events_with_video": 0,
       "sources_total": 5,
       "sources_ok": 2
@@ -571,20 +536,20 @@
       "events_with_image": 0,
       "events_with_video": 0,
       "sources_total": 3,
-      "sources_ok": 2
+      "sources_ok": 1
     }
   },
   "coverage_by_category": {
     "cine": {
       "label": "Cine",
-      "events_total": 52,
-      "events_upcoming": 15,
-      "events_with_image": 15,
+      "events_total": 50,
+      "events_upcoming": 3,
+      "events_with_image": 3,
       "events_with_video": 0
     },
     "concierto": {
       "label": "Conciertos",
-      "events_total": 8,
+      "events_total": 6,
       "events_upcoming": 5,
       "events_with_image": 5,
       "events_with_video": 1
@@ -613,8 +578,8 @@
     "exposicion": {
       "label": "Exposiciones",
       "events_total": 6,
-      "events_upcoming": 6,
-      "events_with_image": 6,
+      "events_upcoming": 5,
+      "events_with_image": 5,
       "events_with_video": 0
     },
     "feria": {
@@ -648,8 +613,8 @@
     "otro": {
       "label": "Otros",
       "events_total": 10,
-      "events_upcoming": 5,
-      "events_with_image": 5,
+      "events_upcoming": 4,
+      "events_with_image": 4,
       "events_with_video": 0
     },
     "taller": {
@@ -682,21 +647,20 @@
       "fb_ministerio_culturas"
     ],
     "bloqueadas_en_la_ultima_corrida": [
-      "fb_amun_lapaz",
-      "fb_bolivision",
-      "fb_centro_cultura_scz",
+      "fb_abya_yala",
+      "fb_atb",
       "fb_el_diario",
       "fb_gam_cbba",
+      "fb_gob_chuquisaca",
       "fb_lostiempos",
       "fb_ministerio_culturas",
+      "fb_municipio_cobija",
       "fb_municipio_lapaz",
-      "fb_teatro_aire_libre",
-      "fb_teatros_municipales_lapaz",
-      "fb_usfx"
+      "fb_teatro_aire_libre"
     ],
     "con_fallos_persistentes": [],
-    "horas_promedio_sin_datos": 156.7,
-    "horas_maximo_sin_datos": 2992.0
+    "horas_promedio_sin_datos": 156.1,
+    "horas_maximo_sin_datos": 2998.9
   },
   "events": [
     {
@@ -728,7 +692,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 17 al 21 de diciembre",
-      "days_until": -5,
+      "days_until": -6,
       "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -870,7 +834,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 17 al 23 de diciembre · 19:10",
-      "days_until": -5,
+      "days_until": -6,
       "lifecycle": "en_curso",
       "department": "La Paz",
       "city": "La Paz",
@@ -976,400 +940,6 @@
       "price_label": "Bs 10 - 30"
     },
     {
-      "id": "bc4ace45791790d8",
-      "source_id": "fb_manzana1",
-      "source_name": "Manzana 1 Espacio de Arte",
-      "source_url": "https://www.facebook.com/Manzana1espaciodearte/",
-      "source_class": "venue",
-      "source_tier": 1,
-      "source_icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/657628652_1405689151599558_7132455753012962389_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s720x720&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=qrILyleAp5cQ7kNvwGsrIgY&_nc_oc=Adp-P-CRHyVx8r0vlzbcsvodEAz_KInZ9BvN3rUjNU6Gn6M0u-6OQmIMUjrx3WdM5kE&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=N7HCc9TX14iaDdcBhu170w&_nc_ss=7f389&oh=00_AQVllHakUuNMPJmnQcldO4Gmwty-Tn57AmbqUe2aZPYUtA&oe=6B293A97",
-      "url": "https://www.facebook.com/Manzana1espaciodearte/posts/pfbid02LhnibHGoCbaJsK77F8FhafHqdLQBh5qj5eecUWuD6qYXLNz9FraNijY4xAjUSgtYl?__cft__[0]=AZicD19SSILdD60Ir1FN5GovuM-Kuojk3osfotKSLxcvVE1-cxC_1BjSMjRFSpERm5iF0n9nRQ-s8GL62a_ubHRkLRYzHmGMaAPWzP8XcsnIP9yJhZbhLXoR3EtO2VID2Xgrj8kztHMlLZ2a8YOFH5F4eVlX2zcP6ndPhmRwRZFvm8PSoCoCDBtpR8c&__tn__=%2CO%2CP-R",
-      "facebook_event_url": null,
-      "published_at": "14 h, hace 14 horas, view comment",
-      "scraped_at": "2026-12-17T01:56:08-04:00",
-      "title": "¡PARA CELEBRAR FIN DE AÑO EN GRANDE! El viernes 18 de diciembre, a las 19.30, Manzana 1 Espacio de Arte inaugurará…",
-      "description": "¡PARA CELEBRAR FIN DE AÑO EN GRANDE! El viernes 18 de diciembre, a las 19.30, Manzana 1 Espacio de Arte inaugurará en su planta baja PASEO ENTRE MULTITUDES, una mega in... Ver más\nÉxitos!!\nRoxana Arias Vaca",
-      "original_text": "¡PARA CELEBRAR FIN DE AÑO EN GRANDE! El viernes 18 de diciembre, a las 19.30, Manzana 1 Espacio de Arte inaugurará en su planta baja PASEO ENTRE MULTITUDES, una mega in... Ver más\nÉxitos!!\nRoxana Arias Vaca",
-      "category": "otro",
-      "subcategories": [],
-      "tags": [],
-      "artists": [],
-      "starts_at": "2026-12-18T19:30:00-04:00",
-      "ends_at": null,
-      "starts_at_ms": 1797636600000,
-      "ends_at_ms": null,
-      "date_confidence": "exacta",
-      "date_source_text": "viernes 18 de diciembre",
-      "all_day": false,
-      "multi_day": false,
-      "doors_time": null,
-      "display_date": "Viernes 18 de diciembre · 19:30",
-      "days_until": -4,
-      "lifecycle": "finalizado",
-      "department": "Santa Cruz",
-      "city": "Santa Cruz de la Sierra",
-      "venue": "Manzana Uno Espacio de Arte",
-      "address": null,
-      "latitude": null,
-      "longitude": null,
-      "location_query": "Manzana Uno Espacio de Arte, Santa Cruz de la Sierra, Santa Cruz, Bolivia",
-      "is_free": false,
-      "price_from": null,
-      "price_to": null,
-      "currency": null,
-      "price_text": null,
-      "ticket_urls": [],
-      "ticket_outlets": [],
-      "organizer": null,
-      "audience": null,
-      "age_restriction": null,
-      "duration_minutes": null,
-      "showtimes": [],
-      "formats": [],
-      "occurrences": [],
-      "content_genre": null,
-      "director": null,
-      "cast": [],
-      "phones": [],
-      "status": "programado",
-      "relevance_score": 74,
-      "confidence": 0.87,
-      "filter_reasons": [
-        "fecha_futura",
-        "hora_explicita",
-        "sede_detectada",
-        "tiene_afiche",
-        "fuente_especializada"
-      ],
-      "is_official": true,
-      "image_urls": [
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/937525826_2007193583656673_3414475636766048923_n.png?stp=dst-jpg_tt6&cstp=mx1240x1654&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rv21NSN5h-QQ7kNvwFDe_ye&_nc_oc=AdorCp9gEG_w-kyEElFRSGRywEp-EErFaia0v3EV3-xo0afA72y-CDPMz1rQydLbV0w&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=TTLraq_4Ccr9KQf4CyGKog&_nc_ss=7f389&oh=00_AQWpIhI9jFQxWD0chHS3Qy2YrmWcBOGNh_ujQ1rywZfdIw&oe=6B295668"
-      ],
-      "video_url": null,
-      "video_thumbnail_url": null,
-      "video_type": null,
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/937525826_2007193583656673_3414475636766048923_n.png?stp=dst-jpg_tt6&cstp=mx1240x1654&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rv21NSN5h-QQ7kNvwFDe_ye&_nc_oc=AdorCp9gEG_w-kyEElFRSGRywEp-EErFaia0v3EV3-xo0afA72y-CDPMz1rQydLbV0w&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=TTLraq_4Ccr9KQf4CyGKog&_nc_ss=7f389&oh=00_AQWpIhI9jFQxWD0chHS3Qy2YrmWcBOGNh_ujQ1rywZfdIw&oe=6B295668",
-      "has_image": true,
-      "videos": [],
-      "has_video": false,
-      "media": {
-        "images": [
-          "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/937525826_2007193583656673_3414475636766048923_n.png?stp=dst-jpg_tt6&cstp=mx1240x1654&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rv21NSN5h-QQ7kNvwFDe_ye&_nc_oc=AdorCp9gEG_w-kyEElFRSGRywEp-EErFaia0v3EV3-xo0afA72y-CDPMz1rQydLbV0w&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=TTLraq_4Ccr9KQf4CyGKog&_nc_ss=7f389&oh=00_AQWpIhI9jFQxWD0chHS3Qy2YrmWcBOGNh_ujQ1rywZfdIw&oe=6B295668"
-        ],
-        "main_image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/937525826_2007193583656673_3414475636766048923_n.png?stp=dst-jpg_tt6&cstp=mx1240x1654&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rv21NSN5h-QQ7kNvwFDe_ye&_nc_oc=AdorCp9gEG_w-kyEElFRSGRywEp-EErFaia0v3EV3-xo0afA72y-CDPMz1rQydLbV0w&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=TTLraq_4Ccr9KQf4CyGKog&_nc_ss=7f389&oh=00_AQWpIhI9jFQxWD0chHS3Qy2YrmWcBOGNh_ujQ1rywZfdIw&oe=6B295668",
-        "image_count": 1,
-        "videos": []
-      },
-      "sources": [
-        {
-          "id": "fb_manzana1",
-          "name": "Manzana 1 Espacio de Arte",
-          "class": "venue",
-          "tier": 1,
-          "page_url": "https://www.facebook.com/Manzana1espaciodearte/",
-          "post_url": "https://www.facebook.com/Manzana1espaciodearte/posts/pfbid02LhnibHGoCbaJsK77F8FhafHqdLQBh5qj5eecUWuD6qYXLNz9FraNijY4xAjUSgtYl?__cft__[0]=AZicD19SSILdD60Ir1FN5GovuM-Kuojk3osfotKSLxcvVE1-cxC_1BjSMjRFSpERm5iF0n9nRQ-s8GL62a_ubHRkLRYzHmGMaAPWzP8XcsnIP9yJhZbhLXoR3EtO2VID2Xgrj8kztHMlLZ2a8YOFH5F4eVlX2zcP6ndPhmRwRZFvm8PSoCoCDBtpR8c&__tn__=%2CO%2CP-R",
-          "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/657628652_1405689151599558_7132455753012962389_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s720x720&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=qrILyleAp5cQ7kNvwGsrIgY&_nc_oc=Adp-P-CRHyVx8r0vlzbcsvodEAz_KInZ9BvN3rUjNU6Gn6M0u-6OQmIMUjrx3WdM5kE&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=N7HCc9TX14iaDdcBhu170w&_nc_ss=7f389&oh=00_AQVllHakUuNMPJmnQcldO4Gmwty-Tn57AmbqUe2aZPYUtA&oe=6B293A97",
-          "published_at": "14 h, hace 14 horas, view comment"
-        }
-      ],
-      "source_count": 1,
-      "all_urls": [
-        "https://www.facebook.com/Manzana1espaciodearte/posts/pfbid02LhnibHGoCbaJsK77F8FhafHqdLQBh5qj5eecUWuD6qYXLNz9FraNijY4xAjUSgtYl?__cft__[0]=AZicD19SSILdD60Ir1FN5GovuM-Kuojk3osfotKSLxcvVE1-cxC_1BjSMjRFSpERm5iF0n9nRQ-s8GL62a_ubHRkLRYzHmGMaAPWzP8XcsnIP9yJhZbhLXoR3EtO2VID2Xgrj8kztHMlLZ2a8YOFH5F4eVlX2zcP6ndPhmRwRZFvm8PSoCoCDBtpR8c&__tn__=%2CO%2CP-R"
-      ],
-      "corroborated": false,
-      "verification": "una_fuente",
-      "merged_count": 1,
-      "event_id": "evt_a6471a89cc3253",
-      "first_seen_at": "2026-12-17T01:56:08-04:00",
-      "history": [
-        {
-          "at": "2026-12-17T01:56:08-04:00",
-          "reason": "primera_deteccion",
-          "status": "programado",
-          "lifecycle": "proximo",
-          "starts_at": "2026-12-18T19:30:00-04:00",
-          "price_from": null,
-          "source_count": 1
-        }
-      ],
-      "changed_this_run": [],
-      "last_seen_at": "2026-12-17T01:56:08-04:00",
-      "last_confirmed_at": "2026-12-17T01:56:08-04:00",
-      "seen_this_run": false,
-      "history_count": 1,
-      "is_upcoming": false,
-      "category_label": "Otros",
-      "lifecycle_label": "Finalizados",
-      "quality_score": 65,
-      "is_featured": false,
-      "price_label": null
-    },
-    {
-      "id": "25bd1a2bfbdc6986",
-      "source_id": "web_cine_quillacollo",
-      "source_name": "Bolivia.com Cine - Quillacollo",
-      "source_url": "https://www.bolivia.com/cine/cartelera/quillacollo-c210",
-      "source_class": "cartelera_cine",
-      "source_tier": 2,
-      "source_icon_url": null,
-      "url": "https://www.bolivia.com/cine/quillacollo/avengers-doomsday-12232_210",
-      "facebook_event_url": null,
-      "published_at": null,
-      "scraped_at": "2026-12-18T18:04:29-04:00",
-      "title": "Película en cartelera de cine",
-      "description": "Película en cartelera de cine\n18/12/2026 22:10\nSala: Cine Center\nCiudad: Salas de Cine\nDirección: Kilómetro 12, al lado de la Terminal de Buses\nHorarios: 22:10\nFormatos: 2D - Doblada",
-      "original_text": "Película en cartelera de cine\n18/12/2026 22:10\nSala: Cine Center\nCiudad: Salas de Cine\nDirección: Kilómetro 12, al lado de la Terminal de Buses\nHorarios: 22:10\nFormatos: 2D - Doblada",
-      "category": "cine",
-      "subcategories": [],
-      "tags": [],
-      "artists": [],
-      "starts_at": "2026-12-18T22:10:00-04:00",
-      "ends_at": null,
-      "starts_at_ms": 1797646200000,
-      "ends_at_ms": null,
-      "date_confidence": "exacta",
-      "date_source_text": "2026-12-18T22:10:00-04:00",
-      "all_day": false,
-      "multi_day": false,
-      "doors_time": null,
-      "display_date": "Viernes 18 de diciembre · 22:10",
-      "days_until": -4,
-      "lifecycle": "finalizado",
-      "department": "Cochabamba",
-      "city": "Quillacollo",
-      "venue": "Cine Center",
-      "address": "Kilómetro 12, al lado de la Terminal de Buses",
-      "latitude": null,
-      "longitude": null,
-      "location_query": "Cine Center, Kilómetro 12, al lado de la Terminal de Buses, Quillacollo, Bolivia",
-      "is_free": false,
-      "price_from": null,
-      "price_to": null,
-      "currency": null,
-      "price_text": null,
-      "ticket_urls": [],
-      "ticket_outlets": [],
-      "organizer": null,
-      "audience": null,
-      "age_restriction": null,
-      "duration_minutes": null,
-      "showtimes": [
-        "22:10"
-      ],
-      "formats": [
-        "2D - Doblada"
-      ],
-      "occurrences": [
-        "2026-12-18T22:10:00-04:00"
-      ],
-      "content_genre": null,
-      "director": null,
-      "cast": [],
-      "phones": [],
-      "status": "programado",
-      "relevance_score": 90,
-      "confidence": 0.81,
-      "filter_reasons": [
-        "fecha_futura",
-        "hora_explicita",
-        "categoria_cine",
-        "sede_detectada",
-        "tiene_afiche",
-        "fuente_especializada"
-      ],
-      "is_official": false,
-      "image_urls": [
-        "https://cdn.bolivia.com/cine/2026/8/avengers-doomsday-47702.jpg"
-      ],
-      "video_url": null,
-      "video_thumbnail_url": null,
-      "video_type": null,
-      "image_url": "https://cdn.bolivia.com/cine/2026/8/avengers-doomsday-47702.jpg",
-      "has_image": true,
-      "videos": [],
-      "has_video": false,
-      "media": {
-        "images": [
-          "https://cdn.bolivia.com/cine/2026/8/avengers-doomsday-47702.jpg"
-        ],
-        "main_image_url": "https://cdn.bolivia.com/cine/2026/8/avengers-doomsday-47702.jpg",
-        "image_count": 1,
-        "videos": []
-      },
-      "sources": [
-        {
-          "id": "web_cine_quillacollo",
-          "name": "Bolivia.com Cine - Quillacollo",
-          "class": "cartelera_cine",
-          "tier": 2,
-          "page_url": "https://www.bolivia.com/cine/cartelera/quillacollo-c210",
-          "post_url": "https://www.bolivia.com/cine/quillacollo/avengers-doomsday-12232_210",
-          "icon_url": null,
-          "published_at": null
-        }
-      ],
-      "source_count": 1,
-      "all_urls": [
-        "https://www.bolivia.com/cine/quillacollo/avengers-doomsday-12232_210"
-      ],
-      "corroborated": false,
-      "verification": "una_fuente",
-      "merged_count": 1,
-      "event_id": "evt_02f137f198ce89",
-      "first_seen_at": "2026-12-18T05:38:44-04:00",
-      "history": [
-        {
-          "at": "2026-12-18T05:38:44-04:00",
-          "reason": "primera_deteccion",
-          "status": "programado",
-          "lifecycle": "hoy",
-          "starts_at": "2026-12-18T11:30:00-04:00",
-          "price_from": null,
-          "source_count": 1
-        }
-      ],
-      "changed_this_run": [],
-      "last_seen_at": "2026-12-18T18:04:29-04:00",
-      "last_confirmed_at": "2026-12-18T18:04:29-04:00",
-      "seen_this_run": false,
-      "history_count": 1,
-      "is_upcoming": false,
-      "category_label": "Cine",
-      "lifecycle_label": "Finalizados",
-      "quality_score": 68,
-      "is_featured": false,
-      "price_label": null
-    },
-    {
-      "id": "26eb618876ff684c",
-      "source_id": "fb_cinemateca_boliviana",
-      "source_name": "Cinemateca Boliviana",
-      "source_url": "https://www.facebook.com/cinemateca.bo/",
-      "source_class": "venue",
-      "source_tier": 1,
-      "source_icon_url": "https://scontent.fcuu2-1.fna.fbcdn.net/v/t39.30808-1/806073055_1515367603964978_7446835923590785498_n.jpg?stp=dst-jpg_tt6&cstp=mx719x703&ctp=s719x703&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=XLxOAmOdzUoQ7kNvwF7oPAi&_nc_oc=AdoqZNk3_ouaq8S8-_hb_ccaHeNeFSyCAPPIm8N1Y6JeOK63uARqkXXzpCcq1dgh8JQ&_nc_zt=24&_nc_ht=scontent.fcuu2-1.fna&_nc_gid=OoteE6thkKkWA4C8ytiuGA&_nc_ss=7f389&oh=00_AQU6EPKkeaz3Ja_Md8EDveJsoM3raOf3vj_aFCnPIayQDw&oe=6B2CD333",
-      "url": "https://www.facebook.com/cinemateca.bo/posts/pfbid0R4cWzcwdAbV9yGfCAkCLTz7SPfAT75UEHDujxqoqahQaH7j1qKA56dvUgqkL6Y72l?__cft__[0]=AZg4uirXwQptF-4xhhnlcl7di-aI7SI7-rYK2FZ9G1OPGLqVgGvgr3rtwL6V41rX2mgK9HLjCO-t32bSIGoNCzPH9pkniqNUd_sEm4boVNfMh0CYKfY_5lCMSXJNZzsf4q42QFJ-Un4_3qToKcUlOU4YsKjyDcQUNffw_kDi1kaNckgNr6KITTAkFok&__tn__=%2CO%2CP-R",
-      "facebook_event_url": null,
-      "published_at": "1 h, hace aproximadamente una hora, ver comentario",
-      "scraped_at": "2026-12-19T17:22:16-04:00",
-      "title": "Hoy, en nuestro especial de fin de año, llega el filme nacional más taquillero de la última década EL LADRÓN DE…",
-      "description": "Hoy, en nuestro especial de fin de año, llega el filme nacional más taquillero de la última década EL LADRÓN DE PERROS del director Vinko Tomicic. Ven a Cinemateca Boli... Ver más\nAlguien sabe cómo puedo verla en Argentina?\nLau Ferr",
-      "original_text": "Hoy, en nuestro especial de fin de año, llega el filme nacional más taquillero de la última década EL LADRÓN DE PERROS del director Vinko Tomicic. Ven a Cinemateca Boli... Ver más\nAlguien sabe cómo puedo verla en Argentina?\nLau Ferr",
-      "category": "cine",
-      "subcategories": [],
-      "tags": [],
-      "artists": [],
-      "starts_at": "2026-12-19T00:00:00-04:00",
-      "ends_at": null,
-      "starts_at_ms": 1797652800000,
-      "ends_at_ms": null,
-      "date_confidence": "relativa",
-      "date_source_text": "hoy",
-      "all_day": true,
-      "multi_day": false,
-      "doors_time": null,
-      "display_date": "Sábado 19 de diciembre",
-      "days_until": -3,
-      "lifecycle": "finalizado",
-      "department": "La Paz",
-      "city": "La Paz",
-      "venue": null,
-      "address": null,
-      "latitude": null,
-      "longitude": null,
-      "location_query": "La Paz, Bolivia",
-      "is_free": false,
-      "price_from": null,
-      "price_to": null,
-      "currency": null,
-      "price_text": null,
-      "ticket_urls": [],
-      "ticket_outlets": [],
-      "organizer": null,
-      "audience": null,
-      "age_restriction": null,
-      "duration_minutes": null,
-      "showtimes": [],
-      "formats": [],
-      "occurrences": [],
-      "content_genre": null,
-      "director": null,
-      "cast": [],
-      "phones": [],
-      "status": "programado",
-      "relevance_score": 70,
-      "confidence": 0.69,
-      "filter_reasons": [
-        "fecha_futura",
-        "categoria_cine",
-        "lenguaje_de_convocatoria",
-        "tiene_afiche",
-        "fuente_especializada"
-      ],
-      "is_official": true,
-      "image_urls": [
-        "https://scontent.fcuu2-1.fna.fbcdn.net/v/t39.99422-6/938504813_1643817447515294_1602916592762789653_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PyuZ1iRWZFkQ7kNvwFqaz8F&_nc_oc=AdowLUNKrPNTE9JUSXYZC6ejFcIuwC-cEXDh-wjnem-SBgeX-2UczsBbyUT3Wc2YzKM&_nc_zt=14&_nc_ht=scontent.fcuu2-1.fna&_nc_gid=dreRoSsZT6GBhEPOWS291A&_nc_ss=7f389&oh=00_AQV3Tz6nrov-_iHC1_rtkimZewTMVLLNQ7YeltzxxMf3gg&oe=6B2CDB4E"
-      ],
-      "video_url": null,
-      "video_thumbnail_url": null,
-      "video_type": null,
-      "image_url": "https://scontent.fcuu2-1.fna.fbcdn.net/v/t39.99422-6/938504813_1643817447515294_1602916592762789653_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PyuZ1iRWZFkQ7kNvwFqaz8F&_nc_oc=AdowLUNKrPNTE9JUSXYZC6ejFcIuwC-cEXDh-wjnem-SBgeX-2UczsBbyUT3Wc2YzKM&_nc_zt=14&_nc_ht=scontent.fcuu2-1.fna&_nc_gid=dreRoSsZT6GBhEPOWS291A&_nc_ss=7f389&oh=00_AQV3Tz6nrov-_iHC1_rtkimZewTMVLLNQ7YeltzxxMf3gg&oe=6B2CDB4E",
-      "has_image": true,
-      "videos": [],
-      "has_video": false,
-      "media": {
-        "images": [
-          "https://scontent.fcuu2-1.fna.fbcdn.net/v/t39.99422-6/938504813_1643817447515294_1602916592762789653_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PyuZ1iRWZFkQ7kNvwFqaz8F&_nc_oc=AdowLUNKrPNTE9JUSXYZC6ejFcIuwC-cEXDh-wjnem-SBgeX-2UczsBbyUT3Wc2YzKM&_nc_zt=14&_nc_ht=scontent.fcuu2-1.fna&_nc_gid=dreRoSsZT6GBhEPOWS291A&_nc_ss=7f389&oh=00_AQV3Tz6nrov-_iHC1_rtkimZewTMVLLNQ7YeltzxxMf3gg&oe=6B2CDB4E"
-        ],
-        "main_image_url": "https://scontent.fcuu2-1.fna.fbcdn.net/v/t39.99422-6/938504813_1643817447515294_1602916592762789653_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PyuZ1iRWZFkQ7kNvwFqaz8F&_nc_oc=AdowLUNKrPNTE9JUSXYZC6ejFcIuwC-cEXDh-wjnem-SBgeX-2UczsBbyUT3Wc2YzKM&_nc_zt=14&_nc_ht=scontent.fcuu2-1.fna&_nc_gid=dreRoSsZT6GBhEPOWS291A&_nc_ss=7f389&oh=00_AQV3Tz6nrov-_iHC1_rtkimZewTMVLLNQ7YeltzxxMf3gg&oe=6B2CDB4E",
-        "image_count": 1,
-        "videos": []
-      },
-      "sources": [
-        {
-          "id": "fb_cinemateca_boliviana",
-          "name": "Cinemateca Boliviana",
-          "class": "venue",
-          "tier": 1,
-          "page_url": "https://www.facebook.com/cinemateca.bo/",
-          "post_url": "https://www.facebook.com/cinemateca.bo/posts/pfbid0R4cWzcwdAbV9yGfCAkCLTz7SPfAT75UEHDujxqoqahQaH7j1qKA56dvUgqkL6Y72l?__cft__[0]=AZg4uirXwQptF-4xhhnlcl7di-aI7SI7-rYK2FZ9G1OPGLqVgGvgr3rtwL6V41rX2mgK9HLjCO-t32bSIGoNCzPH9pkniqNUd_sEm4boVNfMh0CYKfY_5lCMSXJNZzsf4q42QFJ-Un4_3qToKcUlOU4YsKjyDcQUNffw_kDi1kaNckgNr6KITTAkFok&__tn__=%2CO%2CP-R",
-          "icon_url": "https://scontent.fcuu2-1.fna.fbcdn.net/v/t39.30808-1/806073055_1515367603964978_7446835923590785498_n.jpg?stp=dst-jpg_tt6&cstp=mx719x703&ctp=s719x703&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=XLxOAmOdzUoQ7kNvwF7oPAi&_nc_oc=AdoqZNk3_ouaq8S8-_hb_ccaHeNeFSyCAPPIm8N1Y6JeOK63uARqkXXzpCcq1dgh8JQ&_nc_zt=24&_nc_ht=scontent.fcuu2-1.fna&_nc_gid=OoteE6thkKkWA4C8ytiuGA&_nc_ss=7f389&oh=00_AQU6EPKkeaz3Ja_Md8EDveJsoM3raOf3vj_aFCnPIayQDw&oe=6B2CD333",
-          "published_at": "1 h, hace aproximadamente una hora, ver comentario"
-        }
-      ],
-      "source_count": 1,
-      "all_urls": [
-        "https://www.facebook.com/cinemateca.bo/posts/pfbid0R4cWzcwdAbV9yGfCAkCLTz7SPfAT75UEHDujxqoqahQaH7j1qKA56dvUgqkL6Y72l?__cft__[0]=AZg4uirXwQptF-4xhhnlcl7di-aI7SI7-rYK2FZ9G1OPGLqVgGvgr3rtwL6V41rX2mgK9HLjCO-t32bSIGoNCzPH9pkniqNUd_sEm4boVNfMh0CYKfY_5lCMSXJNZzsf4q42QFJ-Un4_3qToKcUlOU4YsKjyDcQUNffw_kDi1kaNckgNr6KITTAkFok&__tn__=%2CO%2CP-R"
-      ],
-      "corroborated": false,
-      "verification": "una_fuente",
-      "merged_count": 1,
-      "event_id": "evt_22c31c44b1f931",
-      "first_seen_at": "2026-12-19T17:22:16-04:00",
-      "history": [
-        {
-          "at": "2026-12-19T17:22:16-04:00",
-          "reason": "primera_deteccion",
-          "status": "programado",
-          "lifecycle": "hoy",
-          "starts_at": "2026-12-19T00:00:00-04:00",
-          "price_from": null,
-          "source_count": 1
-        }
-      ],
-      "changed_this_run": [],
-      "last_seen_at": "2026-12-19T17:22:16-04:00",
-      "last_confirmed_at": "2026-12-19T17:22:16-04:00",
-      "seen_this_run": false,
-      "history_count": 1,
-      "is_upcoming": false,
-      "category_label": "Cine",
-      "lifecycle_label": "Finalizados",
-      "quality_score": 55,
-      "is_featured": false,
-      "price_label": null
-    },
-    {
       "id": "f9308915a01886cf",
       "source_id": "web_cine_lapaz",
       "source_name": "Bolivia.com Cine - La Paz",
@@ -1398,7 +968,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 19 de diciembre · 09:00",
-      "days_until": -3,
+      "days_until": -4,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
@@ -1644,7 +1214,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 19 de diciembre · 09:00",
-      "days_until": -3,
+      "days_until": -4,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "El Alto",
@@ -1861,7 +1431,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 19 de diciembre · 09:00",
-      "days_until": -3,
+      "days_until": -4,
       "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -2082,7 +1652,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 19 de diciembre · 10:00",
-      "days_until": -3,
+      "days_until": -4,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
@@ -2245,7 +1815,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 19 de diciembre · 10:15",
-      "days_until": -3,
+      "days_until": -4,
       "lifecycle": "finalizado",
       "department": "Chuquisaca",
       "city": "Sucre",
@@ -2428,7 +1998,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 19 de diciembre · 16:17",
-      "days_until": -3,
+      "days_until": -4,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
@@ -2551,7 +2121,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 19 de diciembre · 17:00",
-      "days_until": -3,
+      "days_until": -4,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
@@ -2720,7 +2290,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 19 de diciembre · 17:00",
-      "days_until": -3,
+      "days_until": -4,
       "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -2884,7 +2454,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 19 de diciembre · 17:15",
-      "days_until": -3,
+      "days_until": -4,
       "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -3070,7 +2640,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 19 de diciembre · 17:45",
-      "days_until": -3,
+      "days_until": -4,
       "lifecycle": "finalizado",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -3238,7 +2808,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 19 de diciembre · 18:15",
-      "days_until": -3,
+      "days_until": -4,
       "lifecycle": "finalizado",
       "department": "Cochabamba",
       "city": "Quillacollo",
@@ -3387,7 +2957,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 19 de diciembre · 18:30",
-      "days_until": -3,
+      "days_until": -4,
       "lifecycle": "finalizado",
       "department": "Tarija",
       "city": "Tarija",
@@ -3534,283 +3104,6 @@
       "price_label": null
     },
     {
-      "id": "93964af74882055c",
-      "source_id": "web_superticket",
-      "source_name": "SuperTicket",
-      "source_url": "https://superticket.bo/",
-      "source_class": "ticketera",
-      "source_tier": 1,
-      "source_icon_url": null,
-      "url": "https://superticket.bo/100--Yara-en-Concierto--La-Paz-/",
-      "facebook_event_url": null,
-      "published_at": "2026-12-19T19:00:00-04:00",
-      "scraped_at": "2026-10-06T18:43:24-04:00",
-      "title": "100% Yara en Concierto (La Paz)",
-      "description": "100% Yara en Concierto (La Paz)\n2026-12-19T19:00:00-04:00\n2026-12-19\nTeatro Municipal Alberto Saavedra Pérez\nGenaro Sanjinés e Indaburo\nBs 50.00\nBusca y compra tus entradas a los mejores eventos de 100% Yara en Concierto (La Paz). Entradas a la venta en SuperTicket.bo desde el 19 Diciembre",
-      "original_text": "100% Yara en Concierto (La Paz)\n2026-12-19T19:00:00-04:00\n2026-12-19\nTeatro Municipal Alberto Saavedra Pérez\nGenaro Sanjinés e Indaburo\nBs 50.00\nBusca y compra tus entradas a los mejores eventos de 100% Yara en Concierto (La Paz). Entradas a la venta en SuperTicket.bo desde el 19 Diciembre",
-      "category": "concierto",
-      "subcategories": [
-        "teatro"
-      ],
-      "tags": [],
-      "artists": [],
-      "starts_at": "2026-12-19T19:00:00-04:00",
-      "ends_at": "2026-12-19T00:00:00-04:00",
-      "starts_at_ms": 1797721200000,
-      "ends_at_ms": 1797652800000,
-      "date_confidence": "exacta",
-      "date_source_text": "2026-12-19T19:00:00-04:00",
-      "all_day": false,
-      "multi_day": false,
-      "doors_time": null,
-      "display_date": "Sábado 19 de diciembre · 19:00",
-      "days_until": -3,
-      "lifecycle": "finalizado",
-      "department": "Bolivia",
-      "city": "La Paz",
-      "venue": "Teatro Municipal Alberto Saavedra Pérez",
-      "address": "Genaro Sanjinés e Indaburo",
-      "latitude": null,
-      "longitude": null,
-      "location_query": "Teatro Municipal Alberto Saavedra Pérez, Genaro Sanjinés e Indaburo, La Paz, Bolivia",
-      "is_free": false,
-      "price_from": 50.0,
-      "price_to": 50.0,
-      "currency": "None",
-      "price_text": "avedra Pérez Genaro Sanjinés e Indaburo Bs 50.00 Busca y compra tus entradas a los mejor",
-      "ticket_urls": [
-        "https://superticket.bo/100--Yara-en-Concierto--La-Paz-/"
-      ],
-      "ticket_outlets": [
-        "SuperTicket"
-      ],
-      "organizer": "SuperTicket.bo",
-      "audience": null,
-      "age_restriction": null,
-      "duration_minutes": null,
-      "showtimes": [],
-      "formats": [],
-      "occurrences": [],
-      "content_genre": null,
-      "director": null,
-      "cast": [],
-      "phones": [],
-      "status": "programado",
-      "relevance_score": 100,
-      "confidence": 0.99,
-      "filter_reasons": [
-        "fecha_futura",
-        "hora_explicita",
-        "categoria_concierto",
-        "sede_detectada",
-        "informacion_de_entradas",
-        "enlace_de_entradas",
-        "lenguaje_de_convocatoria",
-        "tiene_afiche",
-        "fuente_especializada"
-      ],
-      "is_official": true,
-      "image_urls": [
-        "https://superticket.bo/media/imagenes_eventos/home/2026/09/Shop5_Cuadrado_9y5emA0.jpg"
-      ],
-      "video_url": null,
-      "video_thumbnail_url": null,
-      "video_type": null,
-      "image_url": "https://superticket.bo/media/imagenes_eventos/home/2026/09/Shop5_Cuadrado_9y5emA0.jpg",
-      "has_image": true,
-      "videos": [],
-      "has_video": false,
-      "media": {
-        "images": [
-          "https://superticket.bo/media/imagenes_eventos/home/2026/09/Shop5_Cuadrado_9y5emA0.jpg"
-        ],
-        "main_image_url": "https://superticket.bo/media/imagenes_eventos/home/2026/09/Shop5_Cuadrado_9y5emA0.jpg",
-        "image_count": 1,
-        "videos": []
-      },
-      "sources": [
-        {
-          "id": "web_superticket",
-          "name": "SuperTicket",
-          "class": "ticketera",
-          "tier": 1,
-          "page_url": "https://superticket.bo/",
-          "post_url": "https://superticket.bo/100--Yara-en-Concierto--La-Paz-/",
-          "icon_url": null,
-          "published_at": "2026-12-19T19:00:00-04:00"
-        }
-      ],
-      "source_count": 1,
-      "all_urls": [
-        "https://superticket.bo/100--Yara-en-Concierto--La-Paz-/"
-      ],
-      "corroborated": false,
-      "verification": "una_fuente",
-      "merged_count": 1,
-      "event_id": "evt_bb5cf19806c196",
-      "first_seen_at": "2026-09-26T12:26:09-04:00",
-      "history": [
-        {
-          "at": "2026-09-26T12:26:09-04:00",
-          "reason": "primera_deteccion",
-          "status": "programado",
-          "lifecycle": "proximo",
-          "starts_at": "2026-12-19T19:00:00-04:00",
-          "price_from": 50.0,
-          "source_count": 1
-        }
-      ],
-      "changed_this_run": [],
-      "last_seen_at": "2026-10-06T18:43:24-04:00",
-      "last_confirmed_at": "2026-10-06T18:43:24-04:00",
-      "seen_this_run": false,
-      "history_count": 1,
-      "is_upcoming": false,
-      "category_label": "Conciertos",
-      "lifecycle_label": "Finalizados",
-      "quality_score": 78,
-      "is_featured": false,
-      "price_label": "Bs 50"
-    },
-    {
-      "id": "60f124e3519518b0",
-      "source_id": "web_superticket",
-      "source_name": "SuperTicket",
-      "source_url": "https://superticket.bo/",
-      "source_class": "ticketera",
-      "source_tier": 1,
-      "source_icon_url": null,
-      "url": "https://superticket.bo/Amaru-en-concierto--Despidiendo-el-Ano/",
-      "facebook_event_url": null,
-      "published_at": "2026-12-19T19:30:00-04:00",
-      "scraped_at": "2026-12-19T20:00:09-04:00",
-      "title": "Amaru en concierto: Despidiendo el Año",
-      "description": "Amaru en concierto: Despidiendo el Año\n2026-12-19T19:30:00-04:00\n2026-12-19\nCentro Cultural Torino\nSocabaya 457\nBs 0.00\nBusca y compra tus entradas a los mejores eventos de Amaru en concierto: Despidiendo el Año. Entradas a la venta en SuperTicket.bo desde el 19 Diciembre",
-      "original_text": "Amaru en concierto: Despidiendo el Año\n2026-12-19T19:30:00-04:00\n2026-12-19\nCentro Cultural Torino\nSocabaya 457\nBs 0.00\nBusca y compra tus entradas a los mejores eventos de Amaru en concierto: Despidiendo el Año. Entradas a la venta en SuperTicket.bo desde el 19 Diciembre",
-      "category": "concierto",
-      "subcategories": [],
-      "tags": [],
-      "artists": [
-        "Despidiendo el Año"
-      ],
-      "starts_at": "2026-12-19T19:30:00-04:00",
-      "ends_at": "2026-12-19T00:00:00-04:00",
-      "starts_at_ms": 1797723000000,
-      "ends_at_ms": 1797652800000,
-      "date_confidence": "exacta",
-      "date_source_text": "2026-12-19T19:30:00-04:00",
-      "all_day": false,
-      "multi_day": false,
-      "doors_time": null,
-      "display_date": "Sábado 19 de diciembre · 19:30",
-      "days_until": -3,
-      "lifecycle": "finalizado",
-      "department": "Bolivia",
-      "city": null,
-      "venue": "Centro Cultural Torino",
-      "address": "Socabaya 457",
-      "latitude": null,
-      "longitude": null,
-      "location_query": "Centro Cultural Torino, Socabaya 457, Bolivia, Bolivia",
-      "is_free": false,
-      "price_from": 0.0,
-      "price_to": 0.0,
-      "currency": "None",
-      "price_text": "6-12-19 Centro Cultural Torino Socabaya 457 Bs 0.00 Busca y compra tus entradas a los",
-      "ticket_urls": [
-        "https://superticket.bo/Amaru-en-concierto--Despidiendo-el-Ano/"
-      ],
-      "ticket_outlets": [
-        "SuperTicket"
-      ],
-      "organizer": "SuperTicket.bo",
-      "audience": null,
-      "age_restriction": null,
-      "duration_minutes": null,
-      "showtimes": [],
-      "formats": [],
-      "occurrences": [],
-      "content_genre": null,
-      "director": null,
-      "cast": [],
-      "phones": [],
-      "status": "programado",
-      "relevance_score": 100,
-      "confidence": 0.93,
-      "filter_reasons": [
-        "fecha_futura",
-        "hora_explicita",
-        "categoria_concierto",
-        "informacion_de_entradas",
-        "enlace_de_entradas",
-        "lenguaje_de_convocatoria",
-        "tiene_afiche",
-        "fuente_especializada"
-      ],
-      "is_official": true,
-      "image_urls": [
-        "https://superticket.bo/media/imagenes_eventos/home/2026/12/Shop5_Cuadrado_19.jpg"
-      ],
-      "video_url": null,
-      "video_thumbnail_url": null,
-      "video_type": null,
-      "image_url": "https://superticket.bo/media/imagenes_eventos/home/2026/12/Shop5_Cuadrado_19.jpg",
-      "has_image": true,
-      "videos": [],
-      "has_video": false,
-      "media": {
-        "images": [
-          "https://superticket.bo/media/imagenes_eventos/home/2026/12/Shop5_Cuadrado_19.jpg"
-        ],
-        "main_image_url": "https://superticket.bo/media/imagenes_eventos/home/2026/12/Shop5_Cuadrado_19.jpg",
-        "image_count": 1,
-        "videos": []
-      },
-      "sources": [
-        {
-          "id": "web_superticket",
-          "name": "SuperTicket",
-          "class": "ticketera",
-          "tier": 1,
-          "page_url": "https://superticket.bo/",
-          "post_url": "https://superticket.bo/Amaru-en-concierto--Despidiendo-el-Ano/",
-          "icon_url": null,
-          "published_at": "2026-12-19T19:30:00-04:00"
-        }
-      ],
-      "source_count": 1,
-      "all_urls": [
-        "https://superticket.bo/Amaru-en-concierto--Despidiendo-el-Ano/"
-      ],
-      "corroborated": false,
-      "verification": "una_fuente",
-      "merged_count": 1,
-      "event_id": "evt_a324911ca5c7ff",
-      "first_seen_at": "2026-12-19T01:14:52-04:00",
-      "history": [
-        {
-          "at": "2026-12-19T01:14:52-04:00",
-          "reason": "primera_deteccion",
-          "status": "programado",
-          "lifecycle": "hoy",
-          "starts_at": "2026-12-19T19:30:00-04:00",
-          "price_from": 0.0,
-          "source_count": 1
-        }
-      ],
-      "changed_this_run": [],
-      "last_seen_at": "2026-12-19T20:00:09-04:00",
-      "last_confirmed_at": "2026-12-19T20:00:09-04:00",
-      "seen_this_run": false,
-      "history_count": 1,
-      "is_upcoming": false,
-      "category_label": "Conciertos",
-      "lifecycle_label": "Finalizados",
-      "quality_score": 72,
-      "is_featured": false,
-      "price_label": "Bs 0"
-    },
-    {
       "id": "30b1c4c06eae4430",
       "source_id": "fb_museo_nacional_arte",
       "source_name": "Museo Nacional de Arte - MNA",
@@ -3852,7 +3145,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 19 de diciembre · 21:00",
-      "days_until": -3,
+      "days_until": -4,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
@@ -3995,7 +3288,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 19 de diciembre · 23:50",
-      "days_until": -3,
+      "days_until": -4,
       "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -4187,7 +3480,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 09:00",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
@@ -4433,7 +3726,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 09:00",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "El Alto",
@@ -4650,7 +3943,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 09:00",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -4871,7 +4164,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 10:00",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
@@ -5034,7 +4327,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 10:15",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "Chuquisaca",
       "city": "Sucre",
@@ -5219,7 +4512,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 15:30",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "Bolivia",
       "city": "La Paz",
@@ -5367,7 +4660,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 17:00",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
@@ -5536,7 +4829,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 17:00",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -5700,7 +4993,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 17:15",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -5891,7 +5184,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 17:15",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
@@ -6043,7 +5336,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 17:20",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -6251,7 +5544,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 17:45",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -6416,7 +5709,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 18:15",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "Cochabamba",
       "city": "Quillacollo",
@@ -6567,7 +5860,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 18:20",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "Tarija",
       "city": "Tarija",
@@ -6742,7 +6035,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 20 de diciembre · 18:45",
-      "days_until": -2,
+      "days_until": -3,
       "lifecycle": "finalizado",
       "department": "Bolivia",
       "city": "Santa Cruz de la Sierra",
@@ -6877,7 +6170,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Lunes 21 de diciembre · 09:00",
-      "days_until": -1,
+      "days_until": -2,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
@@ -7123,7 +6416,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Lunes 21 de diciembre · 09:00",
-      "days_until": -1,
+      "days_until": -2,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "El Alto",
@@ -7340,7 +6633,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Lunes 21 de diciembre · 09:00",
-      "days_until": -1,
+      "days_until": -2,
       "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -7561,7 +6854,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Lunes 21 de diciembre · 10:00",
-      "days_until": -1,
+      "days_until": -2,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
@@ -7724,7 +7017,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Lunes 21 de diciembre · 11:00",
-      "days_until": -1,
+      "days_until": -2,
       "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -7950,7 +7243,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Lunes 21 de diciembre · 11:15",
-      "days_until": -1,
+      "days_until": -2,
       "lifecycle": "finalizado",
       "department": "Cochabamba",
       "city": "Quillacollo",
@@ -8122,7 +7415,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Lunes 21 de diciembre · 11:30",
-      "days_until": -1,
+      "days_until": -2,
       "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -8315,7 +7608,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Lunes 21 de diciembre · 17:00",
-      "days_until": -1,
+      "days_until": -2,
       "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
@@ -8494,7 +7787,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Lunes 21 de diciembre · 17:20",
-      "days_until": -1,
+      "days_until": -2,
       "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -8698,7 +7991,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Lunes 21 de diciembre · 17:45",
-      "days_until": -1,
+      "days_until": -2,
       "lifecycle": "finalizado",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -8866,7 +8159,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Lunes 21 de diciembre · 18:30",
-      "days_until": -1,
+      "days_until": -2,
       "lifecycle": "finalizado",
       "department": "Tarija",
       "city": "Tarija",
@@ -9041,7 +8334,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Lunes 21 de diciembre · 18:45",
-      "days_until": -1,
+      "days_until": -2,
       "lifecycle": "finalizado",
       "department": "Bolivia",
       "city": "Santa Cruz de la Sierra",
@@ -9176,8 +8469,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 09:00",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
       "venue": "Multicine",
@@ -9374,11 +8667,11 @@
       "last_confirmed_at": "2026-12-22T12:55:47-04:00",
       "seen_this_run": false,
       "history_count": 1,
-      "is_upcoming": true,
+      "is_upcoming": false,
       "category_label": "Cine",
-      "lifecycle_label": "Hoy",
+      "lifecycle_label": "Finalizados",
       "quality_score": 68,
-      "is_featured": true,
+      "is_featured": false,
       "price_label": null
     },
     {
@@ -9410,8 +8703,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 09:00",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "El Alto",
       "venue": "Multicine",
@@ -9591,11 +8884,11 @@
       "last_confirmed_at": "2026-12-22T12:55:47-04:00",
       "seen_this_run": false,
       "history_count": 1,
-      "is_upcoming": true,
+      "is_upcoming": false,
       "category_label": "Cine",
-      "lifecycle_label": "Hoy",
+      "lifecycle_label": "Finalizados",
       "quality_score": 68,
-      "is_featured": true,
+      "is_featured": false,
       "price_label": null
     },
     {
@@ -9627,8 +8920,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 09:00",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
       "venue": "Multicine",
@@ -9810,11 +9103,11 @@
       "last_confirmed_at": "2026-12-22T12:55:47-04:00",
       "seen_this_run": false,
       "history_count": 1,
-      "is_upcoming": true,
+      "is_upcoming": false,
       "category_label": "Cine",
-      "lifecycle_label": "Hoy",
+      "lifecycle_label": "Finalizados",
       "quality_score": 68,
-      "is_featured": true,
+      "is_featured": false,
       "price_label": null
     },
     {
@@ -9846,8 +9139,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 10:00",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
       "venue": "Cine Center (MegaCenter) - Cine Center",
@@ -10024,11 +9317,11 @@
       "last_confirmed_at": "2026-12-22T12:55:47-04:00",
       "seen_this_run": false,
       "history_count": 1,
-      "is_upcoming": true,
+      "is_upcoming": false,
       "category_label": "Cine",
-      "lifecycle_label": "Hoy",
+      "lifecycle_label": "Finalizados",
       "quality_score": 68,
-      "is_featured": true,
+      "is_featured": false,
       "price_label": null
     },
     {
@@ -10062,8 +9355,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 10:00",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
       "venue": "Monje Campero",
@@ -10177,11 +9470,11 @@
       "last_confirmed_at": "2026-12-22T12:55:47-04:00",
       "seen_this_run": false,
       "history_count": 1,
-      "is_upcoming": true,
+      "is_upcoming": false,
       "category_label": "Cine",
-      "lifecycle_label": "Hoy",
+      "lifecycle_label": "Finalizados",
       "quality_score": 68,
-      "is_featured": true,
+      "is_featured": false,
       "price_label": null
     },
     {
@@ -10213,8 +9506,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 10:40",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
       "venue": "Cinemark - Ventura - Cinemark",
@@ -10409,11 +9702,11 @@
       "last_confirmed_at": "2026-12-22T12:55:47-04:00",
       "seen_this_run": false,
       "history_count": 1,
-      "is_upcoming": true,
+      "is_upcoming": false,
       "category_label": "Cine",
-      "lifecycle_label": "Hoy",
+      "lifecycle_label": "Finalizados",
       "quality_score": 68,
-      "is_featured": true,
+      "is_featured": false,
       "price_label": null
     },
     {
@@ -10445,8 +9738,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 10:45",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "Cochabamba",
       "city": "Cochabamba",
       "venue": "Cine Center",
@@ -10605,11 +9898,11 @@
       "last_confirmed_at": "2026-12-22T12:55:47-04:00",
       "seen_this_run": false,
       "history_count": 1,
-      "is_upcoming": true,
+      "is_upcoming": false,
       "category_label": "Cine",
-      "lifecycle_label": "Hoy",
+      "lifecycle_label": "Finalizados",
       "quality_score": 68,
-      "is_featured": true,
+      "is_featured": false,
       "price_label": null
     },
     {
@@ -10641,8 +9934,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 11:00",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "La Paz",
       "city": "La Paz",
       "venue": "Plaza 21 Mall - Multicine",
@@ -10774,11 +10067,11 @@
       "last_confirmed_at": "2026-12-22T12:55:47-04:00",
       "seen_this_run": false,
       "history_count": 1,
-      "is_upcoming": true,
+      "is_upcoming": false,
       "category_label": "Cine",
-      "lifecycle_label": "Hoy",
+      "lifecycle_label": "Finalizados",
       "quality_score": 68,
-      "is_featured": true,
+      "is_featured": false,
       "price_label": null
     },
     {
@@ -10810,8 +10103,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 11:00",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
       "venue": "Trompillo - Cine Center",
@@ -11000,11 +10293,11 @@
       "last_confirmed_at": "2026-12-22T12:55:47-04:00",
       "seen_this_run": false,
       "history_count": 1,
-      "is_upcoming": true,
+      "is_upcoming": false,
       "category_label": "Cine",
-      "lifecycle_label": "Hoy",
+      "lifecycle_label": "Finalizados",
       "quality_score": 68,
-      "is_featured": true,
+      "is_featured": false,
       "price_label": null
     },
     {
@@ -11036,8 +10329,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 11:15",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "Cochabamba",
       "city": "Quillacollo",
       "venue": "Cine Center",
@@ -11170,11 +10463,11 @@
       "last_confirmed_at": "2026-12-22T12:55:47-04:00",
       "seen_this_run": false,
       "history_count": 1,
-      "is_upcoming": true,
+      "is_upcoming": false,
       "category_label": "Cine",
-      "lifecycle_label": "Hoy",
+      "lifecycle_label": "Finalizados",
       "quality_score": 68,
-      "is_featured": true,
+      "is_featured": false,
       "price_label": null
     },
     {
@@ -11208,8 +10501,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 11:30",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
       "venue": "Brasil - Cine Center",
@@ -11365,11 +10658,11 @@
       "last_confirmed_at": "2026-12-22T12:55:47-04:00",
       "seen_this_run": false,
       "history_count": 1,
-      "is_upcoming": true,
+      "is_upcoming": false,
       "category_label": "Cine",
-      "lifecycle_label": "Hoy",
+      "lifecycle_label": "Finalizados",
       "quality_score": 68,
-      "is_featured": true,
+      "is_featured": false,
       "price_label": null
     },
     {
@@ -11401,8 +10694,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 11:30",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "Tarija",
       "city": "Tarija",
       "venue": "Cine Center",
@@ -11578,11 +10871,11 @@
       "last_confirmed_at": "2026-12-22T12:55:47-04:00",
       "seen_this_run": false,
       "history_count": 1,
-      "is_upcoming": true,
+      "is_upcoming": false,
       "category_label": "Cine",
-      "lifecycle_label": "Hoy",
+      "lifecycle_label": "Finalizados",
       "quality_score": 68,
-      "is_featured": true,
+      "is_featured": false,
       "price_label": null
     },
     {
@@ -11614,8 +10907,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 14:02",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
       "venue": null,
@@ -11704,11 +10997,11 @@
       "changed_this_run": [],
       "last_seen_at": "2026-12-22T19:11:38-04:00",
       "last_confirmed_at": "2026-12-22T19:11:38-04:00",
-      "seen_this_run": true,
+      "seen_this_run": false,
       "history_count": 1,
-      "is_upcoming": true,
+      "is_upcoming": false,
       "category_label": "Otros",
-      "lifecycle_label": "Hoy",
+      "lifecycle_label": "Finalizados",
       "quality_score": 51,
       "is_featured": false,
       "price_label": null
@@ -11760,8 +11053,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 17:00",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
       "venue": "Coliseo Don Bosco",
@@ -11859,11 +11152,11 @@
       "last_confirmed_at": "2026-12-22T02:48:19-04:00",
       "seen_this_run": false,
       "history_count": 1,
-      "is_upcoming": true,
+      "is_upcoming": false,
       "category_label": "Exposiciones",
-      "lifecycle_label": "Hoy",
+      "lifecycle_label": "Finalizados",
       "quality_score": 73,
-      "is_featured": true,
+      "is_featured": false,
       "price_label": "Entrada libre"
     },
     {
@@ -11895,8 +11188,8 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 22 de diciembre · 18:45",
-      "days_until": 0,
-      "lifecycle": "hoy",
+      "days_until": -1,
+      "lifecycle": "finalizado",
       "department": "Bolivia",
       "city": "Santa Cruz de la Sierra",
       "venue": "Av. Alemana entre 4to y 5to Anillo",
@@ -11992,6 +11285,141 @@
       "changed_this_run": [],
       "last_seen_at": "2026-12-22T19:11:38-04:00",
       "last_confirmed_at": "2026-12-22T19:11:38-04:00",
+      "seen_this_run": false,
+      "history_count": 1,
+      "is_upcoming": false,
+      "category_label": "Otros",
+      "lifecycle_label": "Finalizados",
+      "quality_score": 78,
+      "is_featured": false,
+      "price_label": "Bs 48"
+    },
+    {
+      "id": "5ef25424c3ba7515",
+      "source_id": "web_superticket",
+      "source_name": "SuperTicket",
+      "source_url": "https://superticket.bo/",
+      "source_class": "ticketera",
+      "source_tier": 1,
+      "source_icon_url": null,
+      "url": "https://superticket.bo/Circus-Circus-show-Freestyle-Motociclistas--Santa-Cruz-/",
+      "facebook_event_url": null,
+      "published_at": "2026-12-23T18:45:00-04:00",
+      "scraped_at": "2026-12-23T02:04:13-04:00",
+      "title": "Circus Circus show Freestyle Motociclistas (Santa Cruz)",
+      "description": "Circus Circus show Freestyle Motociclistas (Santa Cruz)\n2026-12-23T18:45:00-04:00\n2026-12-23\nAv. Alemana entre 4to y 5to Anillo\nBs 48.00\nBusca y compra tus entradas a los mejores eventos de Circus Circus show Freestyle Motociclistas (Santa Cruz). Entradas a la venta en SuperTicket.bo desde el 23 Diciembre",
+      "original_text": "Circus Circus show Freestyle Motociclistas (Santa Cruz)\n2026-12-23T18:45:00-04:00\n2026-12-23\nAv. Alemana entre 4to y 5to Anillo\nBs 48.00\nBusca y compra tus entradas a los mejores eventos de Circus Circus show Freestyle Motociclistas (Santa Cruz). Entradas a la venta en SuperTicket.bo desde el 23 Diciembre",
+      "category": "otro",
+      "subcategories": [],
+      "tags": [],
+      "artists": [],
+      "starts_at": "2026-12-23T18:45:00-04:00",
+      "ends_at": "2026-12-23T00:00:00-04:00",
+      "starts_at_ms": 1798065900000,
+      "ends_at_ms": 1797998400000,
+      "date_confidence": "exacta",
+      "date_source_text": "2026-12-23T18:45:00-04:00",
+      "all_day": false,
+      "multi_day": false,
+      "doors_time": null,
+      "display_date": "Miércoles 23 de diciembre · 18:45",
+      "days_until": 0,
+      "lifecycle": "hoy",
+      "department": "Bolivia",
+      "city": "Santa Cruz de la Sierra",
+      "venue": "Av. Alemana entre 4to y 5to Anillo",
+      "address": "Av. Alemana entre 4to y 5to Anillo",
+      "latitude": null,
+      "longitude": null,
+      "location_query": "Av. Alemana entre 4to y 5to Anillo, Santa Cruz de la Sierra, Bolivia, Bolivia",
+      "is_free": false,
+      "price_from": 48.0,
+      "price_to": 48.0,
+      "currency": "BOB",
+      "price_text": "2-23 Av. Alemana entre 4to y 5to Anillo Bs 48.00 Busca y compra tus entradas a los mejor",
+      "ticket_urls": [
+        "https://superticket.bo/Circus-Circus-show-Freestyle-Motociclistas--Santa-Cruz-/"
+      ],
+      "ticket_outlets": [
+        "SuperTicket"
+      ],
+      "organizer": "SuperTicket.bo",
+      "audience": null,
+      "age_restriction": null,
+      "duration_minutes": null,
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "director": null,
+      "cast": [],
+      "phones": [],
+      "status": "programado",
+      "relevance_score": 92,
+      "confidence": 0.93,
+      "filter_reasons": [
+        "fecha_futura",
+        "hora_explicita",
+        "informacion_de_entradas",
+        "enlace_de_entradas",
+        "lenguaje_de_convocatoria",
+        "tiene_afiche",
+        "fuente_especializada"
+      ],
+      "is_official": true,
+      "image_urls": [
+        "https://superticket.bo/media/imagenes_eventos/home/2026/11/Shop5_Cuadrado_3_Vb1HYnS.jpg"
+      ],
+      "video_url": null,
+      "video_thumbnail_url": null,
+      "video_type": null,
+      "image_url": "https://superticket.bo/media/imagenes_eventos/home/2026/11/Shop5_Cuadrado_3_Vb1HYnS.jpg",
+      "has_image": true,
+      "videos": [],
+      "has_video": false,
+      "media": {
+        "images": [
+          "https://superticket.bo/media/imagenes_eventos/home/2026/11/Shop5_Cuadrado_3_Vb1HYnS.jpg"
+        ],
+        "main_image_url": "https://superticket.bo/media/imagenes_eventos/home/2026/11/Shop5_Cuadrado_3_Vb1HYnS.jpg",
+        "image_count": 1,
+        "videos": []
+      },
+      "sources": [
+        {
+          "id": "web_superticket",
+          "name": "SuperTicket",
+          "class": "ticketera",
+          "tier": 1,
+          "page_url": "https://superticket.bo/",
+          "post_url": "https://superticket.bo/Circus-Circus-show-Freestyle-Motociclistas--Santa-Cruz-/",
+          "icon_url": null,
+          "published_at": "2026-12-23T18:45:00-04:00"
+        }
+      ],
+      "source_count": 1,
+      "all_urls": [
+        "https://superticket.bo/Circus-Circus-show-Freestyle-Motociclistas--Santa-Cruz-/"
+      ],
+      "corroborated": false,
+      "verification": "una_fuente",
+      "merged_count": 1,
+      "event_id": "evt_9cecf2fb8b2158",
+      "first_seen_at": "2026-12-23T02:04:13-04:00",
+      "history": [
+        {
+          "at": "2026-12-23T02:04:13-04:00",
+          "reason": "primera_deteccion",
+          "status": "programado",
+          "lifecycle": "hoy",
+          "starts_at": "2026-12-23T18:45:00-04:00",
+          "price_from": 48.0,
+          "source_count": 1
+        }
+      ],
+      "changed_this_run": [],
+      "last_seen_at": "2026-12-23T02:04:13-04:00",
+      "last_confirmed_at": "2026-12-23T02:04:13-04:00",
       "seen_this_run": true,
       "history_count": 1,
       "is_upcoming": true,
@@ -12030,7 +11458,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Viernes 25 de diciembre · 13:20",
-      "days_until": 3,
+      "days_until": 2,
       "lifecycle": "proximo",
       "department": "Santa Cruz",
       "city": "La Guardia",
@@ -12134,7 +11562,7 @@
       "changed_this_run": [],
       "last_seen_at": "2026-12-22T19:11:38-04:00",
       "last_confirmed_at": "2026-12-22T19:11:38-04:00",
-      "seen_this_run": true,
+      "seen_this_run": false,
       "history_count": 1,
       "is_upcoming": true,
       "category_label": "Otros",
@@ -12172,7 +11600,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Viernes 25 de diciembre · 13:20",
-      "days_until": 3,
+      "days_until": 2,
       "lifecycle": "proximo",
       "department": "Chuquisaca",
       "city": "Sucre",
@@ -12331,7 +11759,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Jueves 31 de diciembre · 20:00",
-      "days_until": 9,
+      "days_until": 8,
       "lifecycle": "proximo",
       "department": "La Paz",
       "city": "El Alto",
@@ -12498,7 +11926,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Jueves 31 de diciembre · 20:00",
-      "days_until": 9,
+      "days_until": 8,
       "lifecycle": "proximo",
       "department": "La Paz",
       "city": "La Paz",
@@ -12661,7 +12089,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Jueves 31 de diciembre · 20:00",
-      "days_until": 9,
+      "days_until": 8,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -12800,7 +12228,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Viernes 1 de enero · 13:16",
-      "days_until": 10,
+      "days_until": 9,
       "lifecycle": "proximo",
       "department": "La Paz",
       "city": "La Paz",
@@ -12959,7 +12387,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Viernes 1 de enero · 13:16",
-      "days_until": 10,
+      "days_until": 9,
       "lifecycle": "proximo",
       "department": "La Paz",
       "city": "La Paz",
@@ -13116,7 +12544,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Viernes 1 de enero · 18:10",
-      "days_until": 10,
+      "days_until": 9,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -13273,7 +12701,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Lunes 4 de enero · 20:00",
-      "days_until": 13,
+      "days_until": 12,
       "lifecycle": "proximo",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -13437,7 +12865,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 26 de enero al 4 de febrero · 19:30",
-      "days_until": 35,
+      "days_until": 34,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -13574,7 +13002,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Viernes 26 de febrero",
-      "days_until": 66,
+      "days_until": 65,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -13729,7 +13157,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Viernes 26 de febrero · 18:10",
-      "days_until": 66,
+      "days_until": 65,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -13891,7 +13319,7 @@
       "url": "https://www.fexpocruz.com.bo/ferias",
       "facebook_event_url": null,
       "published_at": null,
-      "scraped_at": "2026-12-22T19:11:38-04:00",
+      "scraped_at": "2026-12-23T02:04:13-04:00",
       "title": "Nuestras Ferias | Fexpocruz",
       "description": "EN Conocé Nuestras Ferias No items found. Expoauto 3 al 7 de Marzo de 2027 Conocé más Ficad 17 al 21 de Marzo de 2027 Conocé más Expoforest 17 al 21 de Marzo de 2027 Agropecruz 7 al 11 de Abril de 2027 Conocé más Expoleche 7 al 11 de Abril de 2027 ExpoPet 7 al 11 de Abril de 2027 Expoagro 6 al 8 de Mayo de 2027 Conocé más Specialty Coffee Expo 1 al 4 de Julio de 2027 Conocé más Exporunning 15 al 17 de Julio de 2027 Expocruz 2027 17 al 26 de septiembre de 2027 Conocé más Ferias Asociadas Expo Bebé & Kids Mayo de 2027 Finergy Mayo de 2027 Expologistica Junio de 2027 42K 19 de Julio de 2026 Outlet de Viajes 31 de julio al 2 de agosto de 2026 Expo Bebé & Kids (Oct) 3 y 4 de Octubre Seminario Alimenta 22 y 23 de Octubre Street Project Noviembre de 2026 Expográfica 13 al 15 de Noviembre de 2026 Bolivia Textil 13 al 15 de Noviembre de 2026 Festival de Vinos y Quesos 20 y 21 de Noviembre Feria del Libro 2 al 13 de junio de 2027 Feria Minera 7 al 9 de Julio de 2027 ExpoTeleinfo 1 al 3 de septiembre de 2027 NOTA: Las fechas de las ferias están sujetas a modificaciones sin previo aviso. FEXPOCRUZ no forma parte de la relación de consumo que surja entre el visitante y expositor de la feria, al no ser dueño ni responsable de los productos y/o servicios ofertados, deslindándose de cualquier negociación que éstos mantengan. Nuestras Ferias Agropecruz Expoagro Expoauto Expocruz 2027 Ficad Specialty Coffee Expo Todas las ferias Institucional Sobre Nosotros Centro de Convenciones Santa Cruz de la Sierra Preguntas Frecuentes Oportunidades de Trabajo Contacto Avenida Roca y Coronado, Santa Cruz de la Sierra +591 75385666 info@fexpocruz.com.bo Seguínos © 2026 Feria Exposición de Santa Cruz de la Sierra",
       "original_text": "EN Conocé Nuestras Ferias No items found. Expoauto 3 al 7 de Marzo de 2027 Conocé más Ficad 17 al 21 de Marzo de 2027 Conocé más Expoforest 17 al 21 de Marzo de 2027 Agropecruz 7 al 11 de Abril de 2027 Conocé más Expoleche 7 al 11 de Abril de 2027 ExpoPet 7 al 11 de Abril de 2027 Expoagro 6 al 8 de Mayo de 2027 Conocé más Specialty Coffee Expo 1 al 4 de Julio de 2027 Conocé más Exporunning 15 al 17 de Julio de 2027 Expocruz 2027 17 al 26 de septiembre de 2027 Conocé más Ferias Asociadas Expo Bebé & Kids Mayo de 2027 Finergy Mayo de 2027 Expologistica Junio de 2027 42K 19 de Julio de 2026 Outlet de Viajes 31 de julio al 2 de agosto de 2026 Expo Bebé & Kids (Oct) 3 y 4 de Octubre Seminario Alimenta 22 y 23 de Octubre Street Project Noviembre de 2026 Expográfica 13 al 15 de Noviembre de 2026 Bolivia Textil 13 al 15 de Noviembre de 2026 Festival de Vinos y Quesos 20 y 21 de Noviembre Feria del Libro 2 al 13 de junio de 2027 Feria Minera 7 al 9 de Julio de 2027 ExpoTeleinfo 1 al 3 de septiembre de 2027 NOTA: Las fechas de las ferias están sujetas a modificaciones sin previo aviso. FEXPOCRUZ no forma parte de la relación de consumo que surja entre el visitante y expositor de la feria, al no ser dueño ni responsable de los productos y/o servicios ofertados, deslindándose de cualquier negociación que éstos mantengan. Nuestras Ferias Agropecruz Expoagro Expoauto Expocruz 2027 Ficad Specialty Coffee Expo Todas las ferias Institucional Sobre Nosotros Centro de Convenciones Santa Cruz de la Sierra Preguntas Frecuentes Oportunidades de Trabajo Contacto Avenida Roca y Coronado, Santa Cruz de la Sierra +591 75385666 info@fexpocruz.com.bo Seguínos © 2026 Feria Exposición de Santa Cruz de la Sierra",
@@ -13914,7 +13342,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 3 al 7 de marzo",
-      "days_until": 71,
+      "days_until": 70,
       "lifecycle": "proximo",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -14000,8 +13428,8 @@
         }
       ],
       "changed_this_run": [],
-      "last_seen_at": "2026-12-22T19:11:38-04:00",
-      "last_confirmed_at": "2026-12-22T19:11:38-04:00",
+      "last_seen_at": "2026-12-23T02:04:13-04:00",
+      "last_confirmed_at": "2026-12-23T02:04:13-04:00",
       "seen_this_run": true,
       "history_count": 1,
       "is_upcoming": true,
@@ -14042,7 +13470,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 5 de marzo al 2 de mayo · 23:30",
-      "days_until": 73,
+      "days_until": 72,
       "lifecycle": "proximo",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -14186,7 +13614,7 @@
       "url": "https://www.fexpocruz.com.bo/feria/ficad",
       "facebook_event_url": null,
       "published_at": null,
-      "scraped_at": "2026-12-22T19:11:38-04:00",
+      "scraped_at": "2026-12-23T02:04:13-04:00",
       "title": "EN Feria de la Construcción, Arquitectura y Diseño Sobre Ficad Del 17 al 21 de marzo de 2027 De 17:00 a 23:00…",
       "description": "EN Feria de la Construcción, Arquitectura y Diseño Sobre Ficad 🗓 Del 17 al 21 de marzo de 2027 ⏰ De 17:00 a 23:00 📍 FEXPOCRUZ ‍ Ficad reúne en un solo lugar a empresas constructoras, de arquitectura, diseño y mucho más. Este es el espacio para personas que desean construir y remodelar su hogar y para profesionales del rubro que buscan innovadores productos y servicios de primer nivel. En el marco de este evento se llevan a cabo seminarios, foros y simposios referentes al sector. Todos los visitantes de esta feria pueden participar de estas actividades y aprovechar los grandes descuentos. Principales Atracciones Novedades y Tendencias Conéctate con líderes del sector y explora nuevas oportunidades de negocio. Encuentro de Negocios Conéctate con líderes del sector y explora nuevas oportunidades de negocio. Talleres y capacitaciones Mejora tus habilidades con talleres y sesiones educativas clave. Promociones y Descuentos Aprovecha promociones exclusivas y ofertas especiales durante la feria. dESCUBRÍ LAS Categorías Decoración y Paisajismo Inspírate con ideas innovadoras para decorar y transformar espacios interiores y exteriores. Equipamiento para el Hogar Todo lo que necesitás para modernizar y equipar tu hogar con lo último en tecnología y confort. Diseño de Interiores Transformá cualquier espacio con soluciones creativas de diseño interior. Acabados Arquitectónicos Detalles que realzan la estética y la calidad de cualquier proyecto arquitectónico. Sistemas de Iluminación Iluminá tus proyectos con sistemas que combinan eficiencia y estilo. Revestimientos Soluciones en revestimientos que combinan estilo, durabilidad y funcionalidad. Automatización Controlá tu hogar con sistemas de automatización que simplifican tu vida diaria. Materiales e Insumos Materiales de construcción de alta calidad para proyectos duraderos y eficientes. Reviví lo mejor de Expocruz 2025 Una feria para todos, donde la magia, la pasión y los negocios se vivieron en cada calle y pabellón. Ver más Ver resumen Más InformaciÓN 01 Mapas y Recorridos 04 Contacto Fexpocruz 05 Preguntas Frecuentes Nuestras Ferias Agropecruz Expoagro Expoauto Expocruz 2027 Ficad Specialty Coffee Expo Todas las ferias Institucional Sobre Nosotros Centro de Convenciones Santa Cruz de la Sierra Preguntas Frecuentes Oportunidades de Trabajo Contacto Avenida Roca y Coronado, Santa Cruz de la Sierra +591 75385666 info@fexpocruz.com.bo Seguínos © 2026 Feria Exposición de Santa Cruz de la Sierra",
       "original_text": "EN Feria de la Construcción, Arquitectura y Diseño Sobre Ficad 🗓 Del 17 al 21 de marzo de 2027 ⏰ De 17:00 a 23:00 📍 FEXPOCRUZ ‍ Ficad reúne en un solo lugar a empresas constructoras, de arquitectura, diseño y mucho más. Este es el espacio para personas que desean construir y remodelar su hogar y para profesionales del rubro que buscan innovadores productos y servicios de primer nivel. En el marco de este evento se llevan a cabo seminarios, foros y simposios referentes al sector. Todos los visitantes de esta feria pueden participar de estas actividades y aprovechar los grandes descuentos. Principales Atracciones Novedades y Tendencias Conéctate con líderes del sector y explora nuevas oportunidades de negocio. Encuentro de Negocios Conéctate con líderes del sector y explora nuevas oportunidades de negocio. Talleres y capacitaciones Mejora tus habilidades con talleres y sesiones educativas clave. Promociones y Descuentos Aprovecha promociones exclusivas y ofertas especiales durante la feria. dESCUBRÍ LAS Categorías Decoración y Paisajismo Inspírate con ideas innovadoras para decorar y transformar espacios interiores y exteriores. Equipamiento para el Hogar Todo lo que necesitás para modernizar y equipar tu hogar con lo último en tecnología y confort. Diseño de Interiores Transformá cualquier espacio con soluciones creativas de diseño interior. Acabados Arquitectónicos Detalles que realzan la estética y la calidad de cualquier proyecto arquitectónico. Sistemas de Iluminación Iluminá tus proyectos con sistemas que combinan eficiencia y estilo. Revestimientos Soluciones en revestimientos que combinan estilo, durabilidad y funcionalidad. Automatización Controlá tu hogar con sistemas de automatización que simplifican tu vida diaria. Materiales e Insumos Materiales de construcción de alta calidad para proyectos duraderos y eficientes. Reviví lo mejor de Expocruz 2025 Una feria para todos, donde la magia, la pasión y los negocios se vivieron en cada calle y pabellón. Ver más Ver resumen Más InformaciÓN 01 Mapas y Recorridos 04 Contacto Fexpocruz 05 Preguntas Frecuentes Nuestras Ferias Agropecruz Expoagro Expoauto Expocruz 2027 Ficad Specialty Coffee Expo Todas las ferias Institucional Sobre Nosotros Centro de Convenciones Santa Cruz de la Sierra Preguntas Frecuentes Oportunidades de Trabajo Contacto Avenida Roca y Coronado, Santa Cruz de la Sierra +591 75385666 info@fexpocruz.com.bo Seguínos © 2026 Feria Exposición de Santa Cruz de la Sierra",
@@ -14208,7 +13636,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 17 al 21 de marzo · 17:00",
-      "days_until": 85,
+      "days_until": 84,
       "lifecycle": "proximo",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -14295,8 +13723,8 @@
         }
       ],
       "changed_this_run": [],
-      "last_seen_at": "2026-12-22T19:11:38-04:00",
-      "last_confirmed_at": "2026-12-22T19:11:38-04:00",
+      "last_seen_at": "2026-12-23T02:04:13-04:00",
+      "last_confirmed_at": "2026-12-23T02:04:13-04:00",
       "seen_this_run": true,
       "history_count": 1,
       "is_upcoming": true,
@@ -14317,7 +13745,7 @@
       "url": "https://www.fexpocruz.com.bo/feria/agropecruz",
       "facebook_event_url": null,
       "published_at": null,
-      "scraped_at": "2026-12-22T19:11:38-04:00",
+      "scraped_at": "2026-12-23T02:04:13-04:00",
       "title": "EN Feria Agropecuaria Internacional de Santa Cruz Sobre Agropecruz 7 al 11 de Abril de 2027 De 17:00 a 23:00.…",
       "description": "EN Feria Agropecuaria Internacional de Santa Cruz Sobre Agropecruz 🗓️ 7 al 11 de Abril de 2027 ⏰ De 17:00 a 23:00. 📍FEXPOCRUZ. Agropecruz es un espacio de intercambio donde referentes del sector agropecuario exhiben ganadería de élite y diferentes proveedores de insumos resaltan las cualidades de sus productos. Los principales productores de proteína animal del país esperan esta actividad ferial para exponer sus técnicas de constante mejoramiento genético a través de juzgamientos, remates, seminarios y concursos. Todo el sector agropecuario concentra su planificación en este espacio. ‍ INSCRIPCIÓN DE ANIMALES Confirmá la presencia de tus ejemplares en la feria pecuaria más completa del país. Descargá los formularios de inscripción y el reglamento de participación aqui Principales Atracciones Juzgamiento de Razas Participa en remates de ganado de alto valor genético y aprovecha oportunidades para adquirir ejemplares excepcionales. Remates de Ganado Participa en remates de ganado de alto valor genético y aprovecha oportunidades para adquirir ejemplares excepcionales. Expoleche & Expopet Visita Expoleche y Expopet para descubrir lo último en productos lácteos y cuidado de mascotas Exhibición de Animales Observa una amplia variedad de animales en nuestra exhibición y conoce sus características destacadas. dESCUBRÍ LAS Categorías Vehículos y Herramientas Encontrá vehículos y herramientas esenciales para optimizar tus operaciones agrícolas y ganaderas. Carnes y Lácteos Disfrutá de la calidad en carnes y lácteos que reflejan los mejores estándares del sector. Productos Orgânicos Conocé productos orgánicos que fomentan prácticas agrícolas sostenibles y saludables. Piscicultura Descubrí soluciones innovadoras para la cría y manejo eficiente de especies acuáticas. Talabatería Encontrá la mejor talabatería para el cuidado y rendimiento de tu ganado. Tecnología para la Agricultura Descubrí tecnologías avanzadas diseñadas para optimizar y modernizar tu producción agrícola. Semillas Explorá semillas de alta calidad para mejorar el rendimiento y la productividad de tus cultivos. Productos Veterinarios Accedé a una gama completa de productos veterinarios para la salud y el bienestar de tus animales. Reviví lo mejor de Expocruz 2025 Una feria para todos, donde la magia, la pasión y los negocios se vivieron en cada calle y pabellón. Ver más Ver resumen Más InformaciÓN 01 Mapas y Recorridos 04 Contacto Fexpocruz 05 Preguntas Frecuentes Nuestras Ferias Agropecruz Expoagro Exp",
       "original_text": "EN Feria Agropecuaria Internacional de Santa Cruz Sobre Agropecruz 🗓️ 7 al 11 de Abril de 2027 ⏰ De 17:00 a 23:00. 📍FEXPOCRUZ. Agropecruz es un espacio de intercambio donde referentes del sector agropecuario exhiben ganadería de élite y diferentes proveedores de insumos resaltan las cualidades de sus productos. Los principales productores de proteína animal del país esperan esta actividad ferial para exponer sus técnicas de constante mejoramiento genético a través de juzgamientos, remates, seminarios y concursos. Todo el sector agropecuario concentra su planificación en este espacio. ‍ INSCRIPCIÓN DE ANIMALES Confirmá la presencia de tus ejemplares en la feria pecuaria más completa del país. Descargá los formularios de inscripción y el reglamento de participación aqui Principales Atracciones Juzgamiento de Razas Participa en remates de ganado de alto valor genético y aprovecha oportunidades para adquirir ejemplares excepcionales. Remates de Ganado Participa en remates de ganado de alto valor genético y aprovecha oportunidades para adquirir ejemplares excepcionales. Expoleche & Expopet Visita Expoleche y Expopet para descubrir lo último en productos lácteos y cuidado de mascotas Exhibición de Animales Observa una amplia variedad de animales en nuestra exhibición y conoce sus características destacadas. dESCUBRÍ LAS Categorías Vehículos y Herramientas Encontrá vehículos y herramientas esenciales para optimizar tus operaciones agrícolas y ganaderas. Carnes y Lácteos Disfrutá de la calidad en carnes y lácteos que reflejan los mejores estándares del sector. Productos Orgânicos Conocé productos orgánicos que fomentan prácticas agrícolas sostenibles y saludables. Piscicultura Descubrí soluciones innovadoras para la cría y manejo eficiente de especies acuáticas. Talabatería Encontrá la mejor talabatería para el cuidado y rendimiento de tu ganado. Tecnología para la Agricultura Descubrí tecnologías avanzadas diseñadas para optimizar y modernizar tu producción agrícola. Semillas Explorá semillas de alta calidad para mejorar el rendimiento y la productividad de tus cultivos. Productos Veterinarios Accedé a una gama completa de productos veterinarios para la salud y el bienestar de tus animales. Reviví lo mejor de Expocruz 2025 Una feria para todos, donde la magia, la pasión y los negocios se vivieron en cada calle y pabellón. Ver más Ver resumen Más InformaciÓN 01 Mapas y Recorridos 04 Contacto Fexpocruz 05 Preguntas Frecuentes Nuestras Ferias Agropecruz Expoagro Expoauto Expocruz 2027 Ficad Specialty Coffee Expo Todas las ferias Institucional Sobre Nosotros Centro de Convenciones Santa Cruz de la Sierra Preguntas Frecuentes Oportunidades de Trabajo Contacto Avenida Roca y Coronado, Santa Cruz de la Sierra +591 75385666 info@fexpocruz.com.bo Seguínos © 2026 Feria Exposición de Santa Cruz de la Sierra",
@@ -14338,7 +13766,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 7 al 11 de abril · 17:00",
-      "days_until": 106,
+      "days_until": 105,
       "lifecycle": "proximo",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -14443,8 +13871,8 @@
         }
       ],
       "changed_this_run": [],
-      "last_seen_at": "2026-12-22T19:11:38-04:00",
-      "last_confirmed_at": "2026-12-22T19:11:38-04:00",
+      "last_seen_at": "2026-12-23T02:04:13-04:00",
+      "last_confirmed_at": "2026-12-23T02:04:13-04:00",
       "seen_this_run": true,
       "history_count": 1,
       "is_upcoming": true,
@@ -14483,7 +13911,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Jueves 8 de abril",
-      "days_until": 107,
+      "days_until": 106,
       "lifecycle": "proximo",
       "department": "La Paz",
       "city": "La Paz",
@@ -14596,7 +14024,7 @@
       "url": "https://superticket.bo/LIVE-SOUND-ROCK-FESTIVAL/",
       "facebook_event_url": null,
       "published_at": "2027-04-24T16:00:00-04:00",
-      "scraped_at": "2026-12-22T19:11:38-04:00",
+      "scraped_at": "2026-12-23T02:04:13-04:00",
       "title": "Live Sound Rock Festival",
       "description": "Live Sound Rock Festival\n2027-04-24T16:00:00-04:00\n2027-04-24\nCancha Tenis Real Santa Cruz\nAvenida San Aurelio y 3er Anillo Externo, Santa Cruz de la Sierra, Bolivia.\nBs 420.00\n&lt;div class=&quot;n6owBd awi2gc&quot; data-sfc-cp=&quot;&quot; jsaction=&quot;&quot; jscontroller=&quot;TDBkbc#Ml18Xb&quot; data-sfc-root=&quot;c&quot; jsuid=&quot;UPcdAd_t&quot; data-sfc-cb=&quot;&quot; data-hveid=&quot;CAAIAxAA&quot; data-complete=&quot;true&quot; data-processed=&quot;true&quot; data-copy-service-computed-style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);&quot; style=&quot;text-align: justify; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;p style=&quot;text-align: center; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;LIVE SOUND ROCK FESTIVAL 2027&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;text-align: center; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;&amp;nbsp;FESTIVAL – 2 DÍAS DE ROCK&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;div class=&quot;n6owBd awi2gc&quot; data-sfc-cp=&quot;&quot; jsaction=&quot;&quot; jscontroller=&quot;TDBkbc#Ml18Xb&quot; data-sfc-root=&quot;c&quot; jsuid=&quot;UPcdAd_t&quot; data-sfc-cb=&quot;&quot; data-hveid=&quot;CAAIAxAA&quot; data-complete=&quot;true&quot; data-processed=&quot;true&quot; data-copy-service-computed-style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);&quot; style=&quot;text-align: center; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;b style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; font-size: 1rem;&quot;&gt;El sábado 24 y el domingo 25 de abril de 2027 Santa Cruz de la Sierra vuelve a rockear con el LIVE SOUND ROCK FESTIVAL&lt;/b&gt;&lt;/div&gt;&lt;div class=&quot;n6owBd awi2gc&quot; data-sfc-cp=&quot;&quot; jsaction=&quot;&quot; jscontroller=&quot;TDBkbc#Ml18Xb&quot; data-sfc-root=&quot;c&quot; jsuid=&quot;UPcdAd_t&quot; data-sfc-cb=&quot;&quot; data-hveid=&quot;CAAIAxAA&quot; data-complete=&quot;true&quot; data-processed=&quot;true&quot; data-copy-service-computed-style=&quot;font-family: &amp;quot;G",
       "original_text": "Live Sound Rock Festival\n2027-04-24T16:00:00-04:00\n2027-04-24\nCancha Tenis Real Santa Cruz\nAvenida San Aurelio y 3er Anillo Externo, Santa Cruz de la Sierra, Bolivia.\nBs 420.00\n&lt;div class=&quot;n6owBd awi2gc&quot; data-sfc-cp=&quot;&quot; jsaction=&quot;&quot; jscontroller=&quot;TDBkbc#Ml18Xb&quot; data-sfc-root=&quot;c&quot; jsuid=&quot;UPcdAd_t&quot; data-sfc-cb=&quot;&quot; data-hveid=&quot;CAAIAxAA&quot; data-complete=&quot;true&quot; data-processed=&quot;true&quot; data-copy-service-computed-style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);&quot; style=&quot;text-align: justify; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;p style=&quot;text-align: center; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;LIVE SOUND ROCK FESTIVAL 2027&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;text-align: center; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;&amp;nbsp;FESTIVAL – 2 DÍAS DE ROCK&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;div class=&quot;n6owBd awi2gc&quot; data-sfc-cp=&quot;&quot; jsaction=&quot;&quot; jscontroller=&quot;TDBkbc#Ml18Xb&quot; data-sfc-root=&quot;c&quot; jsuid=&quot;UPcdAd_t&quot; data-sfc-cb=&quot;&quot; data-hveid=&quot;CAAIAxAA&quot; data-complete=&quot;true&quot; data-processed=&quot;true&quot; data-copy-service-computed-style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);&quot; style=&quot;text-align: center; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;b style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; font-size: 1rem;&quot;&gt;El sábado 24 y el domingo 25 de abril de 2027 Santa Cruz de la Sierra vuelve a rockear con el LIVE SOUND ROCK FESTIVAL&lt;/b&gt;&lt;/div&gt;&lt;div class=&quot;n6owBd awi2gc&quot; data-sfc-cp=&quot;&quot; jsaction=&quot;&quot; jscontroller=&quot;TDBkbc#Ml18Xb&quot; data-sfc-root=&quot;c&quot; jsuid=&quot;UPcdAd_t&quot; data-sfc-cb=&quot;&quot; data-hveid=&quot;CAAIAxAA&quot; data-complete=&quot;true&quot; data-processed=&quot;true&quot; data-copy-service-computed-style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);&quot; style=&quot;text-align: center; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;b style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; font-size: 1rem;&quot;&gt;Está segunda versión del festival contará con más de 15 bandas nacionales y 2 invitados internacionales.&lt;/b&gt;&lt;/div&gt;&lt;div class=&quot;n6owBd awi2gc&quot; data-sfc-cp=&quot;&quot; jsaction=&quot;&quot; jscontroller=&quot;TDBkbc#Ml18Xb&quot; data-sfc-root=&quot;c&quot; jsuid=&quot;UPcdAd_t&quot; data-sfc-cb=&quot;&quot; data-hveid=&quot;CAAIAxAA&quot; data-complete=&quot;true&quot; data-processed=&quot;true&quot; data-copy-service-computed-style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);&quot; style=&quot;text-align: center; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;b style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; font-size: 1rem;&quot;&gt;La legendaria banda QUIET RIOT, responsable de himnos como Cum on Feel the Noise y Metal Healt (Bang your Head) es la primera en confirmarse como cabeza de cartel!&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div class=&quot;n6owBd awi2gc&quot; data-sfc-cp=&quot;&quot; jsaction=&quot;&quot; jscontroller=&quot;TDBkbc#Ml18Xb&quot; data-sfc-root=&quot;c&quot; jsuid=&quot;UPcdAd_t&quot; data-sfc-cb=&quot;&quot; data-hveid=&quot;CAAIAxAA&quot; data-complete=&quot;true&quot; data-processed=&quot;true&quot; data-copy-service-computed-style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);&quot; style=&quot;text-align: center; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;b style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; font-size: 1rem;&quot;&gt;QUIET RIOT llega a Bolivia por primera vez con su Metal Health Latin American Tour 2027, confirmándolo así en n sus páginas oficiales.&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div class=&quot;n6owBd awi2gc&quot; data-sfc-cp=&quot;&quot; jsaction=&quot;&quot; jscontroller=&quot;TDBkbc#Ml18Xb&quot; data-sfc-root=&quot;c&quot; jsuid=&quot;UPcdAd_t&quot; data-sfc-cb=&quot;&quot; data-hveid=&quot;CAAIAxAA&quot; data-complete=&quot;true&quot; data-processed=&quot;true&quot; data-copy-service-computed-style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);&quot; style=&quot;text-align: center; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;b style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; font-size: 1rem;&quot;&gt;DATOS DEL FESTIVAL&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div class=&quot;n6owBd awi2gc&quot; data-sfc-cp=&quot;&quot; jsaction=&quot;&quot; jscontroller=&quot;TDBkbc#Ml18Xb&quot; data-sfc-root=&quot;c&quot; jsuid=&quot;UPcdAd_t&quot; data-sfc-cb=&quot;&quot; data-hveid=&quot;CAAIAxAA&quot; data-complete=&quot;true&quot; data-processed=&quot;true&quot; data-copy-service-computed-style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);&quot; style=&quot;text-align: center; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;* Fechas: Sábado 24 y Domingo 25 de Abril de 2027&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div class=&quot;n6owBd awi2gc&quot; data-sfc-cp=&quot;&quot; jsaction=&quot;&quot; jscontroller=&quot;TDBkbc#Ml18Xb&quot; data-sfc-root=&quot;c&quot; jsuid=&quot;UPcdAd_t&quot; data-sfc-cb=&quot;&quot; data-hveid=&quot;CAAIAxAA&quot; data-complete=&quot;true&quot; data-processed=&quot;true&quot; data-copy-service-computed-style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);&quot; style=&quot;text-align: center; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;* Lugar: Ex-canchas de Tenis de Real Santa Cruz, Santa Cruz de la Sierra, Bolivia.&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div class=&quot;n6owBd awi2gc&quot; data-sfc-cp=&quot;&quot; jsaction=&quot;&quot; jscontroller=&quot;TDBkbc#Ml18Xb&quot; data-sfc-root=&quot;c&quot; jsuid=&quot;UPcdAd_t&quot; data-sfc-cb=&quot;&quot; data-hveid=&quot;CAAIAxAA&quot; data-complete=&quot;true&quot; data-processed=&quot;true&quot; data-copy-service-computed-style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);&quot; style=&quot;text-align: center; margin: 12px 0px 16px; border-bottom: 0px rgb(230, 232, 240);&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;* Entrada: Un solo pase x dos días de rock. &lt;font color=&quot;#000000&quot; style=&quot;background-color: rgb(255, 255, 0);&quot;&gt;Las entradas o",
@@ -14619,7 +14047,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 24 de abril · 16:00",
-      "days_until": 123,
+      "days_until": 122,
       "lifecycle": "proximo",
       "department": "Bolivia",
       "city": "Santa Cruz de la Sierra",
@@ -14737,8 +14165,8 @@
         }
       ],
       "changed_this_run": [],
-      "last_seen_at": "2026-12-22T19:11:38-04:00",
-      "last_confirmed_at": "2026-12-22T19:11:38-04:00",
+      "last_seen_at": "2026-12-23T02:04:13-04:00",
+      "last_confirmed_at": "2026-12-23T02:04:13-04:00",
       "seen_this_run": true,
       "history_count": 3,
       "is_upcoming": true,
@@ -14780,7 +14208,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 29 de abril al 9 de mayo · 18:10",
-      "days_until": 128,
+      "days_until": 127,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -14938,7 +14366,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 29 de abril al 9 de mayo · 20:00",
-      "days_until": 128,
+      "days_until": 127,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -15073,7 +14501,7 @@
       "url": "https://www.fexpocruz.com.bo/feria/expoagro",
       "facebook_event_url": null,
       "published_at": null,
-      "scraped_at": "2026-12-22T19:11:38-04:00",
+      "scraped_at": "2026-12-23T02:04:13-04:00",
       "title": "EN Feria Agrícola de Santa Cruz Sobre Expoagro 6 al 8 de Mayo de 2027 De 09:00 a 16:00 FEXPOCRUZ NORTE Es una feria…",
       "description": "EN Feria Agrícola de Santa Cruz Sobre Expoagro 🗓️ 6 al 8 de Mayo de 2027 ⏰ De 09:00 a 16:00 📍FEXPOCRUZ NORTE ‍ Es una feria realizada en FEXPOCRUZ NORTE, dedicada a exhibir lo mejor del mundo del Agro con tendencias, tecnología e innovación junto a expertos del campo. Son 3 días en el que la Feria Agrícola de Santa Cruz reúne a referentes del sector en un evento de networking, conferencias magistrales, demostraciones de parcelas, circuitos, ofertas y mucho más. Principales Atracciones Exhibición de Maquinaria Participa en conferencias técnicas con expertos que comparten innovaciones y tendencias. Conferencias Técnicas Participa en conferencias técnicas con expertos que comparten innovaciones y tendencias. Parcelas Demostrativas Observa cultivos y técnicas agrícolas en acción en nuestras parcelas demostrativas. Circuito de Vehículos 4x4 Vive la emoción de probar vehículos 4x4 en un circuito diseñado para desafiar los límites. dESCUBRÍ LAS Categorías Instituciones Financieras Conocé soluciones financieras que apoyan el crecimiento y la estabilidad de tu negocio. Ropa y Equipamiento Descubre la ropa y el equipamiento que combinan durabilidad y funcionalidad. Vehículos 4x4 Explora vehículos 4x4 diseñados para superar los terrenos más desafiantes. Agroquímicos y Semillas Accede a productos de calidad que potencian el crecimiento y la protección de tus cultivos. Insumos Agrícolas Descubrí insumos agrícolas esenciales para mejorar la productividad en el campo. Maquinarias y Repuestos Encontrá la maquinaria y repuestos que maximizarán la eficiencia en tu producción. Reviví lo mejor de Expocruz 2025 Una feria para todos, donde la magia, la pasión y los negocios se vivieron en cada calle y pabellón. Ver más Ver resumen Más InformaciÓN 01 Mapas y Recorridos 04 Contacto Fexpocruz 05 Preguntas Frecuentes Nuestras Ferias Agropecruz Expoagro Expoauto Expocruz 2027 Ficad Specialty Coffee Expo Todas las ferias Institucional Sobre Nosotros Centro de Convenciones Santa Cruz de la Sierra Preguntas Frecuentes Oportunidades de Trabajo Contacto Avenida Roca y Coronado, Santa Cruz de la Sierra +591 75385666 info@fexpocruz.com.bo Seguínos © 2026 Feria Exposición de Santa Cruz de la Sierra",
       "original_text": "EN Feria Agrícola de Santa Cruz Sobre Expoagro 🗓️ 6 al 8 de Mayo de 2027 ⏰ De 09:00 a 16:00 📍FEXPOCRUZ NORTE ‍ Es una feria realizada en FEXPOCRUZ NORTE, dedicada a exhibir lo mejor del mundo del Agro con tendencias, tecnología e innovación junto a expertos del campo. Son 3 días en el que la Feria Agrícola de Santa Cruz reúne a referentes del sector en un evento de networking, conferencias magistrales, demostraciones de parcelas, circuitos, ofertas y mucho más. Principales Atracciones Exhibición de Maquinaria Participa en conferencias técnicas con expertos que comparten innovaciones y tendencias. Conferencias Técnicas Participa en conferencias técnicas con expertos que comparten innovaciones y tendencias. Parcelas Demostrativas Observa cultivos y técnicas agrícolas en acción en nuestras parcelas demostrativas. Circuito de Vehículos 4x4 Vive la emoción de probar vehículos 4x4 en un circuito diseñado para desafiar los límites. dESCUBRÍ LAS Categorías Instituciones Financieras Conocé soluciones financieras que apoyan el crecimiento y la estabilidad de tu negocio. Ropa y Equipamiento Descubre la ropa y el equipamiento que combinan durabilidad y funcionalidad. Vehículos 4x4 Explora vehículos 4x4 diseñados para superar los terrenos más desafiantes. Agroquímicos y Semillas Accede a productos de calidad que potencian el crecimiento y la protección de tus cultivos. Insumos Agrícolas Descubrí insumos agrícolas esenciales para mejorar la productividad en el campo. Maquinarias y Repuestos Encontrá la maquinaria y repuestos que maximizarán la eficiencia en tu producción. Reviví lo mejor de Expocruz 2025 Una feria para todos, donde la magia, la pasión y los negocios se vivieron en cada calle y pabellón. Ver más Ver resumen Más InformaciÓN 01 Mapas y Recorridos 04 Contacto Fexpocruz 05 Preguntas Frecuentes Nuestras Ferias Agropecruz Expoagro Expoauto Expocruz 2027 Ficad Specialty Coffee Expo Todas las ferias Institucional Sobre Nosotros Centro de Convenciones Santa Cruz de la Sierra Preguntas Frecuentes Oportunidades de Trabajo Contacto Avenida Roca y Coronado, Santa Cruz de la Sierra +591 75385666 info@fexpocruz.com.bo Seguínos © 2026 Feria Exposición de Santa Cruz de la Sierra",
@@ -15094,7 +14522,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 6 al 8 de mayo · 21:00",
-      "days_until": 135,
+      "days_until": 134,
       "lifecycle": "proximo",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -15181,8 +14609,8 @@
         }
       ],
       "changed_this_run": [],
-      "last_seen_at": "2026-12-22T19:11:38-04:00",
-      "last_confirmed_at": "2026-12-22T19:11:38-04:00",
+      "last_seen_at": "2026-12-23T02:04:13-04:00",
+      "last_confirmed_at": "2026-12-23T02:04:13-04:00",
       "seen_this_run": true,
       "history_count": 1,
       "is_upcoming": true,
@@ -15227,7 +14655,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 25 de mayo",
-      "days_until": 154,
+      "days_until": 153,
       "lifecycle": "proximo",
       "department": "Chuquisaca",
       "city": "Sucre",
@@ -15393,7 +14821,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 25 de mayo · 21:10",
-      "days_until": 154,
+      "days_until": 153,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -15546,7 +14974,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 1 de junio · 13:00",
-      "days_until": 161,
+      "days_until": 160,
       "lifecycle": "proximo",
       "department": "Chuquisaca",
       "city": "Sucre",
@@ -15700,7 +15128,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Miércoles 2 de junio · 18:10",
-      "days_until": 162,
+      "days_until": 161,
       "lifecycle": "proximo",
       "department": "Potosí",
       "city": "Potosí",
@@ -15858,7 +15286,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Miércoles 2 de junio · 22:00",
-      "days_until": 162,
+      "days_until": 161,
       "lifecycle": "proximo",
       "department": "Potosí",
       "city": "Potosí",
@@ -16015,7 +15443,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Miércoles 2 de junio · 22:00",
-      "days_until": 162,
+      "days_until": 161,
       "lifecycle": "proximo",
       "department": "Potosí",
       "city": "Potosí",
@@ -16173,7 +15601,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 1 al 4 de julio",
-      "days_until": 191,
+      "days_until": 190,
       "lifecycle": "proximo",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -16281,7 +15709,7 @@
       "url": "https://www.fexpocruz.com.bo/feria/specialty-coffee-expo",
       "facebook_event_url": null,
       "published_at": null,
-      "scraped_at": "2026-12-22T19:11:38-04:00",
+      "scraped_at": "2026-12-23T02:04:13-04:00",
       "title": "Specialty Coffee Expo",
       "description": "EN Specialty Coffee Expo Bolivia Sobre Specialty Coffee Expo 🗓️ Del 1 al 4 de julio de 2027 ⏰ HORARIOS: Jueves y viernes: 17:00 A 23:00 HRS. Sábado y domingo: 15:30 A 23:00 HRS 📍 FEXPOCRUZ, Pabellones USA y Brasil Specialty Coffee Expo Bolivia, organizada junto a Bolivian Coffee Alliance, es el punto de encuentro del café de especialidad. Una feria donde productores, marcas, baristas, emprendedores, expertos y amantes del café se reúnen a través de degustaciones, workshops con expertos nacionales e internacionales, demostraciones, catas de café y competencias. Cuatro días para compartir tu pasión por el café con amigos y familia. ‍ Principales Atracciones Activaciones de Marcas Campeonatos Nacionales Capacitaciones y Conferencias Catas de Café Públicas dESCUBRÍ LAS Categorías Objetos de Colección Indumentaria y Accesorios Maquinarias profesionales para cafeterías Productores de café de especialidad Reviví lo mejor de Expocruz 2025 Una feria para todos, donde la magia, la pasión y los negocios se vivieron en cada calle y pabellón. Ver más Ver resumen Más InformaciÓN 01 Mapas y Recorridos 04 Contacto Fexpocruz 05 Preguntas Frecuentes Nuestras Ferias Agropecruz Expoagro Expoauto Expocruz 2027 Ficad Specialty Coffee Expo Todas las ferias Institucional Sobre Nosotros Centro de Convenciones Santa Cruz de la Sierra Preguntas Frecuentes Oportunidades de Trabajo Contacto Avenida Roca y Coronado, Santa Cruz de la Sierra +591 75385666 info@fexpocruz.com.bo Seguínos © 2026 Feria Exposición de Santa Cruz de la Sierra",
       "original_text": "EN Specialty Coffee Expo Bolivia Sobre Specialty Coffee Expo 🗓️ Del 1 al 4 de julio de 2027 ⏰ HORARIOS: Jueves y viernes: 17:00 A 23:00 HRS. Sábado y domingo: 15:30 A 23:00 HRS 📍 FEXPOCRUZ, Pabellones USA y Brasil Specialty Coffee Expo Bolivia, organizada junto a Bolivian Coffee Alliance, es el punto de encuentro del café de especialidad. Una feria donde productores, marcas, baristas, emprendedores, expertos y amantes del café se reúnen a través de degustaciones, workshops con expertos nacionales e internacionales, demostraciones, catas de café y competencias. Cuatro días para compartir tu pasión por el café con amigos y familia. ‍ Principales Atracciones Activaciones de Marcas Campeonatos Nacionales Capacitaciones y Conferencias Catas de Café Públicas dESCUBRÍ LAS Categorías Objetos de Colección Indumentaria y Accesorios Maquinarias profesionales para cafeterías Productores de café de especialidad Reviví lo mejor de Expocruz 2025 Una feria para todos, donde la magia, la pasión y los negocios se vivieron en cada calle y pabellón. Ver más Ver resumen Más InformaciÓN 01 Mapas y Recorridos 04 Contacto Fexpocruz 05 Preguntas Frecuentes Nuestras Ferias Agropecruz Expoagro Expoauto Expocruz 2027 Ficad Specialty Coffee Expo Todas las ferias Institucional Sobre Nosotros Centro de Convenciones Santa Cruz de la Sierra Preguntas Frecuentes Oportunidades de Trabajo Contacto Avenida Roca y Coronado, Santa Cruz de la Sierra +591 75385666 info@fexpocruz.com.bo Seguínos © 2026 Feria Exposición de Santa Cruz de la Sierra",
@@ -16301,7 +15729,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 1 al 4 de julio · 17:00",
-      "days_until": 191,
+      "days_until": 190,
       "lifecycle": "proximo",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -16388,8 +15816,8 @@
         }
       ],
       "changed_this_run": [],
-      "last_seen_at": "2026-12-22T19:11:38-04:00",
-      "last_confirmed_at": "2026-12-22T19:11:38-04:00",
+      "last_seen_at": "2026-12-23T02:04:13-04:00",
+      "last_confirmed_at": "2026-12-23T02:04:13-04:00",
       "seen_this_run": true,
       "history_count": 1,
       "is_upcoming": true,
@@ -16428,7 +15856,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 3 de julio",
-      "days_until": 193,
+      "days_until": 192,
       "lifecycle": "proximo",
       "department": "Oruro",
       "city": "Oruro",
@@ -16566,7 +15994,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Viernes 6 de agosto",
-      "days_until": 227,
+      "days_until": 226,
       "lifecycle": "proximo",
       "department": "La Paz",
       "city": "La Paz",
@@ -16696,7 +16124,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 10 al 21 de agosto · 15:30",
-      "days_until": 231,
+      "days_until": 230,
       "lifecycle": "proximo",
       "department": "Chuquisaca",
       "city": "Sucre",
@@ -16833,7 +16261,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Jueves 12 de agosto",
-      "days_until": 233,
+      "days_until": 232,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -16984,7 +16412,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Jueves 12 de agosto · 18:10",
-      "days_until": 233,
+      "days_until": 232,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Quillacollo",
@@ -17141,7 +16569,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Jueves 12 de agosto · 19:30",
-      "days_until": 233,
+      "days_until": 232,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Quillacollo",
@@ -17299,7 +16727,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Jueves 12 de agosto · 22:33",
-      "days_until": 233,
+      "days_until": 232,
       "lifecycle": "proximo",
       "department": "La Paz",
       "city": "La Paz",
@@ -17544,7 +16972,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Jueves 12 de agosto · 22:33",
-      "days_until": 233,
+      "days_until": 232,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -17784,7 +17212,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Jueves 12 de agosto · 23:00",
-      "days_until": 233,
+      "days_until": 232,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Quillacollo",
@@ -17980,7 +17408,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Miércoles 18 de agosto",
-      "days_until": 239,
+      "days_until": 238,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -18132,7 +17560,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Jueves 19 de agosto · 18:10",
-      "days_until": 240,
+      "days_until": 239,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -18297,7 +17725,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 27 al 29 de agosto",
-      "days_until": 248,
+      "days_until": 247,
       "lifecycle": "proximo",
       "department": "Oruro",
       "city": "Oruro",
@@ -18425,7 +17853,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 28 de agosto · 14:50",
-      "days_until": 249,
+      "days_until": 248,
       "lifecycle": "proximo",
       "department": "La Paz",
       "city": "La Paz",
@@ -18580,7 +18008,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 3 al 26 de septiembre · 22:00",
-      "days_until": 255,
+      "days_until": 254,
       "lifecycle": "proximo",
       "department": "La Paz",
       "city": "La Paz",
@@ -18716,7 +18144,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 4 de septiembre",
-      "days_until": 256,
+      "days_until": 255,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Quillacollo",
@@ -18868,7 +18296,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 8 al 15 de septiembre",
-      "days_until": 260,
+      "days_until": 259,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": null,
@@ -19005,7 +18433,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 10 al 30 de septiembre · 21:00",
-      "days_until": 262,
+      "days_until": 261,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -19154,7 +18582,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 14 de septiembre · 21:15",
-      "days_until": 266,
+      "days_until": 265,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -19705,7 +19133,7 @@
       "url": "https://www.fexpocruz.com.bo/feria/https-www-fexpocruz-com-bo-expocruz-2027",
       "facebook_event_url": null,
       "published_at": null,
-      "scraped_at": "2026-12-22T19:11:38-04:00",
+      "scraped_at": "2026-12-23T02:04:13-04:00",
       "title": "Expocruz 2027",
       "description": "EN Feria Internacional de Santa Cruz Sobre Expocruz 2027 🗓️ 17 al 26 de septiembre de 2027 ⏰ HORARIOS: 17:00 a 00:00 hrs 📍 FEXPOCRUZ Es la feria multisectorial más completa de América Latina. Es el escenario donde convergen todos los sectores productivos del país y la región en 10 días de oportunidades, negocios y entretenimiento. En estas avenidas y pabellones se exhibe lo mejor del empresariado nacional e internacional. En este gran evento surgen alianzas y se fortalecen lazos internacionales, comerciales y sociales. Cada septiembre los ojos del mundo se sitúan en Santa Cruz, para un encuentro donde se dinamizan las diferentes actividades económicas a gran escala un ambiente de felicidad, oportunidades, negocios, familia y celebraciones. Expositores y visitantes son el motor de esta muestra ferial, que dimensiona la importancia del esfuerzo en conjunto de todos quienes trabajan por el desarrollo del país y la región. Esta feria trasciende generaciones y se constituye en un punto de convergencia donde se juntan sueños y se concretan nuevos proyectos. ‍ INSCRIPCIÓN DE ANIMALES Confirmá la presencia de tus ejemplares en el sector pecuario de Expocruz 2027. Descargá los formularios de inscripción y el reglamento de participación aquí ‍ Principales Atracciones Expositores Nacionales e Internacionales Oportunidades de Negocio e Inversión Shows y Entretenimiento Promociones y Descuentos dESCUBRÍ LAS Categorías Servicios y Emprendimientos Conocé iniciativas y servicios que impulsan la creatividad empresarial. Maquinaria y Equipos Industriales Descubrí soluciones en maquinaria y equipos que potencian la productividad industrial. Automotriz Explorá la innovación en vehículos y transporte que redefinen el sector automotriz. Consumo Masivo Conocé más del mercado de bienes que marcan tendencia en el consumo masivo. Agroindustria Encontrá prácticas y tecnología claves para optimizar el sector agropecuario. Desarrollo Inmobiliario Descubrí oportunidades en proyectos que están transformando el sector inmobiliario. Industria y Comercio Conocé las soluciones y productos que están revolucionando la industria y el comercio. Tecnologia e Innovación Descubrí las últimas tendencias que están transformando el mundo y los negocios. Reviví lo mejor de Expocruz 2025 Una feria para todos, donde la magia, la pasión y los negocios se vivieron en cada calle y pabellón. Ver más Ver resumen Más InformaciÓN 01 Mapas y Recorridos 04 Contacto Fexpocruz 05 Preguntas Frecuentes Nuestras Feri",
       "original_text": "EN Feria Internacional de Santa Cruz Sobre Expocruz 2027 🗓️ 17 al 26 de septiembre de 2027 ⏰ HORARIOS: 17:00 a 00:00 hrs 📍 FEXPOCRUZ Es la feria multisectorial más completa de América Latina. Es el escenario donde convergen todos los sectores productivos del país y la región en 10 días de oportunidades, negocios y entretenimiento. En estas avenidas y pabellones se exhibe lo mejor del empresariado nacional e internacional. En este gran evento surgen alianzas y se fortalecen lazos internacionales, comerciales y sociales. Cada septiembre los ojos del mundo se sitúan en Santa Cruz, para un encuentro donde se dinamizan las diferentes actividades económicas a gran escala un ambiente de felicidad, oportunidades, negocios, familia y celebraciones. Expositores y visitantes son el motor de esta muestra ferial, que dimensiona la importancia del esfuerzo en conjunto de todos quienes trabajan por el desarrollo del país y la región. Esta feria trasciende generaciones y se constituye en un punto de convergencia donde se juntan sueños y se concretan nuevos proyectos. ‍ INSCRIPCIÓN DE ANIMALES Confirmá la presencia de tus ejemplares en el sector pecuario de Expocruz 2027. Descargá los formularios de inscripción y el reglamento de participación aquí ‍ Principales Atracciones Expositores Nacionales e Internacionales Oportunidades de Negocio e Inversión Shows y Entretenimiento Promociones y Descuentos dESCUBRÍ LAS Categorías Servicios y Emprendimientos Conocé iniciativas y servicios que impulsan la creatividad empresarial. Maquinaria y Equipos Industriales Descubrí soluciones en maquinaria y equipos que potencian la productividad industrial. Automotriz Explorá la innovación en vehículos y transporte que redefinen el sector automotriz. Consumo Masivo Conocé más del mercado de bienes que marcan tendencia en el consumo masivo. Agroindustria Encontrá prácticas y tecnología claves para optimizar el sector agropecuario. Desarrollo Inmobiliario Descubrí oportunidades en proyectos que están transformando el sector inmobiliario. Industria y Comercio Conocé las soluciones y productos que están revolucionando la industria y el comercio. Tecnologia e Innovación Descubrí las últimas tendencias que están transformando el mundo y los negocios. Reviví lo mejor de Expocruz 2025 Una feria para todos, donde la magia, la pasión y los negocios se vivieron en cada calle y pabellón. Ver más Ver resumen Más InformaciÓN 01 Mapas y Recorridos 04 Contacto Fexpocruz 05 Preguntas Frecuentes Nuestras Ferias Agropecruz Expoagro Expoauto Expocruz 2027 Ficad Specialty Coffee Expo Todas las ferias Institucional Sobre Nosotros Centro de Convenciones Santa Cruz de la Sierra Preguntas Frecuentes Oportunidades de Trabajo Contacto Avenida Roca y Coronado, Santa Cruz de la Sierra +591 75385666 info@fexpocruz.com.bo Seguínos © 2026 Feria Exposición de Santa Cruz de la Sierra",
@@ -19726,7 +19154,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 17 al 26 de septiembre · 17:00",
-      "days_until": 269,
+      "days_until": 268,
       "lifecycle": "proximo",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -19831,8 +19259,8 @@
         }
       ],
       "changed_this_run": [],
-      "last_seen_at": "2026-12-22T19:11:38-04:00",
-      "last_confirmed_at": "2026-12-22T19:11:38-04:00",
+      "last_seen_at": "2026-12-23T02:04:13-04:00",
+      "last_confirmed_at": "2026-12-23T02:04:13-04:00",
       "seen_this_run": true,
       "history_count": 1,
       "is_upcoming": true,
@@ -19876,7 +19304,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 3 de octubre · 20:00",
-      "days_until": 285,
+      "days_until": 284,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -20032,7 +19460,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 5 al 7 de octubre",
-      "days_until": 287,
+      "days_until": 286,
       "lifecycle": "proximo",
       "department": "Tarija",
       "city": "Tarija",
@@ -20157,7 +19585,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 5 al 7 de octubre",
-      "days_until": 287,
+      "days_until": 286,
       "lifecycle": "proximo",
       "department": "Tarija",
       "city": "Tarija",
@@ -20290,7 +19718,7 @@
       "multi_day": false,
       "doors_time": "20:00",
       "display_date": "Sábado 9 de octubre · 20:00",
-      "days_until": 291,
+      "days_until": 290,
       "lifecycle": "proximo",
       "department": "Oruro",
       "city": "Oruro",
@@ -20424,7 +19852,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Miércoles 13 de octubre · 19:30",
-      "days_until": 295,
+      "days_until": 294,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -20632,7 +20060,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Miércoles 13 de octubre · 20:00",
-      "days_until": 295,
+      "days_until": 294,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -20786,7 +20214,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 15 al 24 de octubre",
-      "days_until": 297,
+      "days_until": 296,
       "lifecycle": "proximo",
       "department": "Chuquisaca",
       "city": "Sucre",
@@ -20923,7 +20351,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Lunes 25 de octubre · 20:00",
-      "days_until": 307,
+      "days_until": 306,
       "lifecycle": "proximo",
       "department": "Chuquisaca",
       "city": "Sucre",
@@ -21099,7 +20527,7 @@
       "multi_day": true,
       "doors_time": null,
       "display_date": "Del 27 de octubre al 7 de noviembre",
-      "days_until": 309,
+      "days_until": 308,
       "lifecycle": "proximo",
       "department": "La Paz",
       "city": "La Paz",
@@ -21250,7 +20678,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 13 de noviembre · 19:00",
-      "days_until": 326,
+      "days_until": 325,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -21383,7 +20811,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Martes 16 de noviembre · 13:20",
-      "days_until": 329,
+      "days_until": 328,
       "lifecycle": "proximo",
       "department": "La Paz",
       "city": "La Paz",
@@ -21549,7 +20977,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Domingo 28 de noviembre · 21:00",
-      "days_until": 341,
+      "days_until": 340,
       "lifecycle": "proximo",
       "department": "Cochabamba",
       "city": "Cochabamba",
@@ -21704,7 +21132,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Viernes 3 de diciembre · 19:00",
-      "days_until": 346,
+      "days_until": 345,
       "lifecycle": "proximo",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -21845,7 +21273,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 11 de diciembre",
-      "days_until": 354,
+      "days_until": 353,
       "lifecycle": "proximo",
       "department": "Chuquisaca",
       "city": "Sucre",
@@ -22004,7 +21432,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 11 de diciembre · 07:00",
-      "days_until": 354,
+      "days_until": 353,
       "lifecycle": "proximo",
       "department": "Santa Cruz",
       "city": "La Guardia",
@@ -22114,7 +21542,7 @@
       "changed_this_run": [],
       "last_seen_at": "2026-12-22T19:11:38-04:00",
       "last_confirmed_at": "2026-12-22T19:11:38-04:00",
-      "seen_this_run": true,
+      "seen_this_run": false,
       "history_count": 1,
       "is_upcoming": true,
       "category_label": "Ferias y expos",
@@ -22170,7 +21598,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 11 de diciembre · 14:50",
-      "days_until": 354,
+      "days_until": 353,
       "lifecycle": "proximo",
       "department": "La Paz",
       "city": "La Paz",
@@ -22314,7 +21742,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 18 de diciembre",
-      "days_until": 361,
+      "days_until": 360,
       "lifecycle": "proximo",
       "department": "Chuquisaca",
       "city": "Sucre",
@@ -22420,7 +21848,7 @@
       "changed_this_run": [],
       "last_seen_at": "2026-12-22T19:11:38-04:00",
       "last_confirmed_at": "2026-12-22T19:11:38-04:00",
-      "seen_this_run": true,
+      "seen_this_run": false,
       "history_count": 1,
       "is_upcoming": true,
       "category_label": "Teatro",
@@ -22458,7 +21886,7 @@
       "multi_day": false,
       "doors_time": null,
       "display_date": "Sábado 18 de diciembre · 19:30",
-      "days_until": 361,
+      "days_until": 360,
       "lifecycle": "proximo",
       "department": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
@@ -22603,13 +22031,22 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/326302764_1301891790661238_494645145659689936_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1946&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=yTGc-gTkIaQQ7kNvwEJ2sRr&_nc_oc=AdpEnrJxuVH7HPAZAOZDKOyUAZ7NEin22KRup-lA1AfZB7Io3h8bypJ0cezviyFs0SQ&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=tzzMn4eVfV9_8DnV1Ocoqw&_nc_ss=7f389&oh=00_AQUST1STaZ99F3mHk7I22IDzaXSJj5RHRLLgYVOZLYV9cw&oe=6B311AB6",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/1573529954800458/?__cft__[0]=AZgvDXWbWiKSrf1Tls3bYpgByvb_QOBKRSZD_sGiSSdBBzvt_qNU0JiOiw_yL2hKJbqe7XfRJiQNTJNUm1oQaI3JgJ2l6eQVhlWIMSbMweMTxfWgcKmYdIcB9G251RJr3QXXnNgpKXAW2UVp64QT2QpHNbY8Vv7hmc0BsTcuwBBLYwCePpbI0Sg4BFPdmh0ll6he&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "Steve Aoki ya está en #Bolivia!!! M… Ver más Steve Aoki ya está en #Bolivia!!! M… Ver más Tenemos problemas para reproducir este video. Más información 1,1 mil"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_festivales_eventos",
@@ -22677,7 +22114,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. IVC-XWQ-TRLO Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. CHI-IJU-MCFI Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_amun_lapaz",
@@ -22688,13 +22125,22 @@
       "tier": 2,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/845506952_1548647057282865_4991712260108151286_n.jpg?stp=dst-jpg_tt6&cstp=mx2001x2048&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=VpvXzmkj0z4Q7kNvwHQ8YWB&_nc_oc=AdrSvRPHB2OMDDe9TXq1Oh2eFjjz834MpyjcoFtJQ7-M9dgkRO37Pwh94mTG4B1EPqc&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=V19SiRUbKa9fBfScaH6MoQ&_nc_ss=7f389&oh=00_AQVDsDrowt9BcXMD8BQgxTqpuL924iPA86zoNlhH-v8owg&oe=6B313340",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Agencia Municipal de Noticias 43 mil seguidores • 86 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede debers'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/AMUNLaPaz/posts/pfbid024mDigcSiBUsgCDhzT2NXZpaN4orsdiEYiBTvPxB5nWFuqNquqXFZPz9Ev5eZBNnBl?__cft__[0]=AZiT3DyiwZk5wPnoDSs94jC_L4X1KMdiZafs6ROkmVTNXuSpiCz7hXfNLzKlqSeN7cs9cjUEpM7XRAC03C57-l_oBEuvmY3NC1_yc_9Jhp9HKisAcnmnjX4XKwUUk7LfH2sNROsXMWdFH6BE4eUjvVnh738qiJRLZ5ibtUPUJD3_OOTJETut3YRrNh8&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "#NotaDePrensa | Alpacoma y Sak’a Churu son de jurisdicción del municipio de La Paz: Alcalde invita a comunarios de Achocalla a conocer proyecto de la moderna planta de… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_alcaldia_el_alto",
@@ -22745,7 +22191,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. ICF-EQW-FHPB Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. ZCJ-PBH-SEKV Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_gob_cbba",
@@ -22813,7 +22259,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. CBK-VNQ-FAJR Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. UOE-NES-WGOF Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_opinion",
@@ -22893,12 +22339,12 @@
       "region": "Bolivia",
       "city": null,
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? ATB Digital 10 mil seguidores • 113 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un error técn'"
     },
     {
       "id": "fb_bolivision",
@@ -22909,13 +22355,22 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/445368692_847415944090863_7823262783277165368_n.jpg?stp=dst-jpg_tt6&cstp=mx800x792&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=nEBqhiosJMYQ7kNvwEARuEe&_nc_oc=AdoMqGaIo4SukPVDKJfnj26HsOSrr_wzILiRJumSYmQjiv-Dgv6fEjn1V6sHjmgjq2E&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=-wjX0GGz3GqIKHySf611eg&_nc_ss=7f389&oh=00_AQVArRHSC5eGyNCv-Y7QMcutOpXgqcgJtwtc0k57cyP5wA&oe=6B3143CC",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Noticias Bolivisión 1,3 mill. seguidores • 31 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un '"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 0,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/1716884936479829/?__cft__[0]=AZi61c5PTlz9JJBS4XPbVf-1X8Qyqs6rHakBiuSlyXLQJo960W6LneltM8SHKH2QjTeXtnpOxRNjJGmC1Vv8KoITxVts6yv6PUeFtPmiyfnAB_jJPYn_6oYTQbfYKsHq__C1G2w5E1CRvNBJm8h2VlhTeL4itQ7SdVOVmzueC5U49CUzg-IDLMQM18M9hd0qpfhb&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "Ocho años creando árboles de Navidad con materiales reciclados: así mantienen viva su tradición.… Ver más Tenemos problemas para reproducir este video. Más información 1,9 mil"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_erbol",
@@ -23012,12 +22467,12 @@
       "region": "La Paz",
       "city": "La Paz",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Abya Yala Tv - Bolivia 152 mil seguidores • 249 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a u'"
     },
     {
       "id": "fb_eldeber_radio",
@@ -23068,7 +22523,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. KWE-YWH-WKYO Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. BVM-XWL-CIKC Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_fundacion_cultural_bcb",
@@ -23164,22 +22619,13 @@
       "tier": 1,
       "region": "Potosí",
       "city": "Potosí",
-      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/748745859_1475576784610073_3589186367146427662_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=r82EyYr75NUQ7kNvwEWJ014&_nc_oc=Adp5HlVoQ0Jn3XHFo2TD1vAicrQPByGMUWmy6a1WT9igMar24Cbr84LkTIeqFCwpRRU&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=XdphKCUdLZoa2pyudlIMww&_nc_ss=7f389&oh=00_AQXCccg6mAtQhCg7wAJ-X_okYAplogkPWRt5JM0AW0yp1w&oe=6B30BA0F",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 8,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/1551263426895241/?__cft__[0]=AZiUY9ILGWNwmco2kn0I8wLMRfBSbqMfirsx9Tr_2ulFVaEQtSvc-70Jd20KwsZOQTt6m0yVailAiBfyp_lciFqM_WdwyuE_KO1OldpOVVobHlVwqrJ5i4x-SrLKupgllfmcum-AKQpwlFY8ANjcoNxJp3PMd5x5XmcMaxrnwBqrDVzq6b6x9mTSI4bInyC3LaJQ&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "Monedas llenas de historia que cruzaron fronteras y siglos. … Ver más Monedas llenas de historia que cruzaron fronteras y siglos. … Ver más Tenemos problemas para reproducir este video. Más información 6 mil"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_crc_lapaz",
@@ -23293,12 +22739,12 @@
       "region": "Pando",
       "city": "Cobija",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. WUG-LVF-ETAQ Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_gob_chuquisaca",
@@ -23310,12 +22756,12 @@
       "region": "Chuquisaca",
       "city": null,
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Gobernación de Chuquisaca 66 mil seguidores • 82 seguidos Más Publicaciones Información Reels Fotos Seguidos Esta página no está disponible en este momento Puede d'"
     },
     {
       "id": "fb_gob_oruro",
@@ -23360,30 +22806,13 @@
       "tier": 2,
       "region": "Pando",
       "city": null,
-      "icon_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/913277662_1630278689141928_8803562088006325355_n.avif?stp=dst-jpg_tt6&cstp=mx1181x1181&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=fn8Zb4N4KtQQ7kNvwHLRPqt&_nc_oc=AdrQSz6ISKxjM6Ot6VBkjOnIZLfkk1ZoVsvVRhUeJJN6WLMdZxV0qA2GaSyBwnRH9pw&_nc_zt=24&_nc_ht=scontent-lga3-2.xx&_nc_gid=rpH4ntgNzUK4Qj21_zp3DQ&_nc_ss=7f389&oh=00_AQUfjyLBGiZAebmM2kyz1yG4VWa2-RK97m69h5SAs57lHg&oe=6B30CC22",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/gobiernodepartamentaldepando/posts/pfbid02MSGuyzyw44UBJtFnqsiErYckE4JgbMhcfLNMjsY6GHmo2Xiroc92njebVHY8oo7Rl?__cft__[0]=AZj6GfAfdJVjhFkCzJdH2XNOGe2-P__4zEY8fbWYPA6tDZqExUbB_87bQXSQA1dbOlz-H-MabLrKQQrj6Jozw3ys7q0PE6YMTZgE0kekBCqVVzaR6gYqeAtuS0EhTEO9gfwOoyC-HOl9igyVb1EfL5XjMpOCQoxVV8lH4FJafpkV-N3a4Jb-WVpj9ZBL_w353SfQ20hwsQ&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "La AGETIC busca infraestructura para centros de innovación tecnológica El contenido no está disponible en este momento Por lo general, esto sucede porque el propietario solo compartió el contenido con un grupo reducido de personas, cambió quién puede verlo o este se eliminó. Mari Choque"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/gobiernodepartamentaldepando/posts/pfbid02MSGuyzyw44UBJtFnqsiErYckE4JgbMhcfLNMjsY6GHmo2Xiroc92njebVHY8oo7Rl?comment_id=584098196711804&__cft__[0]=AZj6GfAfdJVjhFkCzJdH2XNOGe2-P__4zEY8fbWYPA6tDZqExUbB_87bQXSQA1dbOlz-H-MabLrKQQrj6Jozw3ys7q0PE6YMTZgE0kekBCqVVzaR6gYqeAtuS0EhTEO9gfwOoyC-HOl9igyVb1EfL5XjMpOCQoxVV8lH4FJafpkV-N3a4Jb-WVpj9ZBL_w353SfQ20hwsQ&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "La AGETIC busca infraestructura para centros de innovación tecnológica Mari Choque"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_gob_beni",
@@ -23462,30 +22891,13 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/931335380_1609916517843532_7378418668914311655_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=tieHb-4YSrkQ7kNvwFDPBKX&_nc_oc=AdodFANgq3DITVCBy-W-jKSGHJSJEAqXXst2NZhWEuUUPB6dnc8jVJHMBbpI0K27s7k&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=3UOi_WWd7HcB9hKDQSw8gg&_nc_ss=7f389&oh=00_AQV0v4RNuvtfB9lYidh5-VWDR6znQ-tnlHZIXMe_9TLJ1g&oe=6B30D7B0",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 14,
-          "category": "otro",
-          "url": "https://www.facebook.com/aflapaz/posts/pfbid02HeSAxo4WQQPVc8SmCz5jNjqngbft9PFVfcTYAZvZU5CacB5htzZKD4Ygcvcp1jGpl?__cft__[0]=AZjDRfzbc6_AFR_k_sZHeDVBbbQPPpzy9cCI0sP7yYAtkiH0R4QpugriYndlIz-VKB_f7JwwsmUdBjrw3MXirV7HVnMlgFfl7lhj3xcWcI-qZ3eKQH--1KwLdF-k00kgsMt6IMi_F-2rM9l-fsl3ad3dWOlNdJ0A_VRH3aLB_wxvjBU7ShhkD-SQQTo&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "Llegó la hora de descubrir la sorpresa que teníamos para ti! Es… Ver más Llegó la hora de descubrir la sorpresa que teníamos para ti! Es… Ver más @fansdestacados"
-        },
-        {
-          "reason": "sin_senal_de_evento_en_el_texto",
-          "score": 28,
-          "category": "otro",
-          "url": "https://www.facebook.com/aflapaz/posts/pfbid02HeSAxo4WQQPVc8SmCz5jNjqngbft9PFVfcTYAZvZU5CacB5htzZKD4Ygcvcp1jGpl?comment_id=2361406007767224&__cft__[0]=AZjDRfzbc6_AFR_k_sZHeDVBbbQPPpzy9cCI0sP7yYAtkiH0R4QpugriYndlIz-VKB_f7JwwsmUdBjrw3MXirV7HVnMlgFfl7lhj3xcWcI-qZ3eKQH--1KwLdF-k00kgsMt6IMi_F-2rM9l-fsl3ad3dWOlNdJ0A_VRH3aLB_wxvjBU7ShhkD-SQQTo&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Autor @fansdestacados lunes, 21 de diciembre de 2026 a las 5:59 pm 1 día"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_teatros_municipales_lapaz",
@@ -23496,13 +22908,22 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/933598532_1182672374126256_4104254504019305_n.jpg?stp=dst-jpg_tt6&cstp=mx2001x2008&ctp=s720x720&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=LhCacUC7GwgQ7kNvwGu-y-r&_nc_oc=AdprIuGOxubBQyE4qXh6kWlKRAdaUJ7Jji3Q1B9zCiV-vYCXS-u0VJs_nvFhQxcoJbs&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&_nc_gid=VI4b66cS0q77uns6DmaMrQ&_nc_ss=7f389&oh=00_AQWw6Y0xlT1J5z18yxW1zxpOhS1L1jKL6eGQ99FIUmZcHA&oe=6B3141E6",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. NQW-QVP-FCTO Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/teatrosmunicipaleslapaz/posts/pfbid0Tf79g5AZf96sVTKGFuVPU9gtenYaBpLXVwLnbApu572KWaSSD9RduknwVjYLNKxDl?__cft__[0]=AZiK4oksyLTGCCU6IQ2Zi4ppTJdTUXMdZiC32JOedwoVoSPBcVZ1teYhUQSJ9WFhGT5sWQDJg6gfglvhmE0hFqfBRHZfFEYUJ6ENzduJjLpi8_E_Sn1qd3jke5D68BQ5yB42P5UgSH8_dHzpv3c3fUxFL9Sv-K_niuS-75CKjEBVyx9jJEqL1Huwqp4&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "¡ASÍ SE VIVE LA CHIWIÑA CULTURAL! L… Ver más ¡ASÍ SE VIVE LA CHIWIÑA CULTURAL! L… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_casa_cultura_cbba",
@@ -23615,22 +23036,13 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/936088295_1701152622051167_7772152369839469925_n.jpg?stp=dst-jpg_tt6&cstp=mx1334x1334&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=vZ660LaE-V4Q7kNvwEAOec7&_nc_oc=Adod4yK3Ge6l3YdAA3582abv-UvQMsWuH0PF-Zao5siFFNvLgXXQWw7rTafw-4le-JM&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=AcOsIVqTGU80_8qy8iMilw&_nc_ss=7f389&oh=00_AQVgQtn62oXB2dNhHCyj7REGv-LBzRmQjwrQa-EyUxGdMw&oe=6B30EF10",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_de_evento_en_el_texto",
-          "score": 34,
-          "category": "otro",
-          "url": "https://www.facebook.com/alianza.f.decochabamba/posts/1013731221799846:1013731221799846?__cft__[0]=AZg2AF0gJaUcyfXxgYvNCWRNlhZqHMwgjJGETzgob_dFnWV4ZbT6VGPbB7-nB2CcWfPolj6RXmnz-4jgvWQBkrPc27qBA58yVkhMfjyPAN4zECDnCJB33t4xqqS_5YTDXSllHBUjTr52YACLPJ9KCUSo5nzVE-XxtYF1Z2btSauq6NGAZBJfGB0lqC-96w&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "Alianza Francesa de Cochabamba actualizó su foto de portada. Contenido de IA 4 días, hace 4 días, ver publicación viernes, 18 de diciembre de 2026 a las 4:10 pm 4 días Todas las reacciones:"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_alianza_francesa_sucre",
@@ -23658,13 +23070,22 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/586261146_1305637234935722_8736594978086822173_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=BbHgjF00baAQ7kNvwGMcLlb&_nc_oc=AdpfsMO3cTTSOhE9xT9_IRktgY76bBEPBKU1jd7OMh5lhCQUg3P_Q2EB_gMH7Rn0mSU&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=SdQq7RN4QJ4THxv3eQG-sQ&_nc_ss=7f389&oh=00_AQXYVqwgacdd2POPP6TkMLkbkXXFmE2kSrM-CG38x2KxZA&oe=6B3121EF",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Centro de la Cultura Plurinacional Santa Cruz 37 mil seguidores • 369 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este mom'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/CCPSCZ/posts/pfbid0uL5RQ1ajD5ZAqv7BcL8YueYF52hDXNQr35NEX8BV6xZSCHf4NWNZgqSrudUg6RLol?__cft__[0]=AZgsqksXru-xZQKVCDDKhKt8gKDyPf1z1B6bIsIkQ7pFYlnTGoHIzgI-royPkaqlEbt82Zh4rB4ojtd3ovFij1Qf_yYt6SsE2CFMUr3HD1gi7op8_yP_9SrsjBMxgChZobwbGjf3ktckXx7hyRILtwlER025TmF_9xGILKBjQPDRl6D76wgIJ3VwM7E&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "#CCP l ¡La música nos reúne, el arte nos conecta!… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_casa_libertad",
@@ -23709,13 +23130,30 @@
       "tier": 2,
       "region": "Chuquisaca",
       "city": "Sucre",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/935261271_1653015470194613_4464795143282372642_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=px7rGr3J9HIQ7kNvwFB2sX0&_nc_oc=AdowHWVaBYnAnBm0B0KO6cVTgNHaJd2wrJ3ThS5kIcpdodsyapG1Z-yU4R-FyKgJZ4Q&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=zeLQqmN1dZT45k5o1oApMQ&_nc_ss=7f389&oh=00_AQVkTfqf643-Sqoy2uxHpqXvwc6luSFLBP76d2AvKh5tgg&oe=6B3137A4",
+      "status": "ok",
+      "raw_items": 2,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Universidad San Francisco Xavier de Chuquisaca 77 mil seguidores • 0 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este mome'"
+      "rejected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/FranciscoXavierCh/posts/pfbid02oUyiKWEMC5nY575oC6w5wc4zy4YnbhFJ7cxxuVLipntV3u4m8uYgRrCdgkoexCjCl?__cft__[0]=AZiMnruIlz6IfKzuAE1iY_X9oRgSc28bwbUVhHFQmz-qS50juJiy6RFfewrAVa7I2pWyUYhq-pzSr_qcdrsCsjU8ZIcu-2dSre6zRclJkW8cJfC8PWq9l8YcCHV6Pz3IDoUMocWa15kfx6pQ0eTj2W4xIlOPoPbk2QMHUZrmRwr0wslnmC2tbxAEsWU&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "¡CONVOCATORIA DOCENTE EXTRAORDINARIO 2027!… Ver más De que áreas por favor Ver más comentarios Esther Escalante Quiroga"
+        },
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.facebook.com/FranciscoXavierCh/posts/pfbid02oUyiKWEMC5nY575oC6w5wc4zy4YnbhFJ7cxxuVLipntV3u4m8uYgRrCdgkoexCjCl?comment_id=1182665317575365&__cft__[0]=AZiMnruIlz6IfKzuAE1iY_X9oRgSc28bwbUVhHFQmz-qS50juJiy6RFfewrAVa7I2pWyUYhq-pzSr_qcdrsCsjU8ZIcu-2dSre6zRclJkW8cJfC8PWq9l8YcCHV6Pz3IDoUMocWa15kfx6pQ0eTj2W4xIlOPoPbk2QMHUZrmRwr0wslnmC2tbxAEsWU&__tn__=R-R",
+          "has_image": false,
+          "text_preview": "De que áreas por favor Esther Escalante Quiroga"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_umsa",
@@ -23743,13 +23181,13 @@
       "tier": 2,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/937910890_1183267034287521_2722744067708302395_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=08qwuqWN7NEQ7kNvwGX7VkW&_nc_oc=AdoBuesYhXOFQU3w2mKfmULC5bqC5eyznW-SRxiAIeudesB2I_WEPUKHRRD5TrP9Fu8&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=SjQzZ1xfe_K7iCLU6UexeA&_nc_ss=7f389&oh=00_AQU1-5IyLf25drRXgNb6n0tkn7qOblUoVMMrVG5r9pXgeA&oe=6B30D6F3",
-      "status": "ok",
-      "raw_items": 1,
-      "events": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
+      "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": null
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_umss",
@@ -24312,38 +23750,13 @@
       "tier": 2,
       "region": "Chuquisaca",
       "city": "Sucre",
-      "icon_url": "https://sucre.bo/wp-content/uploads/2026/05/header_web_2026.png",
-      "status": "ok",
-      "raw_items": 6,
-      "events": 3,
-      "rejected": 3,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 30,
-          "category": "deporte",
-          "url": "https://sucre.bo/espectaculos-publicos/",
-          "has_image": true,
-          "text_preview": "Inicio / ESPECTÁCULOS PÚBLICOS ESPECTÁCULOS PÚBLICOS La Unidad de Espectáculos Públicos del municipio de Sucre procedió a intervenir la fiesta de un matrimonio por exceder el número de invitados, no cumplir normas de biosefuridad y la presencia de niños en esta actividad social, habiendo incumplido las ultimas disposiciones del COEM asi lo afirmo Wilma Bejarano responsable de la unidad de Espectác"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 24,
-          "category": "deporte",
-          "url": "https://sucre.bo/direccion-de-gestion-de-recursos-humanos/",
-          "has_image": false,
-          "text_preview": "Inicio / DIRECCIÓN DE GESTIÓN DE RECURSOS HUMANOS DIRECCIÓN DE GESTIÓN DE RECURSOS HUMANOS xoso tin chelsea thông tin chuyển nhượng câu lạc bộ bóng đá arsenal bóng đá atalanta bundesliga cầu thủ haaland UEFA everton xoso futebol ao vivo futemax multicanais onbet https://bsport.fit https://onbet88.ooo https://i9bet.biz https://hi88.ooo https://okvip.at https://f8bet.at https://fb88.cash https://vn8"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 24,
-          "category": "turismo",
-          "url": "https://sucre.bo/secretaria-municipal-turismo-cultura/",
-          "has_image": false,
-          "text_preview": "Inicio / SECRETARÍA MUNICIPAL DE TURISMO Y CULTURA SECRETARÍA MUNICIPAL DE TURISMO Y CULTURA DIRECCIÓN: Calle Argentina Nº 65 TELÉFONO: 64-69160 SECRETARIO : Lic. Oscar Alfaro Vega ￼ OBJETIVO GENERAL: Posicionar al Municipio de Sucre como el principal referente turístico y cultural del país en el marco de su riqueza patrimonial, histórica, arquitectónica, cultural, paleontológica, gastronómi"
-        }
-      ],
-      "error": null
+      "icon_url": null,
+      "status": "error",
+      "raw_items": 0,
+      "events": 0,
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "The read operation timed out"
     },
     {
       "id": "web_pando_oficial",
