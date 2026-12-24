@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:48:16-04:00",
+  "generated_at": "2026-12-23T21:33:58-04:00",
   "coverage": {
     "fuentes_totales": 70,
     "con_datos_alguna_vez": 68,
@@ -8,22 +8,20 @@
       "fb_ministerio_culturas"
     ],
     "bloqueadas_en_la_ultima_corrida": [
-      "fb_alianza_francesa_sucre",
       "fb_atb",
-      "fb_conciertos_bolivia",
+      "fb_festivales_eventos",
+      "fb_fexpocruz",
       "fb_gam_cbba",
       "fb_lostiempos",
       "fb_ministerio_culturas",
       "fb_municipio_lapaz",
-      "fb_municipio_sucre",
-      "fb_musef_lapaz",
       "fb_superticket",
       "fb_teatro_aire_libre",
       "fb_upsa"
     ],
     "con_fallos_persistentes": [],
-    "horas_promedio_sin_datos": 155.4,
-    "horas_maximo_sin_datos": 3013.6
+    "horas_promedio_sin_datos": 154.2,
+    "horas_maximo_sin_datos": 3018.4
   },
   "sources": [
     {
@@ -52,13 +50,30 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/462457642_859804826294020_4814248148126480600_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=dE_TE8-wA2EQ7kNvwFM8Ibq&_nc_oc=AdpfkIGIjViBDmNuM1QufCqy-V1IC2Nx9ssKc3N3i7GsWvTXFDsdWjQ0e8AESiOcxlg&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&_nc_gid=f9OoAK97iqsTJDoL52E_YA&_nc_ss=7f389&oh=00_AQXzBHtuGeCrfR608NgrAMJUgLaHBGLpyiMjgu1HkOvFNw&oe=6B324435",
+      "status": "ok",
+      "raw_items": 2,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Conciertos en Bolivia 58 mil seguidores • 4 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un er'"
+      "rejected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/ConciertosEnBolivia/videos/%EF%B8%8F-angela-leiva-comunicado-%EF%B8%8Freprogramaci%C3%B3n-de-los-shows-de-%C3%A1ngela-leiva-en-bolivi/1775908574245166/",
+          "has_image": true,
+          "text_preview": "ANGELA LEIVA COMUNICADO REPROGRAMACIÓN DE LOS SHOWS DE ÁNGELA LEIVA EN BOLIVIA … Ver más ANGELA LEIVA COMUNICADO REPROGRAMACIÓN DE LOS SHOWS DE ÁNGELA LEIVA EN BOLIVIA … Ver más Mejor que ni venga, hace dos años nos dejó plantados en la vendimia de Tarija Tenemos problemas para reproducir este video. Más información 4 mil Ver más comentarios Jatun Wasi"
+        },
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/1775908574245166/?comment_id=2796516497432934&__cft__[0]=AZgBv_VtwOyPWgznhEl3xPujmyhZhKcoVL89NygITlo25mkDnNgJAeIPNllIdfrtlzt44JSm1sjA6CFzWlZRXrOMPMK5YzlFL5dxU__qrnOSxlQtOehlfNkfE7luvuKCyOhdNkcjlsYeUb_nqIO_111MhdASyIEWm6KWwKKXBWqjwOhTge37Wsvxn8q48fngJxBm&__tn__=R-R",
+          "has_image": false,
+          "text_preview": "Mejor que ni venga, hace dos años nos dejó plantados en la vendimia de Tarija Jatun Wasi"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_eventos_bolivia",
@@ -87,12 +102,12 @@
       "region": "Bolivia",
       "city": null,
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Festivales & Eventos Bolivia 120 mil seguidores • 247 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deber'"
     },
     {
       "id": "fb_fexpocruz",
@@ -104,12 +119,12 @@
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. EQF-WUP-VXKF Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_teatro_aire_libre",
@@ -143,7 +158,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. VBF-XBS-ZNAH Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. QAB-ZZO-PPNR Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_amun_lapaz",
@@ -211,7 +226,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. KIV-ORX-CXUH Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. FIJ-UFK-OPHV Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_gob_cbba",
@@ -279,7 +294,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. SDG-SHA-VFBL Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. IGT-KRN-NXZE Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_opinion",
@@ -364,7 +379,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. CJE-BYD-PCUG Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? ATB Digital 10 mil seguidores • 113 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un error técn'"
     },
     {
       "id": "fb_bolivision",
@@ -534,7 +549,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. DLY-ELH-LGNJ Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. ERQ-WFR-ZOXV Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_fundacion_cultural_bcb",
@@ -613,13 +628,22 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-1/611473287_1348509667320096_817152790620105899_n.jpg?stp=dst-jpg_tt6&cstp=mx1250x1250&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=b0dG2Xhpjp0Q7kNvwE-BEY0&_nc_oc=Adopr-W0JWFtrEC7c3kfRJG_MOcaIh9bLmxC-RYV5Sv9PLl5FO58XNbx1Qzb-A9A9Vo&_nc_zt=24&_nc_ht=scontent-dfw5-2.xx&_nc_gid=L2kH1kB-mbyWt9TO17Xyaw&_nc_ss=7f389&oh=00_AQV07t0NGuWSsy37vOCE0mWvUeHp52DKVmU71qKbptRH9Q&oe=6B322C33",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. KDE-KFZ-EZZN Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/musef.lapaz.bolivia/posts/pfbid0wJkLn3hBqW3sAMNe9STzGdWVfjf3w5VQG4gspRx6dHcBbmNb2b7ZctkzNEtuPyusl?__cft__[0]=AZi4yFUZv5h52EUpY6YXhtmcEPd7nqoZoAtAcpruLVhsvF1xgxi3LdFSO-AP3q-9a1fX4gZ6fo02CA7yiv64fTGCgfb2f0HaEOjSr6gwobjulBQ7LhEngvmA2nrkGM--cJN0uLPf24wzFYF1CEkBH6bHO5lrKFjcl8XZjXNC5fCLQf_TDZHB7FAKQgg&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "#regalonavideño l ¡𝗘𝗹 𝗽𝗮𝘁𝗿𝗶𝗺𝗼𝗻𝗶𝗼 𝘁𝗮𝗺𝗯𝗶𝗲́𝗻 𝘀𝗲 𝗱𝗲𝘀𝗰𝘂𝗯𝗿𝗲 𝗲𝗻𝘁𝗿𝗲 𝗽𝗮́𝗴𝗶𝗻𝗮𝘀! Esta #Navidad, regala una oportunidad para… Ver más #regalonavideño l ¡𝗘𝗹 𝗽𝗮𝘁𝗿𝗶𝗺𝗼𝗻𝗶𝗼 𝘁𝗮𝗺𝗯𝗶𝗲́𝗻 𝘀𝗲 𝗱𝗲𝘀𝗰𝘂𝗯𝗿𝗲 𝗲𝗻𝘁𝗿𝗲 𝗽𝗮́𝗴𝗶𝗻𝗮𝘀! Esta #Navidad, regala una oportunidad para… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_casa_moneda_potosi",
@@ -664,13 +688,22 @@
       "tier": 2,
       "region": "Chuquisaca",
       "city": "Sucre",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/694281563_1411344157689364_143477987278375610_n.jpg?stp=dst-jpg_tt6&cstp=mx1181x1181&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=i2VNPnZ2rZkQ7kNvwEk3AFX&_nc_oc=AdqgBXdKMOtfJ-sMbaY9i7cbUt0PhkvRCSM5ElcQhnhV1zBHs75QyGmhnyupi3dUSv4&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=trsAtcfCunL2Da1OLei7gg&_nc_ss=7f389&oh=00_AQWL4iqvakWfhQfGvF2q2c6Tdr4a_wa1Ysz0WTOKF9O6tg&oe=6B324E78",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. AAH-QHI-EFCZ Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 12,
+          "category": "otro",
+          "url": "https://www.facebook.com/MunicipiodeSucreBolivia/posts/pfbid066YPBKhJu9j9n9QVg7fMVMtqqXsqWrPmkDnfzWmL5NNap9BPrqmA5U4BJWbnVfqVl?__cft__[0]=AZjjFsBQWbqdifxXbVCZPHPTsXdbHaeFNxi34nCat-U_1BERwHTHo_-proaULxHe9e0BBVDIRyPpwIfASkdu87l2XKZ--zhdn42LVz2El_xeSMnxQ7aQ5ENoy6K0R5ZsOCVMZ6Nvid_DKZ9Pc-CIlcdy8_qNPXen5YR0mySKV4rB-ewbuhX1xhOCqjk&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "¡LA MAGIA NAVIDEÑA LLEGA AL PALACETE EL GUEREO! C… Ver más ¡LA MAGIA NAVIDEÑA LLEGA AL PALACETE EL GUEREO! C… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_municipio_oruro",
@@ -681,30 +714,13 @@
       "tier": 2,
       "region": "Oruro",
       "city": "Oruro",
-      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/696282168_1306639911654685_7905006361365104235_n.avif?stp=dst-jpg_tt6&cstp=mx1344x1344&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=rJncLh0827gQ7kNvwFB83-V&_nc_oc=AdoI7Iau727n1fZ31CuUYIMT6u7VndK6T6WzGGnhFx7FjOtC11LlbjZRX062OoXuNYI&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=L4dwJsObzeWnU3IPVJHAJg&_nc_ss=7f389&oh=00_AQVViR0WFBHLl2FL6lRkHIYMqyydk6lo0DK88xLKyZdWfw&oe=6B3218BA",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/1194084566601521/?__cft__[0]=AZiWOFbPdKRLwGdk4fRVomMJ9i2W1h764O557MAepai-G9GqOcjD_TykgC5KE3kMiqR6KwxxJjgWLekkVuMwdtpgLA49gYLxWZeSr3zXeKQU7xFGGirDv0fbLKd72OK8J9LWOANTH5AgsZiHnb5ic3TKZIYnfJ7WjFO_XLUc3S6wwFkpbZ2IrWlfbb-TwvhDu8UU&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "¡IMPULSAMOS LA FORMACIÓN Y REINSERCIÓN SOCIAL A TRAVÉS DE LA GASTRONOMÍA!… Ver más @fansdestacados Tenemos problemas para reproducir este video. Más información 2,1 mil Ver más comentarios"
-        },
-        {
-          "reason": "sin_senal_de_evento_en_el_texto",
-          "score": 20,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/1194084566601521/?comment_id=1681580320425812&__cft__[0]=AZiWOFbPdKRLwGdk4fRVomMJ9i2W1h764O557MAepai-G9GqOcjD_TykgC5KE3kMiqR6KwxxJjgWLekkVuMwdtpgLA49gYLxWZeSr3zXeKQU7xFGGirDv0fbLKd72OK8J9LWOANTH5AgsZiHnb5ic3TKZIYnfJ7WjFO_XLUc3S6wwFkpbZ2IrWlfbb-TwvhDu8UU&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Autor @fansdestacados martes, 22 de diciembre de 2026 a las 7:32 pm 21 h"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_municipio_tarija",
@@ -766,30 +782,13 @@
       "tier": 2,
       "region": "Pando",
       "city": "Cobija",
-      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/935794258_1655079576652570_2667567844689837872_n.jpg?stp=dst-jpg_tt6&cstp=mx1772x1772&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=xWrLr45VUvMQ7kNvwG2XY1W&_nc_oc=AdpU-KbYsfBBowGrnhTFYHu_57ClJcHj43Ohq-hnRj3T4R_vEonRWNGTIt2dKWymgps&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=fW9MHl9Ry93Y1RNP0oWVbw&_nc_ss=7f389&oh=00_AQVNQvIfyVNrwQPwF0wBlJibA1jAMdJV3gJluq9DfNez_Q&oe=6B31F7D2",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 6,
-          "category": "otro",
-          "url": "https://www.facebook.com/cobija.gob/videos/-%F0%9D%97%96%F0%9D%97%A2%F0%9D%97%A0%F0%9D%97%A3%F0%9D%97%94%F0%9D%97%A5%F0%9D%97%A7%F0%9D%97%9C%F0%9D%97%A0%F0%9D%97%A2%F0%9D%97%A6-%F0%9D%97%98%F0%9D%97%9F-%F0%9D%97%98%F0%9D%97%A6%F0%9D%97%A3%C9%A9%CC%81%F0%9D%97%A5%F0%9D%97%9C%F0%9D%97%A7%F0%9D%97%A8-%F0%9D%97%A1%F0%9D%97%94%F0%9D%97%A9%F0%9D%97%9C%F0%9D%97%97%F0%9D%97%98%F0%9D%97%A1%CC%83%F0%9D%97%A2-%F0%9D%97%96%F0%9D%97%A2%F0%9D%97%A1-%F0%9D%97%A1%F0%9D%97%A8%F0%9D%97%98%F0%9D%97%A6%F0%9D%97%A7%F0%9D%97%A5%F0%9D%97%A2%F0%9D%97%A6-%F0%9D%97%99%F0%9D%97%A8%F0%9D%97%A1%F0%9D%97%96%F0%9D%97%9C%F0%9D%97%A2%F0%9D%97%A1%F0%9D%97%94%F0%9D%97%A5%F0%9D%97%9C%F0%9D%97%A2%F0%9D%97%A6-%F0%9D%97%A0%F0%9D%97%A8%F0%9D%97%A1%F0%9D%97%9C%F0%9D%97%96%F0%9D%97%9C%F0%9D%97%A3%F0%9D%97%94%F0%9D%97%9F%F0%9D%97%98%F0%9D%97%A6realiza/3799849503513171/",
-          "has_image": true,
-          "text_preview": "𝗖𝗢𝗠𝗣𝗔𝗥𝗧𝗜𝗠𝗢𝗦 𝗘𝗟 𝗘𝗦𝗣Ɩ́𝗥𝗜𝗧𝗨 𝗡𝗔𝗩𝗜𝗗𝗘𝗡̃𝗢 𝗖𝗢𝗡 𝗡𝗨𝗘𝗦𝗧𝗥𝗢𝗦 𝗙𝗨𝗡𝗖𝗜𝗢𝗡𝗔𝗥𝗜𝗢𝗦 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟𝗘𝗦 Realizamos la entrega de canastones navideños a los funcionari… Ver más 𝗖𝗢𝗠𝗣𝗔𝗥𝗧𝗜𝗠𝗢𝗦 𝗘𝗟 𝗘𝗦𝗣Ɩ́𝗥𝗜𝗧𝗨 𝗡𝗔𝗩𝗜𝗗𝗘𝗡̃𝗢 𝗖𝗢𝗡 𝗡𝗨𝗘𝗦𝗧𝗥𝗢𝗦 𝗙𝗨𝗡𝗖𝗜𝗢𝗡𝗔𝗥𝗜𝗢𝗦 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟𝗘𝗦 Realizamos la entrega de canastones navideños a los funcionari… Ver más Cuando hay buena administración, los beneficios llegan. ¡Felicitaciones al alcalde Diego Suarez y a todo su eq"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/3799849503513171/?comment_id=2708993659560353&__cft__[0]=AZiqAhZfp0LjBfXx7CfvSwjcpvze0G4QcSCHTaRjw3E9eVgkWudchlSH0PKzld9kChMf3RdveCB0FAePOhonfFVpGG7NF3ywZYM6vHq7rSA-oY9ShGq598EelHSep_oqgUEYOyXfbSPNHf2LdLkxlJ5wjU9R-7oKvfRqVTst9PeWd27ZNURMfP8cP2e325hoHMbh&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Cuando hay buena administración, los beneficios llegan. ¡Felicitaciones al alcalde Diego Suarez y a todo su equipo del Gobierno Autónomo Municipal de Cobija por su gestión y compromiso! Massiana Justiniano Aguilera"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_gob_chuquisaca",
@@ -902,13 +901,22 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/932734111_1644258207742391_6467725229540184818_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=uErjdKLd9NIQ7kNvwGNLcYn&_nc_oc=AdoGvn0V09jvy2o7Serp3FFbmz_MwHimY-IaoFhIo1zzFBHidnT6ycSI0nmLiMtwqgw&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=UG5GaHOgO18LFpl1uHeKyg&_nc_ss=7f389&oh=00_AQWChSd2X45rj7nXtCTnzHYKB941cHDgAJQgGJ0-TWkggQ&oe=6B32337B",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/feicobol/posts/pfbid02ah7doFbWTDwbP1FgyzpSMF6Lgv4tpQk2CnNPVVmLBK92vCxYHuicMD4vTcWJRVj2l?__cft__[0]=AZjvTiX-vkb3Hlc3l6BMIL0DuDf7l8JFPQM6zDhV2KygfEZyhf-M4PfjSrfZuUVi0thgPjOKnilC85IOAb9W9LsBkQInC6GbEFY7M6OvFsC0DDvDupOLQXMzCpzd63t9yDKeClOT3_Ba0Jgb1tzx6PiKG1ohu51M37-1GZ5g1X6PMA8yVKwqr0KDm4w&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "¡56 años impulsando el desarrollo del sector avícola!… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_espacio_patino_lapaz",
@@ -970,30 +978,13 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-1/327353662_741137784235064_8318577951319875007_n.png?stp=dst-png&cstp=mx626x626&ctp=s626x626&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=LjDxk4jWl7UQ7kNvwHZlTFE&_nc_oc=AdpKBfA-7IK1nQHTv9EJYpjyRdk93r8iX1tZ0MYfyil59L24wPa7s2Efbvu5uD6Aaus&_nc_zt=24&_nc_ht=scontent-sea5-2.xx&_nc_gid=KhU3QQRooIrYK_oMF1yy1w&_nc_ss=7f389&oh=00_AQUXRpd4LssGK6GFGcHskE3POAm4ymkTuuH0RN3jHQU27g&oe=6B31F487",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 14,
-          "category": "otro",
-          "url": "https://www.facebook.com/alcaldiadecochabamba/videos/gran-desfile-navide%C3%B1o-2026/1719184992992122/",
-          "has_image": true,
-          "text_preview": "¡Así vivimos el Gran Desfile Navideño en la Ciudad de la Navidad! Palco Oficial #ENV… Ver más ¡Así vivimos el Gran Desfile Navideño en la Ciudad de la Navidad! Palco Oficial #ENV… Ver más Belleza Tenemos problemas para reproducir este video. Más información 8,7 mil Ver más comentarios Edwin Perez"
-        },
-        {
-          "reason": "sin_senal_de_evento_en_el_texto",
-          "score": 28,
-          "category": "otro",
-          "url": "https://www.facebook.com/CasaDeLaCulturaCochabamba/videos/4716923788584966/?comment_id=1727256112242952&__cft__[0]=AZjotMU0iifyklGblBVssYLF6QUr-ugn4SoEn-c2q4SxFpPoVckZnhY5Xtw9hXibyaTzSSZDUNq2avKiOxa2zAiO2ElIIF4_bG5eKetMqN1uNBJFxPApCy4PCaJoe6yQYbsNgBQvuwjjhnnPn1IWmrcIyMmCOqJa2Kn5KuBw8DCRG6yT5WpnJcypcpwy9wcR3LQ&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Edwin Perez Belleza sábado, 19 de diciembre de 2026 a las 12:22 am 4 días"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_manzana1",
@@ -1106,13 +1097,22 @@
       "tier": 1,
       "region": "Chuquisaca",
       "city": "Sucre",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/341351281_688004476432014_2289124810583481295_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1638&ctp=p720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ys13r1lACZsQ7kNvwEQi0cE&_nc_oc=Ado0l6S_HvV6NdUKhyJ_mh-OrX1j3XStIi6RBuiBxSLg9sw7dJxklJ6EmFzDViAce4k&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=noRCQl0tsBqgMTiPcmmAtQ&_nc_ss=7f389&oh=00_AQUDAzxW8bWvFBqQuiDc016P1VAk_tGtjpQWR7gvY1sSAw&oe=6B325A12",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Alianza Francesa de Sucre 9,3 mil seguidores • 48 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/AlianzaFrancesaSucre/posts/pfbid06AakLpcyFE6dXkjcE5GAmwcD8FpRKDYWBdXzHokouMsfQBd19AeQjyTYZpyYme78l?__cft__[0]=AZgfDzRsucdS-ODudOGS7b6PFJLgt9L1f0UUKyEobHziwNSulwVw3rJwYpUsKGYHO6RYvDqTDE1cvGeX_od4n0mDQb6iGZS779kVcJOtP912gYB4Ux6ajbKmYcUnncHMfaUAaHESQkQI80kFvkC7XT2WKrlBgdVQ8gNm_GqcOgLYCXVJBE52Lio6Cco&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "¡NO TE PIERDAS EL ÚLTIMO KARAOKE DEL AÑO! Despidamos el año entre música, alegría y buenos momentos en la Alianza Francesa de Sucre. J… Ver más ¡NO TE PIERDAS EL ÚLTIMO KARAOKE DEL AÑO! Despidamos el año entre música, alegría y buenos momentos en la Alianza Francesa de Sucre. J… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_centro_cultura_scz",
@@ -1140,13 +1140,22 @@
       "tier": 1,
       "region": "Chuquisaca",
       "city": "Sucre",
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/582058306_1391603512975262_5999329598034278471_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1600&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=g5pMzbzT9KQQ7kNvwF0f05p&_nc_oc=AdqQrzD9QyXHjKjjNO8XssyL2tqGPNytlDELhOvvO62KdA-GXmwJlm5VqwDUD3efE_o&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=ADaCK0msTglwEYCUYtc8Mw&_nc_ss=7f389&oh=00_AQUhaflNCcVvxnuuVaYwQigprI_BVyb2HmErXytSLwhYGQ&oe=6B325FB7",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/1949035589786195/?__cft__[0]=AZi7Kg-FBhQghb24rriv2w4rly5fIkSfkaJLB2as40-SBzXU71sozd3U6-1upYMn6b9GMdim9xVflFTwStzQ9ElYjTJZGmxGU9-aFP4RY2_fvmMjnUM6y_wTGTN9E-0I_tIycJdWwm2Jycjqe2_UxQb_rGo_aW-cs9dXlI1gtBK7k8NuO0Er0jQ7Yr1HDW4ceDcE&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "#CDL | La tradición cristiana señala que poco después de recibir la visita del ángel Gabriel, María fue a visitar a su prima Isabel. Este episodio, conocido como \"La Vi… Ver más Tenemos problemas para reproducir este video. Más información"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_musef_sucre",
@@ -1242,22 +1251,13 @@
       "tier": 2,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/617019717_1330584559113506_6635883657143889082_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=iBDU638_tKwQ7kNvwGDK-FF&_nc_oc=AdpwbTlWuQKVsdYiRu1XlWhdmUMRU7nuSlybOWtmxw-b858rbQi9b0KGk_qOVE0aGo4&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=8sNA8HHYNcwXUE4E9zPnwQ&_nc_ss=7f389&oh=00_AQVasKSF5YSYv1V3jOgT4shO9MQ8jee-trtaVJehTf-twA&oe=6B31EAB2",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 14,
-          "category": "otro",
-          "url": "https://www.facebook.com/UCB.BOLIVIA/posts/pfbid0bshYEWq34g42R8Qv1tPXKCNbZkuaFfz3TUJKcECweLdfnVigfqR8BmQGvcfZksBCl?__cft__[0]=AZj1C1ix4VwmcopytqQkk-zpBreOL08Q7Ljy0JtYPKV_YbznbJB9nrjkd5rzwht74efp81fMNMDqscmGEzdQkppzK30pU5wzs6qbXulG4nDeKPoKqERNumxpD86VVLUDHufRIGmJqp7PDu8_S83piKJO1F9dU_EfIx27XEkC9jCjDSYthni1M2A-9ds&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "¡El futuro de la ingeniería empieza cuando te atreves a experimentar! … Ver más"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_upsa",
@@ -1274,7 +1274,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. TFS-JVZ-YAHM Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Universidad Privada de Santa Cruz de la Sierra - UPSA 77 mil seguidores • 190 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en '"
     },
     {
       "id": "web_superticket",
@@ -1287,23 +1287,15 @@
       "city": null,
       "icon_url": "https://superticket.bo/media/configuracion/favicon.ico",
       "status": "ok",
-      "raw_items": 5,
+      "raw_items": 4,
       "events": 3,
-      "rejected": 2,
+      "rejected": 1,
       "rejected_samples": [
         {
           "reason": "sin_fecha_ni_enlace_de_evento",
           "score": 0,
           "category": "otro",
           "url": "https://superticket.bo/",
-          "has_image": true,
-          "text_preview": "sobre Nosotros × Cerrar Preguntas Frecuentes × No encuentro mis entradas ¿Cómo puedo recuperarlas? Haz click en el menú Atención al Cliente y sigue las instrucciones. ¡Gracias por visitar Superticket.bo! Aquí te presentamos algunas preguntas y respuestas frecuentes relacionadas con la compra de entradas en nuestro sitio web: 1. ¿Cómo puedo comprar entradas en Superticket.bo? Para comprar entradas "
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "concierto",
-          "url": "https://superticket.bo/Amaru-en-concierto--Despidiendo-el-Ano/",
           "has_image": true,
           "text_preview": "sobre Nosotros × Cerrar Preguntas Frecuentes × No encuentro mis entradas ¿Cómo puedo recuperarlas? Haz click en el menú Atención al Cliente y sigue las instrucciones. ¡Gracias por visitar Superticket.bo! Aquí te presentamos algunas preguntas y respuestas frecuentes relacionadas con la compra de entradas en nuestro sitio web: 1. ¿Cómo puedo comprar entradas en Superticket.bo? Para comprar entradas "
         }
@@ -1712,8 +1704,8 @@
       "city": "Tarija",
       "icon_url": "https://www.tarija.gob.bo/templates/tarija/images/nuevo.png",
       "status": "ok",
-      "raw_items": 6,
-      "events": 0,
+      "raw_items": 7,
+      "events": 1,
       "rejected": 6,
       "rejected_samples": [
         {
