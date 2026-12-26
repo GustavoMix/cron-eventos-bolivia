@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:16:28-04:00",
+  "generated_at": "2026-12-26T06:01:11-04:00",
   "coverage": {
     "fuentes_totales": 70,
     "con_datos_alguna_vez": 68,
@@ -8,10 +8,7 @@
       "fb_ministerio_culturas"
     ],
     "bloqueadas_en_la_ultima_corrida": [
-      "fb_alianza_francesa_cbba",
-      "fb_alianza_francesa_lapaz",
-      "fb_crc_lapaz",
-      "fb_eldeber",
+      "fb_anf",
       "fb_gam_cbba",
       "fb_gob_scz",
       "fb_lostiempos",
@@ -22,8 +19,8 @@
       "fb_teatros_municipales_lapaz"
     ],
     "con_fallos_persistentes": [],
-    "horas_promedio_sin_datos": 156.4,
-    "horas_maximo_sin_datos": 3066.1
+    "horas_promedio_sin_datos": 154.9,
+    "horas_maximo_sin_datos": 3074.8
   },
   "sources": [
     {
@@ -52,13 +49,30 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-1/462457642_859804826294020_4814248148126480600_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=rWyBb3PDGgsQ7kNvwFKjmmb&_nc_oc=Adp4aLrj-HIbKpYcuvRPP9WeoEth8fshh3b3Hci1BTPGsTm7YQQc1PRaXg3LU8pvghg&_nc_zt=24&_nc_ht=scontent-sea5-2.xx&_nc_gid=S78MXb-wJmWol8fFqenKsQ&_nc_ss=7f389&oh=00_AQVeS8HbG7NKBlfwdzi8dqueQ9gwJlmMhlqTaOa_Q-XZnQ&oe=6B3557B5",
+      "status": "ok",
+      "raw_items": 2,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/ConciertosEnBolivia/videos/%EF%B8%8F-angela-leiva-comunicado-%EF%B8%8Freprogramaci%C3%B3n-de-los-shows-de-%C3%A1ngela-leiva-en-bolivi/1775908574245166/",
+          "has_image": true,
+          "text_preview": "ANGELA LEIVA COMUNICADO REPROGRAMACIÓN DE LOS SHOWS DE ÁNGELA LEIVA EN BOLIVIA … Ver más ANGELA LEIVA COMUNICADO REPROGRAMACIÓN DE LOS SHOWS DE ÁNGELA LEIVA EN BOLIVIA … Ver más Mejor que ni venga, hace dos años nos dejó plantados en la vendimia de Tarija Tenemos problemas para reproducir este video. Más información 4 mil Ver más comentarios Jatun Wasi"
+        },
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/1775908574245166/?comment_id=2796516497432934&__cft__[0]=AZigZ3Z99BQAnmcxKSxAq94WVc-HMlWY4P69K7I8xDT76uRVJO48JHXTaQjVGp1y_vjobeel5HeYmUpqthsa0grAM9JVzdw6FY6u-CwE0j4UxD7ITUUx-3-KR8kFZxYUSpcJUe_rLlUBROHP8vB1FeO0-JyRqCCAxP4FH1V4xXMUOBbP1UcaichYtRL98Axmno33&__tn__=R-R",
+          "has_image": false,
+          "text_preview": "Mejor que ni venga, hace dos años nos dejó plantados en la vendimia de Tarija Jatun Wasi"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_eventos_bolivia",
@@ -103,22 +117,13 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/338229643_1211163509516371_2419743537821606186_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=aCopKT_FmWgQ7kNvwHNYkJW&_nc_oc=AdqmhZBNAJ_XH8Pc3qFFSaiLWbe9nrE-f0kNozpVqPsMHV5m_LraDHILkZ5i0MDy1NQ&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=_F9g5MPwiKmOEW_XINiFRg&_nc_ss=7f389&oh=00_AQXqN0yBum9vVoyovOk_k5AbjpjNua7sPJGE32HjPFKyqw&oe=6B34DF50",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_de_evento_en_el_texto",
-          "score": 34,
-          "category": "otro",
-          "url": "https://www.facebook.com/Fexpocruz/posts/pfbid0WEj4RS573MqDNZ4AjZBGX1k1ooATWweHfmNJpDYH4KeF9X94XhncuNFYR21LvhQ4l?__cft__[0]=AZhAZiYD3EgaEeaHmXP2X-3-GjWdJYDLIvmN0onSxM8YomEa2IprthbjBmj3g0roH1HYMlvvZ0kTN_VFiUCaQDLZqABOHAwRNPLLRcgwR5afkRIWbRFf2vrpjGhcgs6ZNwoFb9O1qUbHr5r8D89n21hu-rCVqiz230g2WflA5YvKqATdOTPdaStLfsY&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "Las cuentas que tienen una insignia de verificación se autenticaron y pueden pertenecer a suscriptores de Meta Verified o a personas o marcas destacadas. 1 día, hace un día, ver publicación jueves, 24 de diciembre de 2026 a las 7:30 am 1 día Feliz Navidad! … Ver más Todas las reacciones:"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_teatro_aire_libre",
@@ -152,7 +157,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. JZH-TIU-NEUR Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. UXR-KDI-ETOA Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_amun_lapaz",
@@ -220,7 +225,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. SVP-VSX-RVHQ Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. WHO-API-VMMQ Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_gob_cbba",
@@ -271,7 +276,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. BCL-OUL-AHRN Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. LGF-QMO-YUIM Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_lostiempos",
@@ -288,7 +293,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. DAU-TII-ZPBV Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. DEA-MGY-NRAL Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_opinion",
@@ -316,13 +321,30 @@
       "tier": 3,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/909387956_1637550955066687_1434031219653542318_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=KhSq2buxhkMQ7kNvwGdPQMi&_nc_oc=AdrOoS0AHfTxw6wBNX6Q9YkhMK90AFhNPP83lB3jmhatBcqLpM4qWDbcGLCHoCPqaoM&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=Xl04PCT_fp4fP0L8hQ2u-Q&_nc_ss=7f389&oh=00_AQVP52ujEUjpIPmuz0qlYuOMwHeO0DN5UQb9hbTcV4VcxA&oe=6B35722F",
+      "status": "ok",
+      "raw_items": 2,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? EL DEBER 3,3 mill. seguidores • 11 seguidos Más Publicaciones Información Reels Fotos Seguidos Esta página no está disponible en este momento Puede deberse a un er'"
+      "rejected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 0,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/4678867972361385/?__cft__[0]=AZgxWP19lHuzvsOZ6LhYrVVl7Kcdg2gYSKASbi9yHkEvfTR8hkp6y26IYo7V1KyeupT6koG0O15uezrd6GR-oVaRuact-exa27VKKIPnwuy7Nl_tVeLfcYTp8L24uMqENu7kJp4WJYg2kH6VPisnLCYSGHNYAl2lQc6oJxRc-biBvbN69JCbdAEkyXMaA1KnKGxI&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "Unidades de bomberos trabajan arduamente para contener las llamas en una vivienda ubicada en la calle Ayacucho, centro de la ciudad. Los bomberos trabajaron más de una … Ver más El perrito..!!! Como sta ? Tenemos problemas para reproducir este video. Más información 41 mil Ver más comentarios Luis Fernando Contreras"
+        },
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 0,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/4678867972361385/?comment_id=1709573174083438&__cft__[0]=AZgxWP19lHuzvsOZ6LhYrVVl7Kcdg2gYSKASbi9yHkEvfTR8hkp6y26IYo7V1KyeupT6koG0O15uezrd6GR-oVaRuact-exa27VKKIPnwuy7Nl_tVeLfcYTp8L24uMqENu7kJp4WJYg2kH6VPisnLCYSGHNYAl2lQc6oJxRc-biBvbN69JCbdAEkyXMaA1KnKGxI&__tn__=R-R",
+          "has_image": false,
+          "text_preview": "El perrito..!!! Como sta ? Luis Fernando Contreras"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_reduno",
@@ -453,12 +475,12 @@
       "region": "Bolivia",
       "city": null,
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? ANF Noticias Fides 448 mil seguidores • 184 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un er'"
     },
     {
       "id": "fb_rtp",
@@ -469,13 +491,22 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/449981739_785364213791880_8203762920756596729_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=Wck5qSqUf6UQ7kNvwHpzIzj&_nc_oc=AdrI6gC7zHqmML86qPHlnbhLFPyn2XPSoyntTKcU_TSxzRjPEsDMSiTM1Kzusfz4G30&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=vf4O5vDPgJeCgZdnb637uA&_nc_ss=7f389&oh=00_AQWMyEoX4lp6liMlmjUw3K5DLbcD1ydezWn4uPGphel4kA&oe=6B3552C5",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 6,
+          "category": "otro",
+          "url": "https://www.facebook.com/rtpbolivia/posts/pfbid027HzwUhj7RmiARKerw74syFSX4soRbsjsu91XX84EcabYaHcJut3gLZR9BMXsTKFwl?__cft__[0]=AZgEnMF7M5ZFdHKfej2-kv6yeVJEVEvHWgpzRC0LH5GKhExKRSMYdNHT-Xs3EZ5TKuUklTF1N3yLH0e07bZWIMMwmbUjBtmPoIN456ZZrIIl9gogWCtnGJQDNELFGkXvELOXcOn-1RS69Vj6ajJYd8eQkS1ZEpqVuCQ2oxa3xSsMv7akv71oq0MyIi4&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "#RTPInforma Alerta naranja en seis departamentos por desbordes… Ver más #RTPInforma Alerta naranja en seis departamentos por desbordes… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_abya_yala",
@@ -543,7 +574,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. UGG-CBW-JCSM Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. GVJ-ZFZ-SGHJ Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_fundacion_cultural_bcb",
@@ -639,22 +670,13 @@
       "tier": 1,
       "region": "Potosí",
       "city": "Potosí",
-      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/748745859_1475576784610073_3589186367146427662_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=d9RdL_epzNcQ7kNvwFqTXd7&_nc_oc=AdprVY7Keeym8rFjN5P4-J4j0q9NnBCGuaqxdY8P-HqyfOLOaCdtG3mxVT3NgQi8_WU&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=6BVR0Co0eR0zRzSaz0m96A&_nc_ss=7f389&oh=00_AQU6boBXPkFWw5U9hoSue3Ol01Ks_-KLZT_MGC8oH8VzqQ&oe=6B34E6CF",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 8,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/1551263426895241/?__cft__[0]=AZg1RBm_dZOQYmt-iaWQGOeG7Xy45K3s4BdROFZjZNhTZHXszmDK9fw1Ag63FV68_DrCvbX645NDl9EXg6aiy6MnjmOOI0ozStcMb_9LcMmxNacwUpdx5YIm1pDEVTlAeqFabbV1w27647vTk1aehTHuuvh5CUiDUan8FWEbv8ruBZjAZprfnzU1Nqm45WBkEbXE&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "Monedas llenas de historia que cruzaron fronteras y siglos. … Ver más Monedas llenas de historia que cruzaron fronteras y siglos. … Ver más Tenemos problemas para reproducir este video. Más información 8,1 mil"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_crc_lapaz",
@@ -665,13 +687,22 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/489903616_1266244638844403_1058528984042186093_n.jpg?stp=dst-jpg_tt6&cstp=mx930x930&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=IGtiDop3J54Q7kNvwH9R3HU&_nc_oc=Adq6HrF7wW_pPSNBMrE6J83lwMltrt2ZsJXHMq7VGwC_oxdP9Ce3VbGpXyfjFNznDuQ&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=zFxucMZUZogu4riyKtUglA&_nc_ss=7f389&oh=00_AQWO8fR8tD7dqa2urXcwjLWu_UGJWMtO4JSFE1K5DMLF6w&oe=6B357E12",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. PUQ-WWX-EHRQ Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/2095121017866730/?__cft__[0]=AZgOpQWIdms_JOpP7lxPdauu3Ggw3v03Ub2Zz3HAX8NOV0qKjHx-wiiXTaXHr7Rv4JXS5F9Rr75JljFrq6iENJ-Pb-PdSZ0PhG7zU8u3JIeTaVFjqoBCkd8D2o9rL-i2cluAA24FdlBw2k5obVDF1rpU5dAlsaFNOQGExtUc7z1xs2or99OJZNDegO-l7NSzDLlG&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "#CRC | ¡Feliz Navidad y Prospero Año Nuevo! … Ver más Tenemos problemas para reproducir este video. Más información 20 mil"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_municipio_sucre",
@@ -852,30 +883,13 @@
       "tier": 2,
       "region": "Beni",
       "city": null,
-      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/701636457_1015000024522833_2512050596104306509_n.jpg?stp=dst-jpg_tt6&cstp=mx516x509&ctp=s516x509&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=9_dpTEHR4GUQ7kNvwEtEQ0S&_nc_oc=Adqs67XNAuNzgiOxeXVMqxdE5s9QIsCdbIuFYvdgUB13wtshV6QLc5-KmA10XzmKc6k&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=NrIUR1UUeOgVkvEgQf5kDQ&_nc_ss=7f389&oh=00_AQW34eC49qgAM8CP8lZpfbGtXoDp8Tsx5iVH4xycCis0nw&oe=6B34D3E9",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 6,
-          "category": "otro",
-          "url": "https://www.facebook.com/GobernacionDelBeni/posts/1689887975362010:1689887975362010?__cft__[0]=AZhBoDEGLLG5ubeShwl-REVddMFKsgWY1IDL-shRAmqo9JY8GtmCfxzLcXIkt4hUWkx1Iv_ZYiEroLNF8ZT_rxfjPcmLBDIEIzhNUteOTrc7cSk4BxWAT-oJdHq9l2s6UsxRtsZwi0SDwN-LsKeyJCEZ8ealPyhOMwyPtSANL9p8ql07aB_gKUIav7Vdig&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "Lluvia de bendiciones para el Dr Alejandro Unzueta y toda su familia por tan noble gesto que tiene con toda la gente Dios derrame lluvias de bendiciones Ver más comentarios Dalon Duran Lluvia de bendiciones para el Dr Alejandro Unzueta y toda su familia por tan noble gesto que tiene con toda la gente Dios derrame lluvias de bendiciones"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/GobernacionDelBeni/",
-          "has_image": false,
-          "text_preview": "Lluvia de bendiciones para el Dr Alejandro Unzueta y toda su familia por tan noble gesto que tiene con toda la gente Dios derrame lluvias de bendiciones Dalon Duran Lluvia de bendiciones para el Dr Alejandro Unzueta y toda su familia por tan noble gesto que tiene con toda la gente Dios derrame lluvias de bendiciones"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_fipaz",
@@ -903,13 +917,30 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/932734111_1644258207742391_6467725229540184818_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=T6BrySp2y1oQ7kNvwFmHOBe&_nc_oc=AdrIYmqpXHsui8kK-ODaRTzAiYwWRyXGg4xD_BvAEdZ61DEUkIzU5VcvzCHJkxtGmek&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=uBUIdhHy9lFwNGj4yCR-bA&_nc_ss=7f389&oh=00_AQWOdsEVbSCpYrmpun-9K6X9O5SDSvdu9K4y0BWiqtIeIg&oe=6B3546FB",
+      "status": "ok",
+      "raw_items": 2,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 30,
+          "category": "feria",
+          "url": "https://www.facebook.com/feicobol/videos/detr%C3%A1s-de-cada-feria-de-cada-proyecto-y-de-cada-logro-hay-un-equipo-que-trabaja-/2289143748700642/",
+          "has_image": true,
+          "text_preview": "Detrás de cada feria, de cada proyecto y de cada logro, hay un equipo que trabaja con el corazón. En esta Navidad, quienes formamos parte de la familia FEICOBOL queremos agradecer a todos los que... Detrás de cada feria, de cada proyecto y de cada logro, hay un equipo que trabaja con el corazón. En esta Navidad, quienes formamos parte de la familia..."
+        },
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/2289143748700642/?comment_id=1161869000010289&__cft__[0]=AZjXyZFAcGsW8YcZi5-K0Gmr5LWOKXWqmElLhXG-W8k0VOpbZ63l1svzeRVnnN6vXuWHu_JA7D7820bnTmQh-p9AgMg7iR9y3eOUCDOVgqa0umgE6DS7cEi5zJGPQ3AyoN5Ticufh91FZ1ma8nVpEVcwU3nUolFD_8qmGkVG7OwqEmbf3DaUx_APHZKNwa07d4To&__tn__=R-R",
+          "has_image": false,
+          "text_preview": "Grande Eunice, ¡Felicidades!!!. Jorge G Perez Salvatierra"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_espacio_patino_lapaz",
@@ -937,13 +968,22 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/931335380_1609916517843532_7378418668914311655_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=n7DV6rj25ygQ7kNvwFnneaM&_nc_oc=AdpWJIToiJa3LlA9HCYKCWCsd6W5NcLvNFwdEiixaHi1tV4jLnc7kwzRTNnLS_e-r4k&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=wY4Jj0CSaJPSOgl0qBqQiA&_nc_ss=7f389&oh=00_AQUllPryByZXpu8bOpQldpEAPdvRrH36oe2m6A89H6BzUQ&oe=6B3574F0",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Alianza Francesa de La Paz 46 mil seguidores • 123 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse '"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/1655044605932707/?__cft__[0]=AZgmUcSR0hI35wcxyCnVGhFPNKdSQS2ieeYGeAyaQMCMz2MqhyqJabM53xpwSBmcAP5xmIpJ43Aw_Q-UOMsnE9gl5odDxuP0-EltiFYIXKjsNvKoVTC5s_pFjwoKhbgWt0357n5tuj6OmPbEQsuq_VAHc2XFb0S0eUEyIcFOLTgme11-F1ki9CdXAdaTEOZ4CHKJ&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "Este año 2026 llega a su fin, y nuestro director, Matthieu Bernard, tiene un mensaje especial para ustedes.… Ver más Tenemos problemas para reproducir este video. Más información 1,6 mil"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_teatros_municipales_lapaz",
@@ -960,7 +1000,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Ciudad Cultural, Turismo de Altura y Economía Naranja 47 mil seguidores • 341 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en '"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. UVJ-WPG-MPCK Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_casa_cultura_cbba",
@@ -994,7 +1034,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. TUN-IAE-URDY Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Manzana 1 Espacio de Arte 24 mil seguidores • 77 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a '"
     },
     {
       "id": "fb_casa_melchor_pinto",
@@ -1073,13 +1113,22 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/936088295_1701152622051167_7772152369839469925_n.jpg?stp=dst-jpg_tt6&cstp=mx1334x1334&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=eszgf3lPDD0Q7kNvwGOsBkm&_nc_oc=AdrPzQzNDlHOmDRLyCUZsdDHwq3Zf2llJfectNuoz3jEVe6_Y4IsFZmnPsMn8vrQp2k&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=JtnqUfRu-zv-el95NY7aFg&_nc_ss=7f389&oh=00_AQVyEe7Dxilo9C91m5UKw2jiZs0SdDvHjP_T_aHoOhYsUg&oe=6B355410",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Alianza Francesa de Cochabamba 28 mil seguidores • 235 seguidos Más Publicaciones Información Reels Fotos Seguidos Esta página no está disponible en este momento P'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_de_evento_en_el_texto",
+          "score": 34,
+          "category": "otro",
+          "url": "https://www.facebook.com/alianza.f.decochabamba/posts/1013731221799846:1013731221799846?__cft__[0]=AZjdlt5NEWuhHVBJ2wPZuHIWW6iZSjSCMLusOu026ubRhCPcaDIoriVffQtdB1HY7BiCn5HCaUtJjE1uNk7yWrKh3taAGWs3XooEiUGyFa6gCe7EuaOxr0ZmKN_ejaq97nDIJF4v5mEI1_oJBN6f3bSbXySHt7UYxm0tPad8SjxAu9St3hE7j2BHoNcHDA&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "Alianza Francesa de Cochabamba actualizó su foto de portada. Contenido de IA 18 de diciembre a las 4:10 pm, ver publicación viernes, 18 de diciembre de 2026 a las 4:10 pm 18 de diciembre a las 4:10 pm Todas las reacciones:"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_alianza_francesa_sucre",
@@ -1107,30 +1156,13 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-1/586261146_1305637234935722_8736594978086822173_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=mDrwmIeeLHgQ7kNvwHhTCWa&_nc_oc=AdqDMNxoF4Y9jyn7Eva_tfVQ-pUuPQrr7aQaf2KVUBL01R-XyX613NDqYx2hLefDxpY&_nc_zt=24&_nc_ht=scontent-sea5-2.xx&_nc_gid=ZynwMvfXtOnj46FsgMT5eg&_nc_ss=7f389&oh=00_AQUbAoNLZKvqbCvRPpVOXcoenqCfwUzFSFPpfYGd_hrxBg&oe=6B34DE2F",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 30,
-          "category": "literatura",
-          "url": "https://www.facebook.com/CCPSCZ/videos/felices-fiestas-queridos-amigos-y-amigasgracias-por-tanto/2454004832094350/",
-          "has_image": true,
-          "text_preview": "Felices fiestas, queridos amigos y amigas!!… Ver más Me recuerdo el centro cultural muy bien Me gustan tus exhibiciones y la biblioteca. Feliz Navidad de Alemania Klaus Tenemos problemas para reproducir este video. Más información Klaus Heuer Me recuerdo el centro cultural muy bien Me gustan tus exhibiciones y la biblioteca. Feliz Navidad de Alemania Klaus"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 24,
-          "category": "literatura",
-          "url": "https://www.facebook.com/reel/2454004832094350/?comment_id=1529762279031811&__cft__[0]=AZjKt5dmh7hho5BAgIfr-4_HopSDrCpNQu8qw3cpMXkLwuPlsr_ITd_SvBDziGoKmpo01hAbgvu1TWWFvh88Ay-ApAJIj0EEQrVbx22OBrI_iBszuNtHZq-Jfx-vyl-J126qsGC-SMiZ_W7kd6fcTKqSfH6ANmS5MbqBFPc2VICUz43cXITQdQpHu8OqwYhxm0AW&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Me recuerdo el centro cultural muy bien Me gustan tus exhibiciones y la biblioteca. Feliz Navidad de Alemania Klaus Klaus Heuer Me recuerdo el centro cultural muy bien Me gustan tus exhibiciones y la biblioteca. Feliz Navidad de Alemania Klaus"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_casa_libertad",
@@ -1369,7 +1401,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
+      "error": "[Errno 101] Network is unreachable"
     },
     {
       "id": "web_agenda_jiwaki",
@@ -1813,12 +1845,12 @@
       "region": "Pando",
       "city": "Cobija",
       "icon_url": null,
-      "status": "ok",
+      "status": "error",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": null
+      "error": "[Errno 101] Network is unreachable"
     }
   ]
 }
