@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-27T01:49:05-04:00",
+  "generated_at": "2026-12-27T09:19:41-04:00",
   "timezone": "America/La_Paz",
   "summary": {
     "events_total": 69,
@@ -68,13 +68,13 @@
         "count": 7
       },
       {
-        "key": "concierto",
-        "label": "Conciertos",
-        "count": 5
-      },
-      {
         "key": "exposicion",
         "label": "Exposiciones",
+        "count": 6
+      },
+      {
+        "key": "concierto",
+        "label": "Conciertos",
         "count": 5
       },
       {
@@ -83,14 +83,14 @@
         "count": 5
       },
       {
-        "key": "otro",
-        "label": "Otros",
-        "count": 4
-      },
-      {
         "key": "danza",
         "label": "Danza",
         "count": 4
+      },
+      {
+        "key": "otro",
+        "label": "Otros",
+        "count": 3
       },
       {
         "key": "teatro",
@@ -248,7 +248,7 @@
       {
         "key": "gratis",
         "label": "Gratis",
-        "count": 4
+        "count": 5
       },
       {
         "key": "pagado",
@@ -258,7 +258,7 @@
       {
         "key": "por_confirmar",
         "label": "Precio por confirmar",
-        "count": 44
+        "count": 43
       }
     ],
     "media": [
@@ -335,6 +335,11 @@
         "count": 2
       },
       {
+        "key": "ArteCruceño",
+        "label": "ArteCruceño",
+        "count": 2
+      },
+      {
         "key": "BAFOPAZ",
         "label": "BAFOPAZ",
         "count": 1
@@ -388,11 +393,6 @@
         "key": "cochabamba_bolivia",
         "label": "cochabamba_bolivia",
         "count": 1
-      },
-      {
-        "key": "aprenderfrancés",
-        "label": "aprenderfrancés",
-        "count": 1
       }
     ],
     "source_classes": [
@@ -440,7 +440,8 @@
       "evt_dea592c7788fb3",
       "evt_f00b6b3b9d40e1",
       "evt_ba15d62df4cd50",
-      "evt_b97f0ee05c975b"
+      "evt_b97f0ee05c975b",
+      "evt_056af454b5acfd"
     ],
     "featured": [
       "evt_8f850d45480b96",
@@ -467,7 +468,7 @@
       "events_with_image": 11,
       "events_with_video": 2,
       "sources_total": 26,
-      "sources_ok": 2
+      "sources_ok": 5
     },
     "Cochabamba": {
       "events_total": 25,
@@ -475,7 +476,7 @@
       "events_with_image": 25,
       "events_with_video": 0,
       "sources_total": 13,
-      "sources_ok": 3
+      "sources_ok": 4
     },
     "Santa Cruz": {
       "events_total": 14,
@@ -483,7 +484,7 @@
       "events_with_image": 6,
       "events_with_video": 2,
       "sources_total": 13,
-      "sources_ok": 2
+      "sources_ok": 3
     },
     "Chuquisaca": {
       "events_total": 8,
@@ -507,7 +508,7 @@
       "events_with_image": 3,
       "events_with_video": 0,
       "sources_total": 3,
-      "sources_ok": 1
+      "sources_ok": 0
     },
     "Tarija": {
       "events_total": 3,
@@ -572,9 +573,9 @@
     },
     "exposicion": {
       "label": "Exposiciones",
-      "events_total": 5,
-      "events_upcoming": 5,
-      "events_with_image": 5,
+      "events_total": 6,
+      "events_upcoming": 6,
+      "events_with_image": 6,
       "events_with_video": 0
     },
     "feria": {
@@ -607,9 +608,9 @@
     },
     "otro": {
       "label": "Otros",
-      "events_total": 9,
-      "events_upcoming": 4,
-      "events_with_image": 4,
+      "events_total": 8,
+      "events_upcoming": 3,
+      "events_with_image": 3,
       "events_with_video": 0
     },
     "taller": {
@@ -3228,14 +3229,14 @@
     },
     {
       "event_id": "evt_056af454b5acfd",
-      "title": "¡PARA CELEBRAR FIN DE AÑO EN GRANDE! El viernes 18 de diciembre, a las 19.30, Manzana 1 Espacio de Arte inaugurará…",
-      "category": "otro",
-      "category_label": "Otros",
-      "starts_at": "2027-12-18T19:30:00-04:00",
-      "starts_at_ms": 1829172600000,
+      "title": "Manzana 1 Espacio de Arte",
+      "category": "exposicion",
+      "category_label": "Exposiciones",
+      "starts_at": "2027-12-18T22:00:00-04:00",
+      "starts_at_ms": 1829181600000,
       "ends_at_ms": null,
       "multi_day": false,
-      "display_date": "Sábado 18 de diciembre · 19:30",
+      "display_date": "Sábado 18 de diciembre · 22:00",
       "lifecycle": "proximo",
       "lifecycle_label": "Próximos",
       "days_until": 356,
@@ -3243,13 +3244,13 @@
       "city": "Santa Cruz de la Sierra",
       "department": "Santa Cruz",
       "venue": "Manzana Uno Espacio de Arte",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/937525826_2007193583656673_3414475636766048923_n.png?stp=dst-jpg_tt6&cstp=mx1240x1654&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TKLxVlGkg6wQ7kNvwHTHu4P&_nc_oc=AdqQGHRhHgo3SK3vg1yGuBAUftPldUS7rN6-6ny-XeFwiX7_raeHpGeDcSIxkxPRXQg&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=CfQUAih5AKkonGao1mDC5A&_nc_ss=7f389&oh=00_AQWwmC0CsmoJiot4aG-U2tbsFWpk8L6cnyIUZcYhS1mp8g&oe=6B2FEDE8",
+      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.99422-6/980482613_1537472434928466_5046807694761202466_n.png?stp=dst-jpg_tt6&cstp=mx1120x1600&ctp=p600x600&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=73VkpgjNOLMQ7kNvwHjxiV2&_nc_oc=Adrj4n3P4KDeaB9v-5ZX1m-BwyvQ0aRLuBTjqUqY0-s0dL_EA0q7vQp68U1MnfbPMdE&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=ydFhvi0EdfIKbyfEVrypiA&_nc_ss=7f389&oh=00_AQZ4AguHzR5tu93FEMZNjsZ7ZiSQBzH0z8_WVjoO1MrEqw&oe=6B36D47B",
       "has_video": false,
       "video_thumbnail_url": null,
-      "is_free": false,
+      "is_free": true,
       "price_from": null,
       "currency": null,
-      "price_label": null,
+      "price_label": "Entrada libre",
       "organizer": null,
       "showtimes": [],
       "formats": [],
@@ -3259,7 +3260,7 @@
       "age_restriction": null,
       "director": null,
       "cast": [],
-      "quality_score": 65,
+      "quality_score": 73,
       "is_featured": true,
       "status": "programado",
       "source_count": 1
