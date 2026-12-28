@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:32:50-04:00",
+  "generated_at": "2026-12-28T18:32:34-04:00",
   "coverage": {
     "fuentes_totales": 70,
     "con_datos_alguna_vez": 68,
@@ -8,23 +8,24 @@
       "fb_ministerio_culturas"
     ],
     "bloqueadas_en_la_ultima_corrida": [
+      "fb_feicobol",
       "fb_fundacion_cultural_bcb",
       "fb_gam_cbba",
       "fb_gob_chuquisaca",
-      "fb_gob_oruro",
       "fb_gob_pando",
       "fb_gob_scz",
       "fb_goethe_lapaz",
       "fb_lostiempos",
       "fb_ministerio_culturas",
+      "fb_municipio_cobija",
       "fb_municipio_lapaz",
       "fb_musef_sucre",
       "fb_teatro_aire_libre",
       "fb_upsa"
     ],
     "con_fallos_persistentes": [],
-    "horas_promedio_sin_datos": 168.0,
-    "horas_maximo_sin_datos": 3124.4
+    "horas_promedio_sin_datos": 176.2,
+    "horas_maximo_sin_datos": 3135.4
   },
   "sources": [
     {
@@ -36,22 +37,13 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/649265397_1361213112701626_279211760252970058_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1600&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=XFXV7M5y-6MQ7kNvwFWfvEF&_nc_oc=AdrDpgFDzeiZE4bdp8l3lVv5Y9bMu5Gd-UzA4x0epZBfWFoNh5BlRa_cuJaFU3xuHOg&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=I0OxRVi5b00RSPJ8fJfyIg&_nc_ss=7f389&oh=00_AQYVgSLS_tug21fE1QKVCOYAdzOV3d7brxg0Ubf07ejohA&oe=6B38091A",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_de_evento_en_el_texto",
-          "score": 48,
-          "category": "otro",
-          "url": "https://www.facebook.com/SuperTicketBol/posts/pfbid025dEvcqx6QkKSKJDGtCM8Ai6yu9CXJLGfd9a61dx59vYk7d2S9Hkgaxaz4mruRSHcl?__cft__[0]=AZgCrsQfHYVzNReMHP2NneYNWAh1eyPly0ziepHIVf_OLeWRyzaoxpcehs6PKxk6Bc3ESaBpjsiPz2Kmn-TzMVbw4Oc1ykEU-GI3vE8yoV1nffkCXOdYLhwHRB28wqEFd0bzKvL9P2GQuGzuP8lGxnGtr-eQ-KLm-CyO9V9iCxyI81csHDNItw8AW6k&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "**¡TRINIDAD, LA DIVERSIÓN PARA LOS MÁS PEQUEÑOS ES HOY!** ¡… Ver más **¡TRINIDAD, LA DIVERSIÓN PARA LOS MÁS PEQUEÑOS ES HOY!** ¡… Ver más"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_conciertos_bolivia",
@@ -62,13 +54,30 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/462457642_859804826294020_4814248148126480600_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=RoBBudNrdZsQ7kNvwHaacu3&_nc_oc=AdoFvXhi_Ik8bgyi-BmNwdy04FcAf6q_A78C-l2ZCdiF0p5sDGC_ogdOyA7FgyM8t-0&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&_nc_gid=E2IPjxb3sb3xJg4pTP7kYg&_nc_ss=7f389&oh=00_AQYAxoJiHoLGX2ZfufIal04xrbZTk-Eu9nX4SF8gsGpmGA&oe=6B38A375",
+      "status": "ok",
+      "raw_items": 2,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/ConciertosEnBolivia/videos/%EF%B8%8F-angela-leiva-comunicado-%EF%B8%8Freprogramaci%C3%B3n-de-los-shows-de-%C3%A1ngela-leiva-en-bolivi/1775908574245166/",
+          "has_image": true,
+          "text_preview": "ANGELA LEIVA COMUNICADO REPROGRAMACIÓN DE LOS SHOWS DE ÁNGELA LEIVA EN BOLIVIA … Ver más ANGELA LEIVA COMUNICADO REPROGRAMACIÓN DE LOS SHOWS DE ÁNGELA LEIVA EN BOLIVIA … Ver más Mejor que ni venga, hace dos años nos dejó plantados en la vendimia de Tarija Tenemos problemas para reproducir este video. Más información 4,1 mil Ver más comentarios Jatun Wasi"
+        },
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/1775908574245166/?comment_id=2796516497432934&__cft__[0]=AZiP40nxIHZLVBojDcdX_l7u-lqBuoURp-kQAX-FuEcFD95mMIh7jdI3fdnySGyjfC0H6Me9tcqiYedjWkOxnG_i22kxf2AmnrPjUtlQZhzMgVA4-2PYGC6rD23WPxUaGSQrMmbAjRyDrSUJ_8HIcul-uXk7qKf2Ui4xlzzslfz10C-J3h0Mhyqp2foCnzNJ7w1M&__tn__=R-R",
+          "has_image": false,
+          "text_preview": "Mejor que ni venga, hace dos años nos dejó plantados en la vendimia de Tarija Jatun Wasi"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_eventos_bolivia",
@@ -153,7 +162,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. LZK-SQV-KCXY Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. LUE-SVC-GJOL Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_amun_lapaz",
@@ -221,7 +230,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. ZTF-JJX-BKHG Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. MSC-DSV-BGDM Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_gob_cbba",
@@ -272,7 +281,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. XLR-GHD-PIWP Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. HXV-OJP-UOSS Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_lostiempos",
@@ -289,7 +298,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. QQJ-RKV-INVC Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. IKJ-FMZ-HWAE Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_opinion",
@@ -544,7 +553,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. WDJ-DAX-NBJI Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. YJV-NQA-SNOA Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_fundacion_cultural_bcb",
@@ -760,12 +769,12 @@
       "region": "Pando",
       "city": "Cobija",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Gobierno Autónomo Municipal de Cobija 21 mil seguidores • 235 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Pue'"
     },
     {
       "id": "fb_gob_chuquisaca",
@@ -793,13 +802,30 @@
       "tier": 2,
       "region": "Oruro",
       "city": null,
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/778591269_1072985949000809_2565901179950577949_n.jpg?stp=dst-jpg_tt6&cstp=mx1772x1772&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=D50gPrW9Cw8Q7kNvwHaZhpZ&_nc_oc=AdoAWHH6uUfeKo-AMPX4deybYaSBYeq9yE7CDBffzgrMZEK2ZqovLCMJvuYO77ZfQiE&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=SfN_ujGR-C1pgbQhT9G6rg&_nc_ss=7f389&oh=00_AQYczlJ_FNnQUGVMKoJgNzKzoxde9IQrRlzQtsuPX1gmnw&oe=6B38B6FA",
+      "status": "ok",
+      "raw_items": 2,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Gobierno Autónomo Departamental de Oruro - Bolivia 34 mil seguidores • 2 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este '"
+      "rejected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 6,
+          "category": "otro",
+          "url": "https://www.facebook.com/GobernacionDeOruro/posts/pfbid0RTYyAmUQMvxLggiP4SjRhfdYz4f42vNecs4SAPPp4kDZCedXRgqyut11dYSAnLvnl?__cft__[0]=AZgyCK164TDCmr4IBICVaAPU4W7jVNcS8BDxczYDqpnsC2ai1YUbW5g4shYz2w3tvSCce3MU8pPakouBX8mUX2q43GOQo86KrZcEZ_kHuFk_Woip3MkQqzr_PlzvsgmaAeocP5ewqsFiINt0C_TRC_qCCNohN6SaSKT0kvm7VlVVU-474H_oWD8dzyg&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "¡Más de 2,5 millones en seguridad ciudadana!… Ver más fortaleciendo la seguridad ciudadana, a seguir adelante Ver más comentarios Henry Arias"
+        },
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 0,
+          "category": "otro",
+          "url": "https://www.facebook.com/GobernacionDeOruro/posts/pfbid0RTYyAmUQMvxLggiP4SjRhfdYz4f42vNecs4SAPPp4kDZCedXRgqyut11dYSAnLvnl?comment_id=1184944984019278&__cft__[0]=AZgyCK164TDCmr4IBICVaAPU4W7jVNcS8BDxczYDqpnsC2ai1YUbW5g4shYz2w3tvSCce3MU8pPakouBX8mUX2q43GOQo86KrZcEZ_kHuFk_Woip3MkQqzr_PlzvsgmaAeocP5ewqsFiINt0C_TRC_qCCNohN6SaSKT0kvm7VlVVU-474H_oWD8dzyg&__tn__=R-R",
+          "has_image": false,
+          "text_preview": "fortaleciendo la seguridad ciudadana, a seguir adelante Henry Arias"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_gob_tarija",
@@ -810,30 +836,13 @@
       "tier": 2,
       "region": "Tarija",
       "city": null,
-      "icon_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-1/731983808_1441149184717130_4007396620923000011_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=5lIvlvmeY3wQ7kNvwGZDR09&_nc_oc=AdqHfVCphGOaYnvURkEqmcMoTp9rB2lCJ2pixQ8lLMuK04VTYMgyCAa8YWbvgOesSMA&_nc_zt=24&_nc_ht=scontent-dfw6-1.xx&_nc_gid=E64yrmlp1zK1e8g5mDvmkQ&_nc_ss=7f389&oh=00_AQbXvIZq6j7RNGmwG64g4WYyBqS-NjZniBJjBZqbsLN56g&oe=6B3808E7",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/30020632277530891/?__cft__[0]=AZgwO00aHqcitfblI9EKiMcftLjfM-ADH-VEmYFPDRM68QY-DcE07r2gdqhhBuBgLR3WFdd0iMISFhPG7T6upxMI1eNDO2s2ePdCn0qPap2Kw22drGF8I-Mioeoc8sBGHveBZ7h06ZN1FXveUMNQWV-39iGDl0k-IUy22SDA2Xfuf9lH_F4YffTVrnLiMqpTeIH-&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "Avanzamos con la entrega de las canastas alimentarias para más de 40.000 adultos mayores de Tarija.… Ver más Felicidades x su trabajo...hubieron muchisimas abuelitas y no ha sido fácil x el tiempo de espera. Sin embargo se vieron caritas felices y seguro q para la próxima gestión va ser mucho mejor... Tenemos problemas para reproducir este video. Más información 6,9 mil Ver más comentarios Paulina"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/30020632277530891/?comment_id=2563260037531946&__cft__[0]=AZgwO00aHqcitfblI9EKiMcftLjfM-ADH-VEmYFPDRM68QY-DcE07r2gdqhhBuBgLR3WFdd0iMISFhPG7T6upxMI1eNDO2s2ePdCn0qPap2Kw22drGF8I-Mioeoc8sBGHveBZ7h06ZN1FXveUMNQWV-39iGDl0k-IUy22SDA2Xfuf9lH_F4YffTVrnLiMqpTeIH-&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Felicidades x su trabajo...hubieron muchisimas abuelitas y no ha sido fácil x el tiempo de espera. Sin embargo se vieron caritas felices y seguro q para la próxima gestión va ser mucho mejor... Paulina Cov"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_gob_pando",
@@ -896,12 +905,12 @@
       "region": "Cochabamba",
       "city": "Cochabamba",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Feicobol 165 mil seguidores • 257 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un error técnic'"
     },
     {
       "id": "fb_espacio_patino_lapaz",
@@ -1014,22 +1023,13 @@
       "tier": 1,
       "region": "Tarija",
       "city": "Tarija",
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/798489092_1355294500088623_9185179381364929842_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=8Vp96CKfblYQ7kNvwEnmieY&_nc_oc=AdqjcFrFtBpHTD636ajZqsYbW1iJmuWpPsbUwHMY4zD5_RyTlK9FUaeA0GvbLoppD2U&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=5MFqO35GRB7x-BVJnYNI-w&_nc_ss=7f389&oh=00_AQaSMdp_PN6mm_McLRlQzr0a0iuFg8gb78vLtbBlqBbwHQ&oe=6B380A2A",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "relevancia_insuficiente",
-          "score": 50,
-          "category": "turismo",
-          "url": "https://es-la.facebook.com/login",
-          "has_image": true,
-          "text_preview": "La Dirección de Cultura y Patrimonio les desea una Feliz Navidad y un próspero Año Nuevo 2027. Que estas fiestas nos inspiren a seguir fortaleciendo nuestra identida… Ver más Feliz Navidad y Próspero 2027, Tarija! En estas fiestas no queremos hablar solo de cifras. Queremos hablar de personas. Porque la verdadera riqueza de nuestro departa… Ver más Feliz Navidad y Próspero 2027, Tarija! En estas f"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_fundacion_patino_cbba",
@@ -1063,7 +1063,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Goethe-Institut La Paz 31 mil seguidores • 188 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. PEH-EBC-IRFO Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_alianza_francesa_cbba",
@@ -1148,7 +1148,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? MUSEF Regional Sucre 4,2 mil seguidores • 17 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un e'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. QLL-FJV-HAHW Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_usfx",
@@ -1680,8 +1680,8 @@
       "city": "Tarija",
       "icon_url": "https://www.tarija.gob.bo/templates/tarija/images/nuevo.png",
       "status": "ok",
-      "raw_items": 7,
-      "events": 1,
+      "raw_items": 6,
+      "events": 0,
       "rejected": 6,
       "rejected_samples": [
         {
