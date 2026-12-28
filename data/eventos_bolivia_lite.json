@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-27T15:51:36-04:00",
+  "generated_at": "2026-12-27T21:09:22-04:00",
   "timezone": "America/La_Paz",
   "summary": {
-    "events_total": 69,
+    "events_total": 70,
     "events_today": 1
   },
   "filters": {
@@ -93,14 +93,14 @@
         "count": 3
       },
       {
-        "key": "teatro",
-        "label": "Teatro",
+        "key": "cine",
+        "label": "Cine",
         "count": 3
       },
       {
-        "key": "cine",
-        "label": "Cine",
-        "count": 2
+        "key": "teatro",
+        "label": "Teatro",
+        "count": 3
       },
       {
         "key": "taller",
@@ -142,7 +142,7 @@
       {
         "key": "La Paz",
         "label": "La Paz",
-        "count": 11
+        "count": 12
       },
       {
         "key": "Sucre",
@@ -187,14 +187,14 @@
         "count": 25
       },
       {
-        "key": "Santa Cruz",
-        "label": "Santa Cruz",
+        "key": "La Paz",
+        "label": "La Paz",
         "count": 13
       },
       {
-        "key": "La Paz",
-        "label": "La Paz",
-        "count": 12
+        "key": "Santa Cruz",
+        "label": "Santa Cruz",
+        "count": 13
       },
       {
         "key": "Chuquisaca",
@@ -231,17 +231,17 @@
       {
         "key": "esta_semana",
         "label": "Esta semana",
-        "count": 8
+        "count": 9
       },
       {
         "key": "este_mes",
         "label": "Este mes",
-        "count": 11
+        "count": 12
       },
       {
         "key": "todos",
         "label": "Todos",
-        "count": 69
+        "count": 70
       }
     ],
     "price": [
@@ -258,14 +258,14 @@
       {
         "key": "por_confirmar",
         "label": "Precio por confirmar",
-        "count": 43
+        "count": 44
       }
     ],
     "media": [
       {
         "key": "con_foto",
         "label": "Con foto",
-        "count": 59
+        "count": 60
       },
       {
         "key": "con_video",
@@ -404,7 +404,7 @@
       {
         "key": "venue",
         "label": "venue",
-        "count": 17
+        "count": 18
       },
       {
         "key": "cultura_oficial",
@@ -432,7 +432,9 @@
     "today": [
       "evt_8f850d45480b96"
     ],
-    "tomorrow": [],
+    "tomorrow": [
+      "evt_dd54552cb20b44"
+    ],
     "this_weekend": [
       "evt_8f850d45480b96"
     ],
@@ -463,12 +465,12 @@
   },
   "coverage_by_department": {
     "La Paz": {
-      "events_total": 13,
-      "events_upcoming": 12,
-      "events_with_image": 11,
+      "events_total": 14,
+      "events_upcoming": 13,
+      "events_with_image": 12,
       "events_with_video": 2,
       "sources_total": 26,
-      "sources_ok": 4
+      "sources_ok": 5
     },
     "Cochabamba": {
       "events_total": 25,
@@ -476,7 +478,7 @@
       "events_with_image": 25,
       "events_with_video": 0,
       "sources_total": 13,
-      "sources_ok": 3
+      "sources_ok": 4
     },
     "Santa Cruz": {
       "events_total": 14,
@@ -484,7 +486,7 @@
       "events_with_image": 6,
       "events_with_video": 2,
       "sources_total": 13,
-      "sources_ok": 3
+      "sources_ok": 2
     },
     "Chuquisaca": {
       "events_total": 8,
@@ -538,9 +540,9 @@
   "coverage_by_category": {
     "cine": {
       "label": "Cine",
-      "events_total": 3,
-      "events_upcoming": 2,
-      "events_with_image": 2,
+      "events_total": 4,
+      "events_upcoming": 3,
+      "events_with_image": 3,
       "events_with_video": 0
     },
     "concierto": {
@@ -678,6 +680,44 @@
       "cast": [],
       "quality_score": 78,
       "is_featured": true,
+      "status": "programado",
+      "source_count": 1
+    },
+    {
+      "event_id": "evt_dd54552cb20b44",
+      "title": "El impactante y demoledor documental NAZA llega mañana a nuestro especial de lo mejor del año. Ven a Cinemateca…",
+      "category": "cine",
+      "category_label": "Cine",
+      "starts_at": "2026-12-28T00:00:00-04:00",
+      "starts_at_ms": 1798430400000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Lunes 28 de diciembre",
+      "lifecycle": "proximo",
+      "lifecycle_label": "Próximos",
+      "days_until": 1,
+      "is_upcoming": true,
+      "city": "La Paz",
+      "department": "La Paz",
+      "venue": null,
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/989384160_1695740462231251_486693252908032694_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=w-TliyaEtAcQ7kNvwHKmJ7W&_nc_oc=AdpcX-gJBhNSvhHztRBVaOBf-hcaFJMWyJXKxBZEpK5OHZXY6uU8XbeYcv20ZqmJrcc&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=oieGxZujLj-l4Eqozgk2iQ&_nc_ss=7f389&oh=00_AQY0Viw3OA13VQkDAHUZ321EkwmA-Gnlzx72ktXyolFDmQ&oe=6B378A73",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 55,
+      "is_featured": false,
       "status": "programado",
       "source_count": 1
     },
