@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:07:20-04:00",
+  "generated_at": "2026-12-30T19:44:11-04:00",
   "coverage": {
     "fuentes_totales": 70,
     "con_datos_alguna_vez": 68,
@@ -9,21 +9,23 @@
     ],
     "bloqueadas_en_la_ultima_corrida": [
       "fb_abya_yala",
-      "fb_festivales_eventos",
+      "fb_casa_cultura_cbba",
+      "fb_espacio_patino_lapaz",
       "fb_fipaz",
       "fb_gam_cbba",
       "fb_gamscs",
-      "fb_gob_cbba",
       "fb_gob_scz",
       "fb_lostiempos",
       "fb_ministerio_culturas",
       "fb_municipio_lapaz",
+      "fb_superticket",
       "fb_teatro_aire_libre",
+      "fb_teatros_municipales_lapaz",
       "fb_umsa"
     ],
     "con_fallos_persistentes": [],
-    "horas_promedio_sin_datos": 182.6,
-    "horas_maximo_sin_datos": 3177.9
+    "horas_promedio_sin_datos": 184.7,
+    "horas_maximo_sin_datos": 3184.6
   },
   "sources": [
     {
@@ -36,12 +38,12 @@
       "region": "Bolivia",
       "city": null,
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? SuperTicket 140 mil seguidores • 217 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un error téc'"
     },
     {
       "id": "fb_conciertos_bolivia",
@@ -69,22 +71,13 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/326302764_1301891790661238_494645145659689936_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1946&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=kjs4NWBpDXcQ7kNvwHDwlNR&_nc_oc=Adqw7UB_4Q0MMpheRimSBKSO_cG6Q6UEgzM9uKB2hSS43-_id7MPUzsmf2egQNib0Yw&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=0y6qO5eLyw76TjgH-f3nMg&_nc_ss=7f389&oh=00_AQaXxAiL-6z5AdfCxoZAYDKq9CnbVI6xx1xzINJh5-jCiQ&oe=6B3AFDF6",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 8,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/1573529954800458/?__cft__[0]=AZjzQQs1R4X6abPS0ZNqCKP2usCascoAfkkUX3X_mp9IAjswozPX2eBebFHAKE3T4CtaP4ckdZgQD63TYkTk3rskUdKnAVuMRoxy_mek9rVM8A-6OYqQrK7MM8l9_eEXFhNAr8fnuZnYMf1f_JJ8UR2RxaGdV5ARzF1ZDnY5V-h1LUsFrv3QgyKd0ZjSAG9DxSiD&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "Steve Aoki ya está en #Bolivia!!! M… Ver más Steve Aoki ya está en #Bolivia!!! M… Ver más Tenemos problemas para reproducir este video. Más información 1,1 mil"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_festivales_eventos",
@@ -95,13 +88,22 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/456708984_923624456475497_4741253631361604860_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=BIvEuATnYDQQ7kNvwEdjFZH&_nc_oc=AdpwHjrsoQ4ueGus1K17QyO72hjvWG-Py2ECqrbuQ1RSfjxL_eeHgA6m5IVewGKg3cA&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=QfttNHJyyiTPDpT-lnpIHQ&_nc_ss=7f389&oh=00_AQZiwMtWl0pRxGRjfKAieTS2iepsp9V6mKnpqtXyGTdzsg&oe=6B3B4F03",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Festivales & Eventos Bolivia 120 mil seguidores • 247 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deber'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/1736404487425826/?__cft__[0]=AZjEeGKOm0wPCZkGRZlh4CGpdhjO40VarTRxu_o1dMd-1i56Bio5gSKVDOS-vfXodDS1Fk6y66WTIditAgVGjhyKcN6oijE2wJ_3c0gEVVJwmBM20R2T8yW09t32Tj3cM1Uqt9cRCC07xOYMj54FMFp7T0FhE2khGgkL-ZTc7w_vH-5VAvR7A6VAni9yFImFs2ur&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "Cuánto vacío hay en esta habitación tanta pasión colgada en la pared Ricardo Montaner #b… Ver más Cuánto vacío hay en esta habitación tanta pasión colgada en la pared Ricardo Montaner #b… Ver más Tenemos problemas para reproducir este video. Más información"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_fexpocruz",
@@ -152,7 +154,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. OWC-RYV-ANCJ Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. WJN-EYH-YWHY Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_amun_lapaz",
@@ -220,7 +222,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. TYQ-GWP-SSLP Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. RJU-FEQ-GUGQ Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_gob_cbba",
@@ -231,13 +233,22 @@
       "tier": 2,
       "region": "Cochabamba",
       "city": null,
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/279669759_364273245744401_480300021015194641_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1280&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=e08Nm4NwR7UQ7kNvwG43ex9&_nc_oc=AdrKvW-jMC0YBbUpXdYv54WGP3ogOiK2y5SnHUMEo6qW27Co7OnMb6_CC7wAEi3Ocfg&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&_nc_gid=KcTYKBT-8-rbnpEKW-9HDg&_nc_ss=7f389&oh=00_AQZTbf02Q0VNnto1a12U75pXDQZM7IjMLScWV7Y4iPyURg&oe=6B3B7A17",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. PBE-WMC-QNQT Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 0,
+          "category": "otro",
+          "url": "https://www.facebook.com/GobernacionDeCochabamba/videos/1185902154165487/?__cft__[0]=AZiQb2kTKMN-vz4GrH1Z5dOpgagz_IkylJvIXwSpyFyacJefAyMXaMxVwwQNENjnWUVNRSI0VuBKHROmzF9-Yxqh6dKLFxIHiN-jrSPjGSBV2mtmiDRhgOAkJSitpTSo38vRpKJbutxuL4RscuwgqvWrpxwq8r2-90pjOxK-BDODPWtS5HiwEQTnASNHLfk0nTw&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "Construcción del Pavimento Rígido Senda B Calamina - Municipio de Chimore. Tenemos problemas para reproducir este video. Más información"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_gamscs",
@@ -254,7 +265,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. MPF-ZEG-WAML Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. MXM-ITC-AQSO Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_gob_scz",
@@ -271,7 +282,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. CSX-RFH-VDIN Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. CSA-BJU-DQUV Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_lostiempos",
@@ -288,7 +299,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. QUQ-AHB-TPXX Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. CAX-FCH-WSPJ Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_opinion",
@@ -384,30 +395,13 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/445368692_847415944090863_7823262783277165368_n.jpg?stp=dst-jpg_tt6&cstp=mx800x792&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=Drylcj1rZ1wQ7kNvwHa8FV1&_nc_oc=AdpwqxiNguzNKUSPZKxwKIhed1vS-hmh5XBYsZJQ1rd-LSjVwjMEe0PvuqDOm4FkVHA&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=sQWX_aarpfNfVDA6anm9wQ&_nc_ss=7f389&oh=00_AQbjiRPylZoxi-s4oU20XpJwdO_ftOoLyT_0JD7oaIeaiA&oe=6B3B270C",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 6,
-          "category": "otro",
-          "url": "https://www.facebook.com/NoticiasBolivision/posts/pfbid02SRuSy4aMKumd9J2xrQVp8Ca2kPnDXCZTrgDWuEMAHdA1uHNutFAruZEK44iYddbtl?__cft__[0]=AZh3tgMkh_IMHGx5de6thxRQ6bwEvFOXqVMg6MBPUEZQXaASHKC7r9wGoOZnOYIGiNp3BMngAHJWdgJv33-dG_W9h6N6UCJx3UMw-8NxTT127S4X15b6OY0KKcBqiYdT1UYrdAH-EUckfpPgLb8vfon00HFsZhCwmFB3O95haE_9thtfoRhhushjav8&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "Rodrigo Paz llevó un mensaje sobre la situación política y económica de Bolivia hasta Estados Unidos. Durante su intervención en el Escudo de las Américas, hizo una com… Ver más lunthata... REDBOLIVISION.TV.BO Rodrigo Paz compara la situación de Bolivia con Cuba y habla de libertad y democracia Ver más comentarios Armando Paredes"
-        },
-        {
-          "reason": "sin_senal_de_evento_en_el_texto",
-          "score": 48,
-          "category": "otro",
-          "url": "https://www.facebook.com/NoticiasBolivision/posts/pfbid02SRuSy4aMKumd9J2xrQVp8Ca2kPnDXCZTrgDWuEMAHdA1uHNutFAruZEK44iYddbtl?comment_id=1857676132020841&__cft__[0]=AZh3tgMkh_IMHGx5de6thxRQ6bwEvFOXqVMg6MBPUEZQXaASHKC7r9wGoOZnOYIGiNp3BMngAHJWdgJv33-dG_W9h6N6UCJx3UMw-8NxTT127S4X15b6OY0KKcBqiYdT1UYrdAH-EUckfpPgLb8vfon00HFsZhCwmFB3O95haE_9thtfoRhhushjav8&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Armando Paredes lunthata... miércoles, 30 de diciembre de 2026 a las 12:29 pm 34 min"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_erbol",
@@ -504,12 +498,12 @@
       "region": "La Paz",
       "city": "La Paz",
       "icon_url": null,
-      "status": "blocked",
+      "status": "skipped",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Abya Yala Tv - Bolivia 153 mil seguidores • 249 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a u'"
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_eldeber_radio",
@@ -560,7 +554,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. TCP-JFA-UHHL Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. YVU-GJV-JCOO Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_fundacion_cultural_bcb",
@@ -639,30 +633,13 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/611473287_1348509667320096_817152790620105899_n.jpg?stp=dst-jpg_tt6&cstp=mx1250x1250&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=OlCibo8-a1EQ7kNvwH52bhL&_nc_oc=Adoz5k6syiQ_TDgqYqPeDC7pYov1MvTADduwVPkCuX3--r3Srcxms69Y-6w3hNBbN4Q&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=j5D1cN9dr7vJGjSz6my1ow&_nc_ss=7f389&oh=00_AQYbW0-mlZw-dxZvft5Qs-J8JUzh5U4MjphW-15K1xE-Vg&oe=6B3AF633",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 8,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/1889693412048619/?__cft__[0]=AZicwfn2Wr66q0W0Zo8pkcW9g8amgB9zs5EnRSLPFjZPrNNcnI9kGafidAwSFhP891niLKLo7893VGCSJ6cbfMX2if5EldMvOLM728Vjp3KWucTs_tv83d6OmVLGBJQ5BWXwdS_q7LroEziiGBCKdffRXMjQfTjTavmAs7rAmsJrfmwPJMamHX_M0e05rmChTN3f&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "Cada instrumento guarda una voz y una memoria. Acompaña a Richard Mujica, nuestro Jefe de Investigación en un recorrido por piezas sonoras que resguarda el MUSEF y d… Ver más Cada instrumento guarda una voz y una memoria. Acompaña a Richard Mujica, nuestro Jefe de Investigación en un recorrido por piezas sonoras que resguarda el MUSEF y d… Ver más Se llama paychachi Loque lleva en los pies Tenemos"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 8,
-          "category": "otro",
-          "url": "https://www.facebook.com/reel/1889693412048619/?comment_id=1896257871527107&__cft__[0]=AZicwfn2Wr66q0W0Zo8pkcW9g8amgB9zs5EnRSLPFjZPrNNcnI9kGafidAwSFhP891niLKLo7893VGCSJ6cbfMX2if5EldMvOLM728Vjp3KWucTs_tv83d6OmVLGBJQ5BWXwdS_q7LroEziiGBCKdffRXMjQfTjTavmAs7rAmsJrfmwPJMamHX_M0e05rmChTN3f&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Se llama paychachi Loque lleva en los pies María de los Angeles Barbz Nuñez"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_casa_moneda_potosi",
@@ -929,12 +906,12 @@
       "region": "La Paz",
       "city": "La Paz",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Fundación Patiño La Paz 42 mil seguidores • 55 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un'"
     },
     {
       "id": "fb_alianza_francesa_lapaz",
@@ -945,22 +922,13 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/931335380_1609916517843532_7378418668914311655_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=h0URqFofPvAQ7kNvwHRSEpy&_nc_oc=Adrx98to0sBN_m4atbrGha2G6B8KEZ6-cZXrVhv8Ur2fcqjK3vAFZoMwku3TabW8eoQ&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=UviHnio6EvPqOXnvtQZ2ew&_nc_ss=7f389&oh=00_AQYnVOfZ1rx0jUGPj1PmZhLzimVcxu6L_XhMohRayWj8XQ&oe=6B3AF330",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 14,
-          "category": "otro",
-          "url": "https://www.facebook.com/aflapaz/posts/pfbid02qnmLc8BGqeo9SCqmVPEbNaFG2xfXYZekGEZwvjDVEUa8TQtMqceVSNc5NSJsa1Yel?__cft__[0]=AZivc8RQ20Qr-uv7XLFddiIbWcKRW4SBqWc3_-AhUpEB6KDKpj9S9ZyVhEU1dDCtDBfgENdEhJrmX_djD1RkNRI4G_nE3KPF0ZYIFZv8PBw9So6dt--gcv5TgSiHTPeGlwqb0_Qg-_INdglp5jS4pB8v8ABjD3g9qmaydYPYwF9k6LOfXrinQQpOsa0&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "¡Miércoles de diccionario francés! … Ver más"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_teatros_municipales_lapaz",
@@ -972,12 +940,12 @@
       "region": "La Paz",
       "city": "La Paz",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. XPW-VCX-AZGA Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_casa_cultura_cbba",
@@ -989,12 +957,12 @@
       "region": "Cochabamba",
       "city": "Cochabamba",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Casa de la Cultura Cochabamba 73 mil seguidores • 45 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede debers'"
     },
     {
       "id": "fb_manzana1",
@@ -1005,13 +973,30 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/657628652_1405689151599558_7132455753012962389_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s720x720&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=xhImDgbQ3ggQ7kNvwGw5hxE&_nc_oc=Ado2IT8UZsBkKdqssvN0zcEal-ERhW5evjZmVhIKrrnI4W3eaiO-iel3ba-t_0TlqSk&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=Yowv9HJv1j0RXJaGy1Q49w&_nc_ss=7f389&oh=00_AQbQiX8Of7cSw9NmcLeihogF9cbzdTqAnbkrExsz_jjvJA&oe=6B3B7757",
+      "status": "ok",
+      "raw_items": 2,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 30,
+          "category": "nightlife",
+          "url": "https://es-la.facebook.com/login",
+          "has_image": true,
+          "text_preview": "\"El nacimiento de Jesús no lo celebramos como un recuerdo del pasado. Se trata de una realidad actual. La Navidad es la fiesta del Señor resucitado que vive entre nosotros\". Ver más comentarios Eduardo Urquidi Bustamante"
+        },
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 24,
+          "category": "nightlife",
+          "url": "https://es-la.facebook.com/login",
+          "has_image": false,
+          "text_preview": "\"El nacimiento de Jesús no lo celebramos como un recuerdo del pasado. Se trata de una realidad actual. La Navidad es la fiesta del Señor resucitado que vive entre nosotros\". Eduardo Urquidi Bustamante"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_casa_melchor_pinto",
