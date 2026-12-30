@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:47:40-04:00",
+  "generated_at": "2026-12-30T02:27:59-04:00",
   "coverage": {
     "fuentes_totales": 70,
     "con_datos_alguna_vez": 68,
@@ -8,22 +8,20 @@
       "fb_ministerio_culturas"
     ],
     "bloqueadas_en_la_ultima_corrida": [
-      "fb_alianza_francesa_cbba",
       "fb_alianza_francesa_lapaz",
-      "fb_fexpocruz",
+      "fb_festivales_eventos",
       "fb_gam_cbba",
       "fb_gob_scz",
-      "fb_goethe_lapaz",
       "fb_lostiempos",
       "fb_ministerio_culturas",
       "fb_municipio_lapaz",
       "fb_musef_lapaz",
       "fb_teatro_aire_libre",
-      "fb_upsa"
+      "fb_umsa"
     ],
     "con_fallos_persistentes": [],
-    "horas_promedio_sin_datos": 180.8,
-    "horas_maximo_sin_datos": 3160.6
+    "horas_promedio_sin_datos": 178.5,
+    "horas_maximo_sin_datos": 3167.3
   },
   "sources": [
     {
@@ -87,12 +85,12 @@
       "region": "Bolivia",
       "city": null,
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Festivales & Eventos Bolivia 120 mil seguidores • 247 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deber'"
     },
     {
       "id": "fb_fexpocruz",
@@ -103,13 +101,22 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/338229643_1211163509516371_2419743537821606186_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=Wae4iEJc60sQ7kNvwH7DBex&_nc_oc=Adod9O8NLFPAtmhHkmNIsolFUOLMMCSvrfMqaLcoDOxlOHUWanPZEfZqkfntiegD3AA&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=ULv--zaG4LuEVaE5Tbo4yg&_nc_ss=7f389&oh=00_AQbY7KJAMqOYAIGn9TZIgaNFyEf0A7bUzZlWTGTqJ_V7NQ&oe=6B3A5D90",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Fexpocruz 292 mil seguidores • 226 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un error técni'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/1495939619379524/?__cft__[0]=AZgPfj8Mm2noBy3pOwkOl41FkLTwtPRoZ0a-AN5MB_yHEKVh8-MOcOZxKN1lRAdlV9ceIzF3yjjT1SQ_Sxv4-2raGb43R-IbbrCDowOXX5OyGYrFOLUgCqO8950Ldo-OB0OfRO4AQpTdhcGc8Zl0-oLeUPncZk2S88Z7sztTJQgpOEbCD_L6G04AfPYeQFR2Rvds&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "Seguimos trabajando para recibir todo lo que viene.… Ver más Tenemos problemas para reproducir este video. Más información 1,2 mil"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_teatro_aire_libre",
@@ -143,7 +150,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. OGK-YIE-IAYL Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. NUQ-RHZ-CSVJ Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_amun_lapaz",
@@ -211,7 +218,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. CUI-FKK-LRZV Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. FRH-PUQ-QIXK Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_gob_cbba",
@@ -262,7 +269,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. JJF-AQX-SFCX Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. PUZ-TXD-BADL Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_lostiempos",
@@ -279,7 +286,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. ZDF-HKV-ITGD Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. NVZ-UPQ-OGJF Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_opinion",
@@ -534,7 +541,7 @@
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. VWD-ODW-OUWP Iniciar sesión en Facebook Correo electrónico o número de celu'"
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código para iniciar sesión. JUR-REZ-KUJR Iniciar sesión en Facebook Correo electrónico o número de celu'"
     },
     {
       "id": "fb_fundacion_cultural_bcb",
@@ -630,13 +637,13 @@
       "tier": 1,
       "region": "Potosí",
       "city": "Potosí",
-      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/748745859_1475576784610073_3589186367146427662_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=60NEsoIY--4Q7kNvwG8AK_p&_nc_oc=AdpHO0awp8HbvjhwsQlkmFfktzSHslCRQ8RuDUxxUkTWselbsNf0xE8n5fHVbCdcVn4&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=O8C0knG61RuugDRvAWyoAw&_nc_ss=7f389&oh=00_AQa_4J02i-yfHgrnv8y9cJRTnTEEY4E3QsoSWRC_YDtnwA&oe=6B3A2CCF",
-      "status": "ok",
-      "raw_items": 1,
-      "events": 1,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
+      "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": null
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_crc_lapaz",
@@ -647,30 +654,13 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/489903616_1266244638844403_1058528984042186093_n.jpg?stp=dst-jpg_tt6&cstp=mx930x930&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=hdumPG26tT0Q7kNvwFdpgk9&_nc_oc=Ado9UG4__tOYFyu0W7OGxxDjPZrg4JHtrbhDb7CaqLQIhQeefnBCt2RCAhpwH978LDs&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=Ta1yRADifqpcPbou_vvWgg&_nc_ss=7f389&oh=00_AQZc7FG9se8mDC6TG4e97kUVBFUmcjuoCJiIjraGs7Wkkw&oe=6B3A1B52",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_de_evento_en_el_texto",
-          "score": 34,
-          "category": "otro",
-          "url": "https://www.facebook.com/centrodelarevolucioncultural/posts/pfbid0PJwiFzbkmc3EboCpFbqzCRMJ7LR89MXcYNj8MpemDNvW6tgE9EEs2p7sMP2MSC78l?__cft__[0]=AZhDm_o3_639nViieX5IdM8UCWw_KG__yAJoD1ZAx_Ei-atL1Ypf4UTBECVMziqA-u8qJjXfdrGU4wpWEO9zlO_fofyiq2K4J9B-tTYQaqCWRUafCcFtzQmuWvXMtlqvefal7RI-80B5fWL3i7U6PftRkn8En2DROdbyjlqXbj5AEkQGGUFAs1itq8Xaqe3wFT8PThZH8Jfl-qekBsE&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "#CRC | ¡El talento boliviano trasciende fronteras!… Ver más Dos artistas bolivianos entre los 100 mejores discos de 2026 de Zambombazo… Ver más Gracias por el apoyo!!! Valor Agregado 3 días, hace 3 días, ver publicación sábado, 26 de diciembre de 2026 a las 11:04 am 3 días · Daniel Bargach Mitre"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 8,
-          "category": "otro",
-          "url": "https://www.facebook.com/centrodelarevolucioncultural/posts/pfbid0PJwiFzbkmc3EboCpFbqzCRMJ7LR89MXcYNj8MpemDNvW6tgE9EEs2p7sMP2MSC78l?comment_id=4590526441207534&__cft__[0]=AZhDm_o3_639nViieX5IdM8UCWw_KG__yAJoD1ZAx_Ei-atL1Ypf4UTBECVMziqA-u8qJjXfdrGU4wpWEO9zlO_fofyiq2K4J9B-tTYQaqCWRUafCcFtzQmuWvXMtlqvefal7RI-80B5fWL3i7U6PftRkn8En2DROdbyjlqXbj5AEkQGGUFAs1itq8Xaqe3wFT8PThZH8Jfl-qekBsE&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Gracias por el apoyo!!! Daniel Bargach Mitre"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_municipio_sucre",
@@ -681,30 +671,13 @@
       "tier": 2,
       "region": "Chuquisaca",
       "city": "Sucre",
-      "icon_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-1/694281563_1411344157689364_143477987278375610_n.jpg?stp=dst-jpg_tt6&cstp=mx1181x1181&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=a57LJ5h5IT8Q7kNvwHNTtWl&_nc_oc=AdrBr7QvgYFJ6pZIDkj1c8rlk0vvOdVPhMvKX4s8BDTfJSlV9R-y_Rmk9A686cJiF4E&_nc_zt=24&_nc_ht=scontent-dfw6-2.xx&_nc_gid=O8AJ5FSInWEQp632nB-lmg&_nc_ss=7f389&oh=00_AQYaIKmtFFnZzuJI_4JGOj1gT5iIl4wTXGmzKcPo0AjjyQ&oe=6B39FF38",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 6,
-          "category": "otro",
-          "url": "https://www.facebook.com/MunicipiodeSucreBolivia/posts/pfbid094YvaQX9o9VQfii3GL28vxd2PbhAQAvWdss6YRUEGyuwj97Mb7y9cdCVqdiGBcoel?__cft__[0]=AZhIk64Cwe_0qeCYCL9c8opkhzELrgDta6H2J-rHPaTPzIoqz_HQCQNg-ojvp3yBzOD-sOEg5-NlYrenfnBwaeW2Xhzffo6_HPk28_VGLgJCFCtNocil6UNWMUwqqaF5M97iWImhdexFrQ1aVb-oAJFpd97k3oJzRf5BnNaYUgznRgrFv63H-lJX1Do&__tn__=%2CO%2CP-R",
-          "has_image": true,
-          "text_preview": "¡EL DISTRITO 3 SUMA NUEVAS CALLES CON PAVIMENTO RÍGIDO!… Ver más Felicidades alcaldesa muy buena gestión más obras para Sucre Ver más comentarios David Villapuma"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/MunicipiodeSucreBolivia/posts/pfbid094YvaQX9o9VQfii3GL28vxd2PbhAQAvWdss6YRUEGyuwj97Mb7y9cdCVqdiGBcoel?comment_id=1744791444004713&__cft__[0]=AZhIk64Cwe_0qeCYCL9c8opkhzELrgDta6H2J-rHPaTPzIoqz_HQCQNg-ojvp3yBzOD-sOEg5-NlYrenfnBwaeW2Xhzffo6_HPk28_VGLgJCFCtNocil6UNWMUwqqaF5M97iWImhdexFrQ1aVb-oAJFpd97k3oJzRf5BnNaYUgznRgrFv63H-lJX1Do&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "Felicidades alcaldesa muy buena gestión más obras para Sucre David Villapuma"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_municipio_oruro",
@@ -851,30 +824,13 @@
       "tier": 2,
       "region": "Pando",
       "city": null,
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/913277662_1630278689141928_8803562088006325355_n.avif?stp=dst-jpg_tt6&cstp=mx1181x1181&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=8lpWW3xkT54Q7kNvwG-xWhp&_nc_oc=AdpidTas9FolZ6gPl29RmYo6e7388F448xGdmfQfaNKyd1MfSdZu7OTcW3wOFAquDYs&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=d_bOs9pFPJNuse-pfj81gQ&_nc_ss=7f389&oh=00_AQYx0dW6HKi03hX4ddSwuYCHUnIrFbbIskLDLIxgp2nSGg&oe=6B3A06A2",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "skipped",
+      "raw_items": 0,
       "events": 0,
-      "rejected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/gobiernodepartamentaldepando/posts/pfbid0Hr8Ek47Za4AVMgYdiawkaPqB5kqCkZZ2hh7LoxZwPR3VV7o1yG7EyeZVceu91z1Ql?__cft__[0]=AZig_vfsE1WB3yy6kagIG3ApqqxuAopzlYIr6BfMPg8p4AZrptP4y3r7Ou8Zlqk4rqs1BVm1FVWJxhYhPEL1nKRs6LlslUJDm3YuuB1aEnDHawi4p7DTRL-cFUT4CiDUTDQQt4iO3fIsPMSKK7t6q2V322mFP6-AxnXet04BHgdQ95f8amSEpz3i7LwOJMGXqsx50gt28w&__tn__=%2CO%2CP-R",
-          "has_image": false,
-          "text_preview": "La AGETIC busca infraestructura para centros de innovación tecnológica El contenido no está disponible en este momento Por lo general, esto sucede porque el propietario solo compartió el contenido con un grupo reducido de personas, cambió quién puede verlo o este se eliminó. Mari Choque"
-        },
-        {
-          "reason": "sin_fecha_ni_enlace_de_evento",
-          "score": 0,
-          "category": "otro",
-          "url": "https://www.facebook.com/gobiernodepartamentaldepando/posts/pfbid0Hr8Ek47Za4AVMgYdiawkaPqB5kqCkZZ2hh7LoxZwPR3VV7o1yG7EyeZVceu91z1Ql?comment_id=584098196711804&__cft__[0]=AZig_vfsE1WB3yy6kagIG3ApqqxuAopzlYIr6BfMPg8p4AZrptP4y3r7Ou8Zlqk4rqs1BVm1FVWJxhYhPEL1nKRs6LlslUJDm3YuuB1aEnDHawi4p7DTRL-cFUT4CiDUTDQQt4iO3fIsPMSKK7t6q2V322mFP6-AxnXet04BHgdQ95f8amSEpz3i7LwOJMGXqsx50gt28w&__tn__=R-R",
-          "has_image": false,
-          "text_preview": "La AGETIC busca infraestructura para centros de innovación tecnológica Mari Choque"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: no le tocó turno en esta ola de rotación."
     },
     {
       "id": "fb_gob_beni",
@@ -1072,13 +1028,22 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/914369371_1592040646295207_7830897400888409230_n.avif?stp=dst-jpg_tt6&cstp=mx400x400&ctp=s400x400&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=xLpNATIX2x4Q7kNvwHHkfyV&_nc_oc=AdqAIDsuRLg_TkyEnt3mr8T928iukmRjAUyWvPrcHsUiUHajKflUiLdHNyRb4gcQclM&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=hJvgUuGSRhJjEQqmJEarRQ&_nc_ss=7f389&oh=00_AQYQGy03BExcr-BocIj4vBa4cESqrFJTZXfoUotf3j6wjg&oe=6B3A5FF4",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Goethe-Institut La Paz 31 mil seguidores • 188 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento Puede deberse a un'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_de_evento_en_el_texto",
+          "score": 34,
+          "category": "otro",
+          "url": "https://www.facebook.com/goetheinstitut.lapaz/posts/pfbid0pRoksamHDmqFYxouJY5wxvJrQhSrmLyqgibSvqfyMYR3sqfjRTvXdV35Xn1uhp76l?__cft__[0]=AZgwTue_pe494zEYKE2ej7ZJe_cqAosJ2Wo2Bh2iKx-oSK-kiqMJgg2-LLRDEYaXTfncjuf3jWtfPAqhXDui_9lKKW0REUwz1AmJTrKAInPDz_z2rQ8ZcNZ8UFFLkuOd2bqo6L3E_vW2MqibogshkvP5vqFDSVDQgJ2SwLXRIoQ-yP8UilcajyPbzeI&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "5 días, hace 5 días, ver publicación jueves, 24 de diciembre de 2026 a las 3:07 pm 5 días ﻿Christmas Time In Union Square · Scott Dugdale Querida comunidad:… Ver más Todas las reacciones:"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_alianza_francesa_cbba",
@@ -1089,13 +1054,22 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/936088295_1701152622051167_7772152369839469925_n.jpg?stp=dst-jpg_tt6&cstp=mx1334x1334&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=n8d27vq7SFYQ7kNvwFFMwRY&_nc_oc=Adqj81A4VtTPKcVdvloEDTQRvZs2j1-VxSDpplSS8u58T4l7KG7sCN1RY_f9tOX3r1U&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=2K8qr95w3sZL_H2U9bvCbw&_nc_ss=7f389&oh=00_AQZslgk0zayR-ad2aD47NWpup35FplpKudwgZ7NbILvxdQ&oe=6B3A61D0",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Alianza Francesa de Cochabamba 28 mil seguidores • 235 seguidos Más Publicaciones Información Reels Fotos Seguidos Esta página no está disponible en este momento P'"
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_de_evento_en_el_texto",
+          "score": 34,
+          "category": "otro",
+          "url": "https://www.facebook.com/alianza.f.decochabamba/posts/1013731221799846:1013731221799846?__cft__[0]=AZhtOwev9euL-fBV1WfojlS4mrTMQ0Y_eQMGCMqCQB7Tkbl_Yn9ctrUHWypB0klma5wHFIzknM41SQcOpizd0SugkurrGec4A6xdi8Ki75K8_m4uukXBLv4AkIIEgDsirbOW46jWbde9C0h1ypC3-UK2HnJWYZjKB7TSbM2PbkbbqrvMKhlkomxPLvvVLw&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "Alianza Francesa de Cochabamba actualizó su foto de portada. Contenido de IA 18 de diciembre a las 4:10 pm, ver publicación viernes, 18 de diciembre de 2026 a las 4:10 pm 18 de diciembre a las 4:10 pm Todas las reacciones:"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_alianza_francesa_sucre",
@@ -1106,13 +1080,22 @@
       "tier": 1,
       "region": "Chuquisaca",
       "city": "Sucre",
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/341351281_688004476432014_2289124810583481295_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1638&ctp=p720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=LWcDz7E2DIwQ7kNvwGMbN7o&_nc_oc=AdqSoNUynSVbiow4uy4Umq2VRR6kIgDcMpvQvIhN4Whe7RbI2HWVVihtPFy88gxXIQo&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=tmHT_hIGYTSOivnJsEEFQg&_nc_ss=7f389&oh=00_AQb3poG3BQvZSwsUp0y6ZKfaRfggQKZwmzvYDcVoSYGSxA&oe=6B3A7B52",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 14,
+          "category": "otro",
+          "url": "https://www.facebook.com/AlianzaFrancesaSucre/posts/pfbid0685G23NxcQ4LCnVG6g5ZhynbY9Y2HLPX4qmPXhBAYw4S1oKuVfvPb2JTDj47jT37l?__cft__[0]=AZiEzvHjSxpE1_4USw5mLWkJt8skxS2OB8TW625U00bq0FHZYoUJcHmA8UKztRfJw6nXBebdX8dhm0SnxxH7x0YEk4HRiesJhwQ1LLPMwWKFi8vN_pd03qB3jMVAPCsgB-s9sgF9JOA23NC1CBiOzBy4Lb8hFNXsrvk7Z3y1XsBKI885aeYkmZjW6h4&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "¡NO TE PIERDAS EL ÚLTIMO KARAOKE DEL AÑO! Despidamos el año entre música, alegría y buenos momentos en la Alianza Francesa de Sucre. J… Ver más ¡NO TE PIERDAS EL ÚLTIMO KARAOKE DEL AÑO! Despidamos el año entre música, alegría y buenos momentos en la Alianza Francesa de Sucre. J… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_centro_cultura_scz",
@@ -1140,13 +1123,22 @@
       "tier": 1,
       "region": "Chuquisaca",
       "city": "Sucre",
-      "icon_url": null,
-      "status": "skipped",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/582058306_1391603512975262_5999329598034278471_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1600&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=8YTH8YBlZsAQ7kNvwGZJ1Yf&_nc_oc=Adoh6DEJv0bDBXynkvloJVl27wezry85aIXRp2g45ZKcpg-y-W8Wnh2LWHHS_pGsWZY&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=eryMxw7NudzAe25DhBrYfg&_nc_ss=7f389&oh=00_AQbIDGs5_oF2kJPGvBR_KjoR2yzZqCmjfRQdyAqx_pe2Pg&oe=6B3A80F7",
+      "status": "ok",
+      "raw_items": 1,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "rejected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 28,
+          "category": "exposicion",
+          "url": "https://www.facebook.com/museocasadelalibertad/posts/pfbid02Kx19vF8z36UCSamRZFSfu1FBc1os6Fw33kgmsDupzCgPn3Xfj6xKiUKy4yppHPwwl?__cft__[0]=AZiNoxquqadJXyPnwJL7dYEZ1qIkjWLxiPZVmOqvEcO4A2pdCcXmOAKhqS-f1lz5Egj2ZpVmD80bzo_IpBv5LFUfhPdi06EcobY76bhY7HT9DtIEuG9DoRcygK_S2XwmCJy6ItCwvJKfSkMQYv92WfyNXLMyA_zuPAWOOMbtJc0XpBt57SNs6n3Ej4k&__tn__=%2CO%2CP-R",
+          "has_image": true,
+          "text_preview": "#CDL | Casa de la Libertad cierra el año con la muestra de arte de la artista Consuelo Sanz, denominada \"El maravilloso presente del ayer\", que está abierta del 23 al 3… Ver más"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_musef_sucre",
@@ -1192,12 +1184,12 @@
       "region": "La Paz",
       "city": "La Paz",
       "icon_url": null,
-      "status": "skipped",
+      "status": "blocked",
       "raw_items": 0,
       "events": 0,
       "rejected": 0,
       "rejected_samples": [],
-      "error": "Omitida: no le tocó turno en esta ola de rotación."
+      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Universidad Mayor de San Andrés - UMSA 226 mil seguidores • 256 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en este momento P'"
     },
     {
       "id": "fb_uagrm",
@@ -1259,13 +1251,30 @@
       "tier": 2,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": null,
-      "status": "blocked",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/472795644_624819906605345_617801337581690068_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=e6Tr-KyTsugQ7kNvwGzjHRY&_nc_oc=AdrePVqbKA5FGtJI2huJStABaHDWzid-cWcOZlpu18xR1OFWd1YQF3pt6wP_kr0apWY&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=xOJVQDEeL6fd486FGNrP4w&_nc_ss=7f389&oh=00_AQYgdAzob-DWXxMYkbnko1BVvbb7icIyR5Or9vGEWJVIAg&oe=6B3A6138",
+      "status": "ok",
+      "raw_items": 2,
       "events": 0,
-      "rejected": 0,
-      "rejected_samples": [],
-      "error": "Facebook ocultó el contenido público en esta corrida. Vista previa: 'Iniciar sesión ¿Olvidaste la cuenta? Universidad Privada de Santa Cruz de la Sierra - UPSA 77 mil seguidores • 190 seguidos Más Publicaciones Información Reels Fotos Esta página no está disponible en '"
+      "rejected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 24,
+          "category": "literatura",
+          "url": "https://www.facebook.com/reel/29508822602120182/?__cft__[0]=AZi_7IQK4y58tJ5vAdI8fR_G4Fl6moaV7d3Fcan-NUJJKr_U9qDI0FPir55OEmWY2MYRP6j63k4jXy0YBO3_lanMosn4sBz9TzXUdfHtsB68FZzYN1ZE_9pgMy867lKKFj8ONTrmF-viL2fMxZNoGyRSUu65A8TzHhsTWQClykSs589_pzvnnpVhj2PPfgWaMoYk&__tn__=%2CO%2CP-R",
+          "has_image": false,
+          "text_preview": "Nuestra renovada Biblioteca 'Osvaldo Monasterio Añez' representa una nueva apuesta de la UPSA por la formación de su comunidad universitaria. Con más de 90.000 publicac… Ver más ¿Es con acceso a todo público? o imagino que será solo para los estudiantes ¿cierto? Tenemos problemas para reproducir este video. Más información 4,3 mil Ver más comentarios Daniela Hurtado Chávez"
+        },
+        {
+          "reason": "sin_fecha_ni_enlace_de_evento",
+          "score": 8,
+          "category": "otro",
+          "url": "https://www.facebook.com/reel/29508822602120182/?comment_id=1893983588617705&__cft__[0]=AZi_7IQK4y58tJ5vAdI8fR_G4Fl6moaV7d3Fcan-NUJJKr_U9qDI0FPir55OEmWY2MYRP6j63k4jXy0YBO3_lanMosn4sBz9TzXUdfHtsB68FZzYN1ZE_9pgMy867lKKFj8ONTrmF-viL2fMxZNoGyRSUu65A8TzHhsTWQClykSs589_pzvnnpVhj2PPfgWaMoYk&__tn__=R-R",
+          "has_image": false,
+          "text_preview": "¿Es con acceso a todo público? o imagino que será solo para los estudiantes ¿cierto? Daniela Hurtado Chávez"
+        }
+      ],
+      "error": null
     },
     {
       "id": "web_superticket",
