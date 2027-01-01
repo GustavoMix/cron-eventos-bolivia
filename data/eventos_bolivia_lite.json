@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2027-01-01T13:28:32-04:00",
+  "generated_at": "2027-01-01T19:44:58-04:00",
   "timezone": "America/La_Paz",
   "summary": {
-    "events_total": 66,
-    "events_today": 5
+    "events_total": 67,
+    "events_today": 6
   },
   "filters": {
     "ui_groups": [
@@ -80,7 +80,7 @@
       {
         "key": "otro",
         "label": "Otros",
-        "count": 3
+        "count": 4
       },
       {
         "key": "danza",
@@ -150,14 +150,14 @@
         "count": 7
       },
       {
-        "key": "Quillacollo",
-        "label": "Quillacollo",
+        "key": "Potosí",
+        "label": "Potosí",
         "count": 4
       },
       {
-        "key": "Potosí",
-        "label": "Potosí",
-        "count": 3
+        "key": "Quillacollo",
+        "label": "Quillacollo",
+        "count": 4
       },
       {
         "key": "Oruro",
@@ -197,13 +197,13 @@
         "count": 7
       },
       {
-        "key": "Bolivia",
-        "label": "Bolivia",
-        "count": 3
-      },
-      {
         "key": "Potosí",
         "label": "Potosí",
+        "count": 4
+      },
+      {
+        "key": "Bolivia",
+        "label": "Bolivia",
         "count": 3
       },
       {
@@ -221,22 +221,22 @@
       {
         "key": "hoy",
         "label": "Hoy",
-        "count": 5
+        "count": 6
       },
       {
         "key": "esta_semana",
         "label": "Esta semana",
-        "count": 7
+        "count": 8
       },
       {
         "key": "este_mes",
         "label": "Este mes",
-        "count": 8
+        "count": 9
       },
       {
         "key": "todos",
         "label": "Todos",
-        "count": 66
+        "count": 67
       }
     ],
     "price": [
@@ -253,14 +253,14 @@
       {
         "key": "por_confirmar",
         "label": "Precio por confirmar",
-        "count": 43
+        "count": 44
       }
     ],
     "media": [
       {
         "key": "con_foto",
         "label": "Con foto",
-        "count": 56
+        "count": 57
       },
       {
         "key": "con_video",
@@ -303,6 +303,11 @@
         "key": "ArteCruceño",
         "label": "ArteCruceño",
         "count": 2
+      },
+      {
+        "key": "CNM",
+        "label": "CNM",
+        "count": 1
       },
       {
         "key": "alianzafrancesa",
@@ -383,11 +388,6 @@
         "key": "Vinculación",
         "label": "Vinculación",
         "count": 1
-      },
-      {
-        "key": "OrientaciónVocacional",
-        "label": "OrientaciónVocacional",
-        "count": 1
       }
     ],
     "source_classes": [
@@ -399,7 +399,7 @@
       {
         "key": "venue",
         "label": "venue",
-        "count": 17
+        "count": 18
       },
       {
         "key": "cultura_oficial",
@@ -425,6 +425,7 @@
   },
   "sections": {
     "today": [
+      "evt_5ddb7cb1172d53",
       "evt_dea592c7788fb3",
       "evt_f00b6b3b9d40e1",
       "evt_3a0fb3dabaea4f",
@@ -441,6 +442,7 @@
       "evt_056af454b5acfd"
     ],
     "featured": [
+      "evt_5ddb7cb1172d53",
       "evt_dea592c7788fb3",
       "evt_f00b6b3b9d40e1",
       "evt_869c3f5467546e",
@@ -471,7 +473,7 @@
       "events_with_image": 24,
       "events_with_video": 0,
       "sources_total": 13,
-      "sources_ok": 4
+      "sources_ok": 3
     },
     "Santa Cruz": {
       "events_total": 13,
@@ -479,7 +481,7 @@
       "events_with_image": 6,
       "events_with_video": 2,
       "sources_total": 13,
-      "sources_ok": 4
+      "sources_ok": 3
     },
     "Chuquisaca": {
       "events_total": 7,
@@ -487,7 +489,7 @@
       "events_with_image": 7,
       "events_with_video": 0,
       "sources_total": 8,
-      "sources_ok": 2
+      "sources_ok": 3
     },
     "Oruro": {
       "events_total": 3,
@@ -498,12 +500,12 @@
       "sources_ok": 1
     },
     "Potosí": {
-      "events_total": 4,
-      "events_upcoming": 3,
-      "events_with_image": 3,
+      "events_total": 5,
+      "events_upcoming": 4,
+      "events_with_image": 4,
       "events_with_video": 0,
       "sources_total": 3,
-      "sources_ok": 0
+      "sources_ok": 1
     },
     "Tarija": {
       "events_total": 3,
@@ -511,7 +513,7 @@
       "events_with_image": 1,
       "events_with_video": 0,
       "sources_total": 5,
-      "sources_ok": 3
+      "sources_ok": 2
     },
     "Beni": {
       "events_total": 0,
@@ -603,9 +605,9 @@
     },
     "otro": {
       "label": "Otros",
-      "events_total": 6,
-      "events_upcoming": 3,
-      "events_with_image": 3,
+      "events_total": 7,
+      "events_upcoming": 4,
+      "events_with_image": 4,
       "events_with_video": 0
     },
     "taller": {
@@ -638,6 +640,44 @@
     }
   },
   "events": [
+    {
+      "event_id": "evt_5ddb7cb1172d53",
+      "title": "CNM ¡La Casa Nacional de Moneda no para!",
+      "category": "otro",
+      "category_label": "Otros",
+      "starts_at": "2027-01-01T00:00:00-04:00",
+      "starts_at_ms": 1798776000000,
+      "ends_at_ms": null,
+      "multi_day": false,
+      "display_date": "Viernes 1 de enero",
+      "lifecycle": "hoy",
+      "lifecycle_label": "Hoy",
+      "days_until": 0,
+      "is_upcoming": true,
+      "city": "Potosí",
+      "department": "Potosí",
+      "venue": "Casa Nacional de Moneda",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/982250879_2953492125020119_6388608691087078268_n.png?stp=dst-jpg_tt6&cstp=mx1440x1800&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sulAZHLqs20Q7kNvwGO6Ap8&_nc_oc=AdrwZT_4UNoILM2me_HZ-9b9irzwQqcwzX6IecVEwUR1MYE4mdvYATIYB_C-G3jBKPU&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=AsAW4mzJE6jC1VpQKckFrA&_nc_ss=7f389&oh=00_AQbUA1cdjpvEb3tT1d3Ty6WK1byGTl5xIq3_P3ooQvnXKg&oe=6B3E1A54",
+      "has_video": false,
+      "video_thumbnail_url": null,
+      "is_free": false,
+      "price_from": null,
+      "currency": null,
+      "price_label": null,
+      "organizer": null,
+      "showtimes": [],
+      "formats": [],
+      "occurrences": [],
+      "content_genre": null,
+      "duration_minutes": null,
+      "age_restriction": null,
+      "director": null,
+      "cast": [],
+      "quality_score": 65,
+      "is_featured": true,
+      "status": "programado",
+      "source_count": 1
+    },
     {
       "event_id": "evt_dea592c7788fb3",
       "title": "Espectáculos",
